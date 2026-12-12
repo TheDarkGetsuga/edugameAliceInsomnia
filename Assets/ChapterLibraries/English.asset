@@ -1,0 +1,3394 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fcc9d57b1a185e349ae19d21ea0a0ac5, type: 3}
+  m_Name: English
+  m_EditorClassIdentifier: 
+  subject: 0
+  questions:
+  - questionText: I ___ from Turkey.
+    correctAnswer: am
+    wrongAnswers:
+    - is
+    - are
+    - be
+    difficulty: 0
+  - questionText: She ___ a teacher.
+    correctAnswer: is
+    wrongAnswers:
+    - am
+    - are
+    - be
+    difficulty: 0
+  - questionText: We ___ students.
+    correctAnswer: are
+    wrongAnswers:
+    - is
+    - am
+    - was
+    difficulty: 0
+  - questionText: This is ___ book.
+    correctAnswer: my
+    wrongAnswers:
+    - I
+    - me
+    - mine
+    difficulty: 0
+  - questionText: That is ___ house.
+    correctAnswer: their
+    wrongAnswers:
+    - them
+    - they
+    - theirs
+    difficulty: 0
+  - questionText: I have ___ orange.
+    correctAnswer: an
+    wrongAnswers:
+    - a
+    - the
+    - some
+    difficulty: 0
+  - questionText: There are three ___ on the table.
+    correctAnswer: pens
+    wrongAnswers:
+    - pen
+    - penes
+    - pen's
+    difficulty: 0
+  - questionText: The dog is ___ the garden.
+    correctAnswer: in
+    wrongAnswers:
+    - on
+    - at
+    - to
+    difficulty: 0
+  - questionText: I ___ to school every day.
+    correctAnswer: walk
+    wrongAnswers:
+    - walks
+    - walking
+    - walked
+    difficulty: 0
+  - questionText: He ___ football on Sundays.
+    correctAnswer: plays
+    wrongAnswers:
+    - play
+    - playing
+    - played
+    difficulty: 0
+  - questionText: ___ you like coffee?
+    correctAnswer: Do
+    wrongAnswers:
+    - Does
+    - Are
+    - Is
+    difficulty: 0
+  - questionText: She ___ like milk.
+    correctAnswer: doesn't
+    wrongAnswers:
+    - don't
+    - is not
+    - no
+    difficulty: 0
+  - questionText: What ___ you doing?
+    correctAnswer: are
+    wrongAnswers:
+    - is
+    - am
+    - do
+    difficulty: 0
+  - questionText: I am ___ a book now.
+    correctAnswer: reading
+    wrongAnswers:
+    - read
+    - reads
+    - red
+    difficulty: 0
+  - questionText: We ___ at home last night.
+    correctAnswer: were
+    wrongAnswers:
+    - was
+    - are
+    - be
+    difficulty: 0
+  - questionText: He ___ a movie yesterday.
+    correctAnswer: watched
+    wrongAnswers:
+    - watch
+    - watches
+    - watching
+    difficulty: 0
+  - questionText: Did you ___ the homework?
+    correctAnswer: do
+    wrongAnswers:
+    - did
+    - done
+    - doing
+    difficulty: 0
+  - questionText: I ___ go to the park tomorrow.
+    correctAnswer: will
+    wrongAnswers:
+    - am
+    - was
+    - did
+    difficulty: 0
+  - questionText: Can you ___ me?
+    correctAnswer: help
+    wrongAnswers:
+    - helps
+    - helping
+    - helped
+    difficulty: 0
+  - questionText: This car is ___ than that one.
+    correctAnswer: faster
+    wrongAnswers:
+    - fast
+    - fastest
+    - more fast
+    difficulty: 0
+  - questionText: She is the ___ girl in class.
+    correctAnswer: tallest
+    wrongAnswers:
+    - tall
+    - taller
+    - most tall
+    difficulty: 0
+  - questionText: I have ___ friends.
+    correctAnswer: many
+    wrongAnswers:
+    - much
+    - any
+    - a
+    difficulty: 0
+  - questionText: How ___ water do you drink?
+    correctAnswer: much
+    wrongAnswers:
+    - many
+    - any
+    - a
+    difficulty: 0
+  - questionText: I ___ swim when I was five.
+    correctAnswer: could
+    wrongAnswers:
+    - can
+    - will
+    - should
+    difficulty: 0
+  - questionText: You ___ wash your hands.
+    correctAnswer: should
+    wrongAnswers:
+    - can
+    - will
+    - may
+    difficulty: 0
+  - questionText: It is ___ today.
+    correctAnswer: sunny
+    wrongAnswers:
+    - sun
+    - sunned
+    - sunly
+    difficulty: 0
+  - questionText: I am ___ than you.
+    correctAnswer: older
+    wrongAnswers:
+    - old
+    - oldest
+    - more old
+    difficulty: 0
+  - questionText: She ___ her keys yesterday.
+    correctAnswer: lost
+    wrongAnswers:
+    - lose
+    - loses
+    - losing
+    difficulty: 0
+  - questionText: We ___ dinner at 7 PM.
+    correctAnswer: eat
+    wrongAnswers:
+    - eats
+    - eating
+    - ate
+    difficulty: 0
+  - questionText: ___ is your birthday?
+    correctAnswer: When
+    wrongAnswers:
+    - Where
+    - What
+    - Who
+    difficulty: 0
+  - questionText: ___ is that man?
+    correctAnswer: Who
+    wrongAnswers:
+    - What
+    - Where
+    - Which
+    difficulty: 0
+  - questionText: I ___ English every day.
+    correctAnswer: study
+    wrongAnswers:
+    - studies
+    - studying
+    - studied
+    difficulty: 0
+  - questionText: They ___ happy today.
+    correctAnswer: are
+    wrongAnswers:
+    - is
+    - am
+    - be
+    difficulty: 0
+  - questionText: Look at ___ bird!
+    correctAnswer: that
+    wrongAnswers:
+    - these
+    - those
+    - they
+    difficulty: 0
+  - questionText: This is ___ easy question.
+    correctAnswer: an
+    wrongAnswers:
+    - a
+    - some
+    - the
+    difficulty: 0
+  - questionText: I ___ to music now.
+    correctAnswer: am listening
+    wrongAnswers:
+    - listen
+    - listened
+    - listening
+    difficulty: 0
+  - questionText: He ___ a doctor.
+    correctAnswer: wants to be
+    wrongAnswers:
+    - want be
+    - wants being
+    - want to
+    difficulty: 0
+  - questionText: Is there ___ milk in the fridge?
+    correctAnswer: any
+    wrongAnswers:
+    - some
+    - a
+    - many
+    difficulty: 0
+  - questionText: I ___ my room every weekend.
+    correctAnswer: clean
+    wrongAnswers:
+    - cleans
+    - cleaning
+    - cleaned
+    difficulty: 0
+  - questionText: She ___ beautiful.
+    correctAnswer: is
+    wrongAnswers:
+    - am
+    - are
+    - be
+    difficulty: 0
+  - questionText: We ___ a new car.
+    correctAnswer: have
+    wrongAnswers:
+    - has
+    - having
+    - haves
+    difficulty: 0
+  - questionText: It ___ cold in winter.
+    correctAnswer: is
+    wrongAnswers:
+    - am
+    - are
+    - be
+    difficulty: 0
+  - questionText: They ___ to the park.
+    correctAnswer: go
+    wrongAnswers:
+    - goes
+    - going
+    - gone
+    difficulty: 0
+  - questionText: I ___ a big breakfast.
+    correctAnswer: eat
+    wrongAnswers:
+    - eats
+    - eating
+    - ate
+    difficulty: 0
+  - questionText: He ___ very fast.
+    correctAnswer: runs
+    wrongAnswers:
+    - run
+    - running
+    - ran
+    difficulty: 0
+  - questionText: She ___ a song.
+    correctAnswer: is singing
+    wrongAnswers:
+    - sing
+    - sings
+    - singing
+    difficulty: 0
+  - questionText: ___ you speak Turkish?
+    correctAnswer: Do
+    wrongAnswers:
+    - Does
+    - Are
+    - Is
+    difficulty: 0
+  - questionText: If I ___ you, I would take the job.
+    correctAnswer: were
+    wrongAnswers:
+    - was
+    - am
+    - be
+    difficulty: 1
+  - questionText: He ___ to the gym for six months.
+    correctAnswer: has been going
+    wrongAnswers:
+    - goes
+    - is going
+    - went
+    difficulty: 1
+  - questionText: The bridge ___ in 1990.
+    correctAnswer: was built
+    wrongAnswers:
+    - built
+    - is built
+    - was building
+    difficulty: 0
+  - questionText: I'll help you ___ I finish my work.
+    correctAnswer: as soon as
+    wrongAnswers:
+    - until
+    - while
+    - during
+    difficulty: 1
+  - questionText: He ___ have seen us; it was too dark.
+    correctAnswer: couldn't
+    wrongAnswers:
+    - shouldn't
+    - mustn't
+    - might not
+    difficulty: 1
+  - questionText: I'm looking forward ___ the new museum.
+    correctAnswer: to visiting
+    wrongAnswers:
+    - to visit
+    - visiting
+    - visit
+    difficulty: 1
+  - questionText: She ___ her homework by the time I arrived.
+    correctAnswer: had finished
+    wrongAnswers:
+    - finished
+    - has finished
+    - was finishing
+    difficulty: 1
+  - questionText: This is the man ___ car was stolen.
+    correctAnswer: whose
+    wrongAnswers:
+    - who
+    - whom
+    - which
+    difficulty: 1
+  - questionText: I ___ rather you didn't smoke in here.
+    correctAnswer: would
+    wrongAnswers:
+    - had
+    - should
+    - will
+    difficulty: 1
+  - questionText: Unless it ___ raining, we will go for a walk.
+    correctAnswer: stops
+    wrongAnswers:
+    - will stop
+    - stop
+    - stopped
+    difficulty: 1
+  - questionText: He is used ___ in a big city.
+    correctAnswer: to living
+    wrongAnswers:
+    - to live
+    - live
+    - living
+    difficulty: 1
+  - questionText: I wish I ___ more money.
+    correctAnswer: had
+    wrongAnswers:
+    - have
+    - would have
+    - will have
+    difficulty: 1
+  - questionText: The house was ___ small for the family.
+    correctAnswer: too
+    wrongAnswers:
+    - so
+    - such
+    - very
+    difficulty: 1
+  - questionText: He ___ denied the accusations.
+    correctAnswer: flatly
+    wrongAnswers:
+    - thinly
+    - widely
+    - highly
+    difficulty: 1
+  - questionText: The more you study, ___ you learn.
+    correctAnswer: the more
+    wrongAnswers:
+    - more
+    - the most
+    - most
+    difficulty: 1
+  - questionText: I forgot ___ the door.
+    correctAnswer: to lock
+    wrongAnswers:
+    - locking
+    - lock
+    - locked
+    difficulty: 1
+  - questionText: She stopped ___ some milk on her way home.
+    correctAnswer: to buy
+    wrongAnswers:
+    - buying
+    - buy
+    - bought
+    difficulty: 1
+  - questionText: I ___ have left my phone at home.
+    correctAnswer: must
+    wrongAnswers:
+    - should
+    - ought
+    - would
+    difficulty: 1
+  - questionText: Despite ___ ill, she went to work.
+    correctAnswer: feeling
+    wrongAnswers:
+    - she felt
+    - felt
+    - to feel
+    difficulty: 1
+  - questionText: The plane takes ___ at 10 AM.
+    correctAnswer: off
+    wrongAnswers:
+    - up
+    - on
+    - in
+    difficulty: 1
+  - questionText: He ___ up smoking last year.
+    correctAnswer: gave
+    wrongAnswers:
+    - took
+    - put
+    - made
+    difficulty: 1
+  - questionText: I'll go ___ you come with me.
+    correctAnswer: provided
+    wrongAnswers:
+    - unless
+    - although
+    - despite
+    difficulty: 1
+  - questionText: The book ___ I bought is very good.
+    correctAnswer: which
+    wrongAnswers:
+    - who
+    - whom
+    - whose
+    difficulty: 1
+  - questionText: She asked me ___ I was okay.
+    correctAnswer: if
+    wrongAnswers:
+    - that
+    - what
+    - which
+    difficulty: 1
+  - questionText: I ___ my hair cut yesterday.
+    correctAnswer: had
+    wrongAnswers:
+    - did
+    - got
+    - made
+    difficulty: 1
+  - questionText: He is ___ to win the race.
+    correctAnswer: likely
+    wrongAnswers:
+    - probably
+    - maybe
+    - possible
+    difficulty: 1
+  - questionText: I can't afford ___ a new car.
+    correctAnswer: to buy
+    wrongAnswers:
+    - buying
+    - buy
+    - bought
+    difficulty: 1
+  - questionText: She ___ have told me the truth.
+    correctAnswer: should
+    wrongAnswers:
+    - must
+    - can
+    - may
+    difficulty: 1
+  - questionText: It was ___ a boring movie.
+    correctAnswer: such
+    wrongAnswers:
+    - so
+    - too
+    - very
+    difficulty: 1
+  - questionText: He is good ___ playing tennis.
+    correctAnswer: at
+    wrongAnswers:
+    - in
+    - on
+    - with
+    difficulty: 1
+  - questionText: I'm interested ___ art.
+    correctAnswer: in
+    wrongAnswers:
+    - on
+    - at
+    - about
+    difficulty: 1
+  - questionText: We went ___ the tunnel.
+    correctAnswer: through
+    wrongAnswers:
+    - along
+    - across
+    - over
+    difficulty: 1
+  - questionText: He apologized ___ being late.
+    correctAnswer: for
+    wrongAnswers:
+    - to
+    - at
+    - with
+    difficulty: 1
+  - questionText: She is famous ___ her songs.
+    correctAnswer: for
+    wrongAnswers:
+    - of
+    - with
+    - about
+    difficulty: 1
+  - questionText: The car broke ___ on the highway.
+    correctAnswer: down
+    wrongAnswers:
+    - up
+    - off
+    - out
+    difficulty: 1
+  - questionText: I ___ my old friend yesterday.
+    correctAnswer: ran into
+    wrongAnswers:
+    - ran over
+    - ran out
+    - ran off
+    difficulty: 1
+  - questionText: Please turn ___ the lights.
+    correctAnswer: off
+    wrongAnswers:
+    - down
+    - in
+    - up
+    difficulty: 1
+  - questionText: I can't put ___ with his noise.
+    correctAnswer: up
+    wrongAnswers:
+    - on
+    - in
+    - off
+    difficulty: 1
+  - questionText: He took ___ his coat.
+    correctAnswer: off
+    wrongAnswers:
+    - on
+    - up
+    - in
+    difficulty: 1
+  - questionText: Look ___ for the car!
+    correctAnswer: out
+    wrongAnswers:
+    - up
+    - in
+    - at
+    difficulty: 1
+  - questionText: The meeting was called ___.
+    correctAnswer: off
+    wrongAnswers:
+    - on
+    - up
+    - in
+    difficulty: 1
+  - questionText: She passed ___ last night.
+    correctAnswer: away
+    wrongAnswers:
+    - out
+    - off
+    - up
+    difficulty: 1
+  - questionText: I need to fill ___ this form.
+    correctAnswer: out
+    wrongAnswers:
+    - in
+    - on
+    - up
+    difficulty: 1
+  - questionText: The fire went ___.
+    correctAnswer: out
+    wrongAnswers:
+    - off
+    - on
+    - up
+    difficulty: 1
+  - questionText: He is a very ___ person; he never gives up.
+    correctAnswer: tenacious
+    wrongAnswers:
+    - timid
+    - tentative
+    - trivial
+    difficulty: 2
+  - questionText: The witness's account was ___ by the video.
+    correctAnswer: corroborated
+    wrongAnswers:
+    - contradicted
+    - collaborated
+    - condoned
+    difficulty: 2
+  - questionText: The company's profits have ___ this year.
+    correctAnswer: plummeted
+    wrongAnswers:
+    - plunged
+    - plotted
+    - pleaded
+    difficulty: 2
+  - questionText: He has a ___ for getting into trouble.
+    correctAnswer: propensity
+    wrongAnswers:
+    - property
+    - proportion
+    - proposal
+    difficulty: 2
+  - questionText: The decision was made with ___.
+    correctAnswer: alacrity
+    wrongAnswers:
+    - animosity
+    - ambiguity
+    - atrocity
+    difficulty: 2
+  - questionText: The new law will ___ the current regulations.
+    correctAnswer: supersede
+    wrongAnswers:
+    - supervise
+    - suppress
+    - surrender
+    difficulty: 2
+  - questionText: She is an ___ reader.
+    correctAnswer: avid
+    wrongAnswers:
+    - arid
+    - avoid
+    - acid
+    difficulty: 2
+  - questionText: The situation is becoming increasingly ___.
+    correctAnswer: precarious
+    wrongAnswers:
+    - precious
+    - previous
+    - precocious
+    difficulty: 2
+  - questionText: He made a ___ mistake.
+    correctAnswer: grievous
+    wrongAnswers:
+    - gracious
+    - greedy
+    - grumpy
+    difficulty: 2
+  - questionText: The evidence is ___.
+    correctAnswer: inconclusive
+    wrongAnswers:
+    - inclusive
+    - included
+    - including
+    difficulty: 2
+  - questionText: He is very ___ about his work.
+    correctAnswer: meticulous
+    wrongAnswers:
+    - mediocre
+    - mercurial
+    - melancholy
+    difficulty: 2
+  - questionText: The project was a ___ failure.
+    correctAnswer: mitigated
+    wrongAnswers:
+    - militant
+    - military
+    - mitigated
+    difficulty: 2
+  - questionText: She is a ___ supporter of the cause.
+    correctAnswer: staunch
+    wrongAnswers:
+    - stale
+    - stark
+    - static
+    difficulty: 2
+  - questionText: The smell was ___.
+    correctAnswer: pervasive
+    wrongAnswers:
+    - persuasive
+    - perversive
+    - perceived
+    difficulty: 2
+  - questionText: He gave a ___ speech.
+    correctAnswer: lucid
+    wrongAnswers:
+    - lurid
+    - lukewarm
+    - luscious
+    difficulty: 2
+  - questionText: The task was ___.
+    correctAnswer: formidable
+    wrongAnswers:
+    - fortuitous
+    - fortunate
+    - fortified
+    difficulty: 2
+  - questionText: The results were ___.
+    correctAnswer: disparate
+    wrongAnswers:
+    - desperate
+    - disparate
+    - disparaged
+    difficulty: 2
+  - questionText: He is a ___ student.
+    correctAnswer: diligent
+    wrongAnswers:
+    - diligent
+    - diluted
+    - divergent
+    difficulty: 2
+  - questionText: The sound was ___.
+    correctAnswer: audible
+    wrongAnswers:
+    - audible
+    - audience
+    - audition
+    difficulty: 2
+  - questionText: The policy is ___.
+    correctAnswer: stringent
+    wrongAnswers:
+    - stringent
+    - strident
+    - strenuous
+    difficulty: 2
+  - questionText: He is very ___.
+    correctAnswer: affable
+    wrongAnswers:
+    - affable
+    - affected
+    - affectionate
+    difficulty: 2
+  - questionText: The building is ___.
+    correctAnswer: imposing
+    wrongAnswers:
+    - imposing
+    - important
+    - impotent
+    difficulty: 2
+  - questionText: The argument was ___.
+    correctAnswer: compelling
+    wrongAnswers:
+    - compelling
+    - competing
+    - completing
+    difficulty: 2
+  - questionText: The effect was ___.
+    correctAnswer: negligible
+    wrongAnswers:
+    - negligible
+    - neglected
+    - negligent
+    difficulty: 2
+  - questionText: The offer was ___.
+    correctAnswer: lucrative
+    wrongAnswers:
+    - lucrative
+    - ludicrous
+    - luminous
+    difficulty: 2
+  - questionText: The child was ___.
+    correctAnswer: precocious
+    wrongAnswers:
+    - precocious
+    - precious
+    - previous
+    difficulty: 2
+  - questionText: The news was ___.
+    correctAnswer: devastating
+    wrongAnswers:
+    - devastating
+    - developing
+    - deviating
+    difficulty: 2
+  - questionText: The speech was ___.
+    correctAnswer: eloquent
+    wrongAnswers:
+    - eloquent
+    - elegant
+    - elated
+    difficulty: 2
+  - questionText: The path was ___.
+    correctAnswer: treacherous
+    wrongAnswers:
+    - treacherous
+    - tremendous
+    - triumphant
+    difficulty: 2
+  - questionText: The decision was ___.
+    correctAnswer: unanimous
+    wrongAnswers:
+    - unanimous
+    - unanimous
+    - unanimous
+    difficulty: 2
+  - questionText: The water was ___.
+    correctAnswer: stagnant
+    wrongAnswers:
+    - stagnant
+    - standard
+    - standing
+    difficulty: 2
+  - questionText: The silence was ___.
+    correctAnswer: perpetual
+    wrongAnswers:
+    - perpetual
+    - perpendicular
+    - persuasive
+    difficulty: 2
+  - questionText: The animal was ___.
+    correctAnswer: indigenous
+    wrongAnswers:
+    - indigenous
+    - indignant
+    - indigestible
+    difficulty: 2
+  - questionText: The crowd was ___.
+    correctAnswer: boisterous
+    wrongAnswers:
+    - boisterous
+    - boiling
+    - boasting
+    difficulty: 2
+  - questionText: The law is ___.
+    correctAnswer: obsolete
+    wrongAnswers:
+    - obsolete
+    - obstinate
+    - obvious
+    difficulty: 2
+  - questionText: The food was ___.
+    correctAnswer: exquisite
+    wrongAnswers:
+    - exquisite
+    - expensive
+    - extensive
+    difficulty: 2
+  - questionText: The man was ___.
+    correctAnswer: benevolent
+    wrongAnswers:
+    - benevolent
+    - beneficial
+    - beneficiary
+    difficulty: 2
+  - questionText: The mood was ___.
+    correctAnswer: somber
+    wrongAnswers:
+    - somber
+    - sober
+    - solar
+    difficulty: 2
+  - questionText: The light was ___.
+    correctAnswer: ethereal
+    wrongAnswers:
+    - ethereal
+    - eternal
+    - ethical
+    difficulty: 2
+  - questionText: The task was ___.
+    correctAnswer: onerous
+    wrongAnswers:
+    - onerous
+    - onward
+    - only
+    difficulty: 2
+  - questionText: The change was ___.
+    correctAnswer: subtle
+    wrongAnswers:
+    - subtle
+    - subject
+    - suburb
+    difficulty: 2
+  - questionText: The feeling was ___.
+    correctAnswer: evanescent
+    wrongAnswers:
+    - evanescent
+    - evaluative
+    - evasive
+    difficulty: 2
+  - questionText: The room was ___.
+    correctAnswer: capacious
+    wrongAnswers:
+    - capacious
+    - capable
+    - capacity
+    difficulty: 2
+  - questionText: The story was ___.
+    correctAnswer: apocryphal
+    wrongAnswers:
+    - apocryphal
+    - apocalyptic
+    - apologetic
+    difficulty: 2
+  - questionText: The person was ___.
+    correctAnswer: loquacious
+    wrongAnswers:
+    - loquacious
+    - logical
+    - local
+    difficulty: 2
+  - questionText: The plan was ___.
+    correctAnswer: feasible
+    wrongAnswers:
+    - feasible
+    - fearful
+    - feast
+    difficulty: 2
+  - questionText: The sky was ___.
+    correctAnswer: azure
+    wrongAnswers:
+    - azure
+    - acute
+    - adult
+    difficulty: 2
+  - questionText: The wind was ___.
+    correctAnswer: gusty
+    wrongAnswers:
+    - gusty
+    - guilty
+    - gully
+    difficulty: 2
+  - questionText: The water was ___.
+    correctAnswer: tepid
+    wrongAnswers:
+    - tepid
+    - topic
+    - total
+    difficulty: 2
+  - questionText: I ___ a student at this university.
+    correctAnswer: am
+    wrongAnswers:
+    - is
+    - are
+    - be
+    difficulty: 0
+  - questionText: This is ___ apple.
+    correctAnswer: an
+    wrongAnswers:
+    - a
+    - the
+    - some
+    difficulty: 0
+  - questionText: They ___ to the cinema every Friday.
+    correctAnswer: go
+    wrongAnswers:
+    - goes
+    - going
+    - gone
+    difficulty: 0
+  - questionText: ___ you like pizza?
+    correctAnswer: Do
+    wrongAnswers:
+    - Does
+    - Are
+    - Is
+    difficulty: 0
+  - questionText: My father is ___ engineer.
+    correctAnswer: an
+    wrongAnswers:
+    - a
+    - the
+    - any
+    difficulty: 0
+  - questionText: Where ___ my keys?
+    correctAnswer: are
+    wrongAnswers:
+    - is
+    - am
+    - be
+    difficulty: 0
+  - questionText: I have two ___.
+    correctAnswer: brothers
+    wrongAnswers:
+    - brother
+    - brotheres
+    - brother's
+    difficulty: 0
+  - questionText: She ___ speak English very well.
+    correctAnswer: can
+    wrongAnswers:
+    - cans
+    - is
+    - does
+    difficulty: 0
+  - questionText: We ___ watching TV right now.
+    correctAnswer: are
+    wrongAnswers:
+    - is
+    - am
+    - be
+    difficulty: 0
+  - questionText: He ___ a new car last week.
+    correctAnswer: bought
+    wrongAnswers:
+    - buy
+    - buys
+    - buying
+    difficulty: 0
+  - questionText: I don't like ___ coffee.
+    correctAnswer: drinking
+    wrongAnswers:
+    - drink
+    - drinks
+    - drank
+    difficulty: 0
+  - questionText: Is ___ your book?
+    correctAnswer: this
+    wrongAnswers:
+    - these
+    - those
+    - they
+    difficulty: 0
+  - questionText: How ___ is this shirt?
+    correctAnswer: much
+    wrongAnswers:
+    - many
+    - long
+    - big
+    difficulty: 0
+  - questionText: The cat is ___ the table.
+    correctAnswer: under
+    wrongAnswers:
+    - between
+    - among
+    - in
+    difficulty: 0
+  - questionText: I ___ born in 1995.
+    correctAnswer: was
+    wrongAnswers:
+    - am
+    - were
+    - be
+    difficulty: 0
+  - questionText: Please give ___ the pen.
+    correctAnswer: me
+    wrongAnswers:
+    - I
+    - my
+    - mine
+    difficulty: 0
+  - questionText: It is very ___ today.
+    correctAnswer: hot
+    wrongAnswers:
+    - heat
+    - hotly
+    - heats
+    difficulty: 0
+  - questionText: We ___ a big house.
+    correctAnswer: have
+    wrongAnswers:
+    - has
+    - having
+    - haves
+    difficulty: 0
+  - questionText: What ___ your name?
+    correctAnswer: is
+    wrongAnswers:
+    - am
+    - are
+    - be
+    difficulty: 0
+  - questionText: I go to school ___ bus.
+    correctAnswer: by
+    wrongAnswers:
+    - with
+    - in
+    - on
+    difficulty: 0
+  - questionText: They ___ at home yesterday.
+    correctAnswer: were
+    wrongAnswers:
+    - was
+    - are
+    - been
+    difficulty: 0
+  - questionText: Look at ___ beautiful flowers!
+    correctAnswer: those
+    wrongAnswers:
+    - this
+    - that
+    - it
+    difficulty: 0
+  - questionText: I ___ like milk.
+    correctAnswer: don't
+    wrongAnswers:
+    - doesn't
+    - not
+    - am not
+    difficulty: 0
+  - questionText: She is ___ than her sister.
+    correctAnswer: taller
+    wrongAnswers:
+    - tall
+    - tallest
+    - more tall
+    difficulty: 0
+  - questionText: This is my ___ car.
+    correctAnswer: friend's
+    wrongAnswers:
+    - friend
+    - friends
+    - friendes
+    difficulty: 0
+  - questionText: We ___ to London next summer.
+    correctAnswer: will go
+    wrongAnswers:
+    - goes
+    - went
+    - going
+    difficulty: 0
+  - questionText: Can you ___ me, please?
+    correctAnswer: help
+    wrongAnswers:
+    - helps
+    - helping
+    - helped
+    difficulty: 0
+  - questionText: There ___ a book on the desk.
+    correctAnswer: is
+    wrongAnswers:
+    - are
+    - am
+    - be
+    difficulty: 0
+  - questionText: I am hungry. I want ___ to eat.
+    correctAnswer: something
+    wrongAnswers:
+    - anything
+    - nothing
+    - somewhere
+    difficulty: 0
+  - questionText: He ___ breakfast at 7 AM.
+    correctAnswer: eats
+    wrongAnswers:
+    - eat
+    - eating
+    - ate
+    difficulty: 0
+  - questionText: ___ is the weather like?
+    correctAnswer: What
+    wrongAnswers:
+    - How
+    - Which
+    - Where
+    difficulty: 0
+  - questionText: I ___ my homework every night.
+    correctAnswer: do
+    wrongAnswers:
+    - does
+    - doing
+    - did
+    difficulty: 0
+  - questionText: She has ___ hair.
+    correctAnswer: long
+    wrongAnswers:
+    - length
+    - longly
+    - longs
+    difficulty: 0
+  - questionText: Goodbye! See you ___!
+    correctAnswer: later
+    wrongAnswers:
+    - late
+    - lately
+    - latest
+    difficulty: 0
+  - questionText: If it ___ tomorrow, we will stay home.
+    correctAnswer: rains
+    wrongAnswers:
+    - will rain
+    - rain
+    - is raining
+    difficulty: 1
+  - questionText: I have lived here ___ 2010.
+    correctAnswer: since
+    wrongAnswers:
+    - for
+    - during
+    - from
+    difficulty: 1
+  - questionText: The man ___ lives next door is a doctor.
+    correctAnswer: who
+    wrongAnswers:
+    - which
+    - whom
+    - whose
+    difficulty: 1
+  - questionText: You ___ smoke here; it's prohibited.
+    correctAnswer: mustn't
+    wrongAnswers:
+    - don't have to
+    - might not
+    - shouldn't
+    difficulty: 1
+  - questionText: I ___ finished my project yet.
+    correctAnswer: haven't
+    wrongAnswers:
+    - didn't
+    - don't
+    - wasn't
+    difficulty: 1
+  - questionText: The cake was ___ by my mother.
+    correctAnswer: made
+    wrongAnswers:
+    - make
+    - making
+    - makes
+    difficulty: 1
+  - questionText: I am interested ___ learning Japanese.
+    correctAnswer: in
+    wrongAnswers:
+    - on
+    - at
+    - about
+    difficulty: 1
+  - questionText: She is used to ___ up early.
+    correctAnswer: waking
+    wrongAnswers:
+    - wake
+    - waked
+    - wakes
+    difficulty: 1
+  - questionText: I ___ better go now before it gets dark.
+    correctAnswer: had
+    wrongAnswers:
+    - would
+    - should
+    - must
+    difficulty: 1
+  - questionText: The movie was so ___ that I fell asleep.
+    correctAnswer: boring
+    wrongAnswers:
+    - bored
+    - bore
+    - bores
+    difficulty: 1
+  - questionText: He asked me where ___.
+    correctAnswer: I lived
+    wrongAnswers:
+    - do I live
+    - did I live
+    - I live
+    difficulty: 1
+  - questionText: I wish I ___ play the guitar.
+    correctAnswer: could
+    wrongAnswers:
+    - can
+    - will
+    - would
+    difficulty: 1
+  - questionText: This is the town ___ I was born.
+    correctAnswer: where
+    wrongAnswers:
+    - which
+    - that
+    - there
+    difficulty: 1
+  - questionText: I'll call you as soon as I ___.
+    correctAnswer: arrive
+    wrongAnswers:
+    - will arrive
+    - arriving
+    - arrived
+    difficulty: 1
+  - questionText: ___ being tired, he finished his work.
+    correctAnswer: Despite
+    wrongAnswers:
+    - Although
+    - Even though
+    - However
+    difficulty: 1
+  - questionText: She ___ have forgotten about the meeting.
+    correctAnswer: might
+    wrongAnswers:
+    - should
+    - ought
+    - must
+    difficulty: 1
+  - questionText: I don't mind ___ for a few minutes.
+    correctAnswer: waiting
+    wrongAnswers:
+    - to wait
+    - wait
+    - waited
+    difficulty: 1
+  - questionText: The car ___ by a professional mechanic.
+    correctAnswer: is being repaired
+    wrongAnswers:
+    - repaired
+    - is repairing
+    - repairs
+    difficulty: 1
+  - questionText: I ___ rather stay at home tonight.
+    correctAnswer: would
+    wrongAnswers:
+    - had
+    - should
+    - will
+    difficulty: 1
+  - questionText: He is old enough ___ on his own.
+    correctAnswer: to live
+    wrongAnswers:
+    - living
+    - live
+    - for living
+    difficulty: 1
+  - questionText: You ___ better see a doctor about that cough.
+    correctAnswer: had
+    wrongAnswers:
+    - would
+    - should
+    - must
+    difficulty: 1
+  - questionText: The children ___ when the lights went out.
+    correctAnswer: were playing
+    wrongAnswers:
+    - played
+    - are playing
+    - have played
+    difficulty: 1
+  - questionText: I ___ have gone to the party, but I was too tired.
+    correctAnswer: could
+    wrongAnswers:
+    - must
+    - should
+    - will
+    difficulty: 1
+  - questionText: Is there ___ juice left in the fridge?
+    correctAnswer: any
+    wrongAnswers:
+    - some
+    - a
+    - many
+    difficulty: 1
+  - questionText: She is the woman ___ daughter won the prize.
+    correctAnswer: whose
+    wrongAnswers:
+    - who
+    - whom
+    - which
+    difficulty: 1
+  - questionText: I am looking forward to ___ you.
+    correctAnswer: meeting
+    wrongAnswers:
+    - meet
+    - met
+    - be meeting
+    difficulty: 1
+  - questionText: He ___ denied stealing the money.
+    correctAnswer: firmly
+    wrongAnswers:
+    - strongly
+    - hardly
+    - fully
+    difficulty: 1
+  - questionText: I suggest ___ a break.
+    correctAnswer: taking
+    wrongAnswers:
+    - to take
+    - take
+    - should take
+    difficulty: 1
+  - questionText: By next month, I ___ for this company for five years.
+    correctAnswer: will have worked
+    wrongAnswers:
+    - will work
+    - will be working
+    - work
+    difficulty: 1
+  - questionText: I ___ used to like sushi, but now I love it.
+    correctAnswer: didn't
+    wrongAnswers:
+    - don't
+    - wasn't
+    - am not
+    difficulty: 1
+  - questionText: It was ___ a beautiful day that we went for a picnic.
+    correctAnswer: such
+    wrongAnswers:
+    - so
+    - very
+    - too
+    difficulty: 1
+  - questionText: ___ the weather is bad, the match will continue.
+    correctAnswer: Even if
+    wrongAnswers:
+    - As if
+    - Unless
+    - In case
+    difficulty: 1
+  - questionText: He has a reputation ___ being very strict.
+    correctAnswer: for
+    wrongAnswers:
+    - of
+    - in
+    - about
+    difficulty: 1
+  - questionText: The study ___ that smoking causes cancer.
+    correctAnswer: indicates
+    wrongAnswers:
+    - indicates
+    - indicates
+    - indicates
+    difficulty: 1
+  - questionText: The inherent complexity of the task ___ a more nuanced approach.
+    correctAnswer: necessitates
+    wrongAnswers:
+    - facilitates
+    - alleviates
+    - corroborates
+    difficulty: 2
+  - questionText: Hardly had the meeting started ___ the fire alarm rang.
+    correctAnswer: when
+    wrongAnswers:
+    - than
+    - then
+    - after
+    difficulty: 2
+  - questionText: Were it not for your assistance, we ___ in serious trouble.
+    correctAnswer: would be
+    wrongAnswers:
+    - will be
+    - are
+    - had been
+    difficulty: 2
+  - questionText: The candidate's argument was ___ with logical fallacies.
+    correctAnswer: rife
+    wrongAnswers:
+    - scanty
+    - devoid
+    - sparse
+    difficulty: 2
+  - questionText: Such was his ___ that he refused to admit his mistake.
+    correctAnswer: obstinacy
+    wrongAnswers:
+    - benevolence
+    - magnanimity
+    - candor
+    difficulty: 2
+  - questionText: The report provides a ___ overview of the current economic situation.
+    correctAnswer: comprehensive
+    wrongAnswers:
+    - comprehensible
+    - apprehensive
+    - reprehensible
+    difficulty: 2
+  - questionText: Scarcely ___ the stage when the audience began to cheer.
+    correctAnswer: had she reached
+    wrongAnswers:
+    - she reached
+    - she had reached
+    - did she reach
+    difficulty: 2
+  - questionText: The new law is intended to ___ the growth of small businesses.
+    correctAnswer: foster
+    wrongAnswers:
+    - falter
+    - fester
+    - forfeit
+    difficulty: 2
+  - questionText: The judge's decision was based on ___ evidence.
+    correctAnswer: irrefutable
+    wrongAnswers:
+    - irreparable
+    - irrelevant
+    - irrational
+    difficulty: 2
+  - questionText: He spoke with great ___ about the need for social reform.
+    correctAnswer: conviction
+    wrongAnswers:
+    - contradiction
+    - convection
+    - conversion
+    difficulty: 2
+  - questionText: The project was abandoned due to a ___ of funds.
+    correctAnswer: dearth
+    wrongAnswers:
+    - surplus
+    - plethora
+    - bounty
+    difficulty: 2
+  - questionText: Under no circumstances ___ the door to strangers.
+    correctAnswer: should you open
+    wrongAnswers:
+    - you should open
+    - open you
+    - you open
+    difficulty: 2
+  - questionText: The witness's testimony was ___ by the physical evidence.
+    correctAnswer: substantiated
+    wrongAnswers:
+    - subjugated
+    - submerged
+    - subsided
+    difficulty: 2
+  - questionText: Her success is ___ to her hard work and dedication.
+    correctAnswer: attributable
+    wrongAnswers:
+    - attainable
+    - attachment
+    - attractive
+    difficulty: 2
+  - questionText: The company's expansion plans were ___ by the sudden economic downturn.
+    correctAnswer: thwarted
+    wrongAnswers:
+    - triggered
+    - tended
+    - thickened
+    difficulty: 2
+  - questionText: The speaker's remarks were ___ and failed to address the main issue.
+    correctAnswer: superficial
+    wrongAnswers:
+    - substantial
+    - subtle
+    - sublime
+    difficulty: 2
+  - questionText: The contract is legally ___ once both parties have signed it.
+    correctAnswer: binding
+    wrongAnswers:
+    - bending
+    - bonding
+    - bounding
+    difficulty: 2
+  - questionText: The government has promised to ___ the tax system.
+    correctAnswer: overhaul
+    wrongAnswers:
+    - overhear
+    - overlook
+    - overtake
+    difficulty: 2
+  - questionText: The discovery of the ancient ruins was entirely ___.
+    correctAnswer: fortuitous
+    wrongAnswers:
+    - formidable
+    - fortunate
+    - fortified
+    difficulty: 2
+  - questionText: The poem is filled with ___ allusions to classical mythology.
+    correctAnswer: obscure
+    wrongAnswers:
+    - obvious
+    - oblong
+    - obscene
+    difficulty: 2
+  - questionText: He is a ___ supporter of the environmental movement.
+    correctAnswer: staunch
+    wrongAnswers:
+    - stale
+    - stark
+    - static
+    difficulty: 2
+  - questionText: The negotiations are at a critical ___.
+    correctAnswer: juncture
+    wrongAnswers:
+    - junction
+    - junction
+    - junction
+    difficulty: 2
+  - questionText: The president's speech was designed to ___ public fears.
+    correctAnswer: allay
+    wrongAnswers:
+    - alloy
+    - alley
+    - ally
+    difficulty: 2
+  - questionText: The company was accused of ___ the environment for profit.
+    correctAnswer: exploiting
+    wrongAnswers:
+    - exploring
+    - exploding
+    - exposing
+    difficulty: 2
+  - questionText: The student's essay was marked down for its ___ arguments.
+    correctAnswer: tenuous
+    wrongAnswers:
+    - tense
+    - tender
+    - tentative
+    difficulty: 2
+  - questionText: The chemical reaction ___ a large amount of heat.
+    correctAnswer: liberated
+    wrongAnswers:
+    - limited
+    - liquidated
+    - litigated
+    difficulty: 2
+  - questionText: The city's infrastructure is ___ and in need of urgent repair.
+    correctAnswer: dilapidated
+    wrongAnswers:
+    - delicated
+    - delineated
+    - delighted
+    difficulty: 2
+  - questionText: The author's prose is known for its ___ and clarity.
+    correctAnswer: brevity
+    wrongAnswers:
+    - bravery
+    - gravity
+    - levity
+    difficulty: 2
+  - questionText: The suspect remained ___ throughout the interrogation.
+    correctAnswer: evasive
+    wrongAnswers:
+    - evaluative
+    - evocative
+    - evolutionary
+    difficulty: 2
+  - questionText: The new policy has met with ___ from the local community.
+    correctAnswer: resistance
+    wrongAnswers:
+    - assistance
+    - consistence
+    - persistence
+    difficulty: 2
+  - questionText: The team's performance was ___ by a lack of coordination.
+    correctAnswer: hindered
+    wrongAnswers:
+    - hastened
+    - honored
+    - harnessed
+    difficulty: 2
+  - questionText: The artist's work is often described as ___.
+    correctAnswer: enigmatic
+    wrongAnswers:
+    - energetic
+    - emphatic
+    - ecstatic
+    difficulty: 2
+  - questionText: She ____ to the library every afternoon to study for her exams.
+    correctAnswer: goes
+    wrongAnswers:
+    - go
+    - going
+    - gone
+    difficulty: 0
+  - questionText: I don't have ____ money in my wallet right now.
+    correctAnswer: any
+    wrongAnswers:
+    - some
+    - many
+    - a
+    difficulty: 0
+  - questionText: Which word is an adjective?
+    correctAnswer: Beautiful
+    wrongAnswers:
+    - Quickly
+    - Happiness
+    - Run
+    difficulty: 0
+  - questionText: ____ you seen the new professor yet?
+    correctAnswer: Have
+    wrongAnswers:
+    - Has
+    - Do
+    - Did
+    difficulty: 0
+  - questionText: London is ____ than Manchester.
+    correctAnswer: bigger
+    wrongAnswers:
+    - more big
+    - biggest
+    - as big
+    difficulty: 0
+  - questionText: We usually have lunch ____ noon.
+    correctAnswer: at
+    wrongAnswers:
+    - in
+    - on
+    - to
+    difficulty: 0
+  - questionText: What is the plural form of 'child'?
+    correctAnswer: Children
+    wrongAnswers:
+    - Childs
+    - Childrens
+    - Childes
+    difficulty: 0
+  - questionText: 'Choose the correct spelling:'
+    correctAnswer: Receive
+    wrongAnswers:
+    - Recieve
+    - Receve
+    - Riceive
+    difficulty: 0
+  - questionText: Yesterday, I ____ a very interesting article about AI.
+    correctAnswer: read
+    wrongAnswers:
+    - reads
+    - reading
+    - red
+    difficulty: 0
+  - questionText: Is there ____ orange on the table?
+    correctAnswer: an
+    wrongAnswers:
+    - a
+    - some
+    - the
+    difficulty: 0
+  - questionText: They ____ playing football when it started to rain.
+    correctAnswer: were
+    wrongAnswers:
+    - was
+    - are
+    - been
+    difficulty: 0
+  - questionText: My sister is a doctor. ____ works in a large hospital.
+    correctAnswer: She
+    wrongAnswers:
+    - He
+    - They
+    - It
+    difficulty: 0
+  - questionText: What is the opposite of 'expensive'?
+    correctAnswer: Cheap
+    wrongAnswers:
+    - Fast
+    - Small
+    - Easy
+    difficulty: 0
+  - questionText: I ____ drink coffee, but I prefer tea in the morning.
+    correctAnswer: sometimes
+    wrongAnswers:
+    - never
+    - every
+    - once
+    difficulty: 0
+  - questionText: How ____ books did you buy?
+    correctAnswer: many
+    wrongAnswers:
+    - much
+    - long
+    - any
+    difficulty: 0
+  - questionText: Where ____ you live?
+    correctAnswer: do
+    wrongAnswers:
+    - are
+    - does
+    - is
+    difficulty: 0
+  - questionText: I am ____ to the cinema tonight.
+    correctAnswer: going
+    wrongAnswers:
+    - go
+    - goes
+    - gone
+    difficulty: 0
+  - questionText: Please listen ____ me carefully.
+    correctAnswer: to
+    wrongAnswers:
+    - at
+    - for
+    - with
+    difficulty: 0
+  - questionText: This is ____ car I have ever driven.
+    correctAnswer: the best
+    wrongAnswers:
+    - goodest
+    - better
+    - the most good
+    difficulty: 0
+  - questionText: Look! The sun ____ rising.
+    correctAnswer: is
+    wrongAnswers:
+    - are
+    - am
+    - be
+    difficulty: 0
+  - questionText: If I ____ more time, I would join the student club.
+    correctAnswer: had
+    wrongAnswers:
+    - have
+    - will have
+    - would have
+    difficulty: 1
+  - questionText: The results of the study were ____ with previous research findings.
+    correctAnswer: consistent
+    wrongAnswers:
+    - constant
+    - concerned
+    - contained
+    difficulty: 1
+  - questionText: By the time the professor arrived, the students ____ for twenty
+      minutes.
+    correctAnswer: had been waiting
+    wrongAnswers:
+    - were waiting
+    - have waited
+    - waited
+    difficulty: 1
+  - questionText: It is essential that every student ____ a valid ID card.
+    correctAnswer: carry
+    wrongAnswers:
+    - carries
+    - is carrying
+    - carried
+    difficulty: 1
+  - questionText: Despite ____ the exam was difficult, most students passed.
+    correctAnswer: the fact that
+    wrongAnswers:
+    - although
+    - even though
+    - of
+    difficulty: 1
+  - questionText: The seminar was ____ because the speaker was very engaging.
+    correctAnswer: informative
+    wrongAnswers:
+    - information
+    - informed
+    - inform
+    difficulty: 1
+  - questionText: I look forward to ____ you at the conference next month.
+    correctAnswer: seeing
+    wrongAnswers:
+    - see
+    - seen
+    - be seeing
+    difficulty: 1
+  - questionText: Hardly ____ the room when the phone rang.
+    correctAnswer: had he entered
+    wrongAnswers:
+    - he entered
+    - he had entered
+    - did he enter
+    difficulty: 1
+  - questionText: The manager decided to ____ the meeting until next Friday.
+    correctAnswer: postpone
+    wrongAnswers:
+    - cancel
+    - prevent
+    - suspend
+    difficulty: 1
+  - questionText: The more you practice, ____ you will become at speaking English.
+    correctAnswer: the better
+    wrongAnswers:
+    - the best
+    - better
+    - more better
+    difficulty: 1
+  - questionText: None of the students ____ able to solve the final math problem.
+    correctAnswer: were
+    wrongAnswers:
+    - wasn't
+    - is
+    - has
+    difficulty: 1
+  - questionText: She succeeded in ____ the scholarship after three attempts.
+    correctAnswer: obtaining
+    wrongAnswers:
+    - obtain
+    - to obtain
+    - obtained
+    difficulty: 1
+  - questionText: Would you mind ____ the window? It's getting cold.
+    correctAnswer: closing
+    wrongAnswers:
+    - to close
+    - close
+    - closed
+    difficulty: 1
+  - questionText: The city council is considering ____ a new park in the center.
+    correctAnswer: building
+    wrongAnswers:
+    - to build
+    - build
+    - built
+    difficulty: 1
+  - questionText: He is believed ____ the richest person in the country.
+    correctAnswer: to be
+    wrongAnswers:
+    - is
+    - being
+    - that he is
+    difficulty: 1
+  - questionText: I wish I ____ more attention during the lecture yesterday.
+    correctAnswer: had paid
+    wrongAnswers:
+    - paid
+    - have paid
+    - would pay
+    difficulty: 1
+  - questionText: The company ____ significant changes since the new CEO took over.
+    correctAnswer: has undergone
+    wrongAnswers:
+    - underwent
+    - undergoes
+    - is undergoing
+    difficulty: 1
+  - questionText: Neither the teacher nor the students ____ aware of the schedule
+      change.
+    correctAnswer: were
+    wrongAnswers:
+    - was
+    - is
+    - be
+    difficulty: 1
+  - questionText: Could you tell me where ____?
+    correctAnswer: the library is
+    wrongAnswers:
+    - is the library
+    - the library was
+    - does the library be
+    difficulty: 1
+  - questionText: I would rather you ____ tell anyone about this secret.
+    correctAnswer: didn't
+    wrongAnswers:
+    - don't
+    - won't
+    - not
+    difficulty: 1
+  - questionText: The pervasive nature of social media has ____ altered our perception
+      of privacy.
+    correctAnswer: irrevocably
+    wrongAnswers:
+    - irreversibly
+    - irrationally
+    - irresistibly
+    difficulty: 2
+  - questionText: Not until the late 19th century ____ to realize the importance
+      of bacteria.
+    correctAnswer: did scientists begin
+    wrongAnswers:
+    - scientists began
+    - scientists did begin
+    - had scientists begun
+    difficulty: 2
+  - questionText: Such was the ____ of the storm that many trees were uprooted.
+    correctAnswer: intensity
+    wrongAnswers:
+    - intense
+    - intenseness
+    - intension
+    difficulty: 2
+  - questionText: Had it not been for the lawyer's quick thinking, the case ____
+      lost.
+    correctAnswer: would have been
+    wrongAnswers:
+    - was
+    - will have been
+    - would be
+    difficulty: 2
+  - questionText: "The author\u2019s latest novel is a ____ critique of modern consumerist
+      culture."
+    correctAnswer: scathing
+    wrongAnswers:
+    - soothing
+    - sketchy
+    - shallow
+    difficulty: 2
+  - questionText: The government's refusal to compromise served only to ____ the
+      protesters.
+    correctAnswer: exasperate
+    wrongAnswers:
+    - extricate
+    - exonerate
+    - exaggerate
+    difficulty: 2
+  - questionText: Little ____ that their conversation was being recorded.
+    correctAnswer: did they know
+    wrongAnswers:
+    - they knew
+    - they had known
+    - had they known
+    difficulty: 2
+  - questionText: The research findings are ____ with the hypothesis proposed at
+      the start.
+    correctAnswer: commensurate
+    wrongAnswers:
+    - collaborative
+    - comprehensive
+    - comparative
+    difficulty: 2
+  - questionText: The CEO's speech was ____ with metaphors about sailing and navigation.
+    correctAnswer: replete
+    wrongAnswers:
+    - related
+    - repeated
+    - resorted
+    difficulty: 2
+  - questionText: The negotiations reached an ____ when neither side agreed to lower
+      their demands.
+    correctAnswer: impasse
+    wrongAnswers:
+    - impact
+    - impetus
+    - implication
+    difficulty: 2
+  - questionText: He was ____ for his contributions to the field of quantum mechanics.
+    correctAnswer: lauded
+    wrongAnswers:
+    - loathed
+    - labeled
+    - lured
+    difficulty: 2
+  - questionText: I found the movie's plot to be incredibly ____ and predictable.
+    correctAnswer: trite
+    wrongAnswers:
+    - tight
+    - tough
+    - trim
+    difficulty: 2
+  - questionText: Under no circumstances ____ to leave the premises without permission.
+    correctAnswer: are you
+    wrongAnswers:
+    - you are
+    - should you
+    - can you
+    difficulty: 2
+  - questionText: "The suspect\u2019s alibi was ____ by the security footage found
+      later."
+    correctAnswer: corroborated
+    wrongAnswers:
+    - collaborated
+    - condoned
+    - contradicted
+    difficulty: 2
+  - questionText: She has an ____ ability to sense when something is wrong.
+    correctAnswer: uncanny
+    wrongAnswers:
+    - unlikely
+    - unseen
+    - unusual
+    difficulty: 2
+  - questionText: The artist's work is characterized by a ____ attention to detail.
+    correctAnswer: meticulous
+    wrongAnswers:
+    - mediocre
+    - mercurial
+    - melancholy
+    difficulty: 2
+  - questionText: The economic ____ caused many small businesses to close permanently.
+    correctAnswer: recession
+    wrongAnswers:
+    - reception
+    - regression
+    - rejection
+    difficulty: 2
+  - questionText: The witness provided a ____ account of the incident to the police.
+    correctAnswer: lucid
+    wrongAnswers:
+    - lurid
+    - lukewarm
+    - luscious
+    difficulty: 2
+  - questionText: Environmental degradation is often the ____ result of industrial
+      expansion.
+    correctAnswer: inevitable
+    wrongAnswers:
+    - inedible
+    - ineffable
+    - inept
+    difficulty: 2
+  - questionText: He spoke with such ____ that everyone in the room was convinced.
+    correctAnswer: eloquence
+    wrongAnswers:
+    - elegance
+    - elation
+    - evasion
+    difficulty: 2
+  - questionText: 'Person A: Is this seat taken?
+
+      Person B: No, it isn''t.
+      Please, go ahead.'
+    correctAnswer: Thank you very much.
+    wrongAnswers:
+    - I don't think so.
+    - Yes, it is.
+    - Where are you going?
+    difficulty: 0
+  - questionText: 'Person A: How do you do?
+
+      Person B: ________________'
+    correctAnswer: How do you do?
+    wrongAnswers:
+    - I am fine, thank you.
+    - Nice to meet you.
+    - I am a student.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Necessary
+    wrongAnswers:
+    - Neccessary
+    - Necesary
+    - Nicesary
+    difficulty: 0
+  - questionText: 'Person A: Can I help you find something?
+
+      Person B: ________________'
+    correctAnswer: No thanks, I'm just looking.
+    wrongAnswers:
+    - Yes, you are helping.
+    - I am finding a book.
+    - It is over there.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Calendar
+    wrongAnswers:
+    - Calender
+    - Calandar
+    - Celendar
+    difficulty: 0
+  - questionText: 'Person A: What''s the weather like today?
+
+      Person B: It''s
+      quite sunny and warm.'
+    correctAnswer: That's great to hear!
+    wrongAnswers:
+    - I like rain.
+    - Where is the sun?
+    - It is 5 o'clock.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Business
+    wrongAnswers:
+    - Buisness
+    - Busyness
+    - Bisness
+    difficulty: 0
+  - questionText: 'Person A: Would you like some more tea?
+
+      Person B: ________________'
+    correctAnswer: Yes, please. Just a little.
+    wrongAnswers:
+    - No, I don't like.
+    - You are welcome.
+    - It is on the table.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Library
+    wrongAnswers:
+    - Libary
+    - Librery
+    - Librarry
+    difficulty: 0
+  - questionText: 'Person A: I''m sorry I''m late for the lecture.
+
+      Person
+      B: ________________'
+    correctAnswer: That's alright. Have a seat.
+    wrongAnswers:
+    - You are late.
+    - Why are you here?
+    - I am sorry too.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Beginning
+    wrongAnswers:
+    - Begining
+    - Begining
+    - Beegining
+    difficulty: 0
+  - questionText: 'Person A: Excuse me, where is the nearest bank?
+
+      Person
+      B: ________________'
+    correctAnswer: It's just around the corner.
+    wrongAnswers:
+    - I have no money.
+    - The bank is closed.
+    - I am going there.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Believe
+    wrongAnswers:
+    - Beleive
+    - Belive
+    - Beleeve
+    difficulty: 0
+  - questionText: 'Person A: Have a nice weekend!
+
+      Person B: ________________'
+    correctAnswer: Thanks, you too!
+    wrongAnswers:
+    - Yes, it is nice.
+    - I will go home.
+    - The weekend is over.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Friend
+    wrongAnswers:
+    - Freind
+    - Frind
+    - Frend
+    difficulty: 0
+  - questionText: 'Person A: What do you do for a living?
+
+      Person B: ________________'
+    correctAnswer: I work as a software engineer.
+    wrongAnswers:
+    - I am living in London.
+    - I am doing well.
+    - I like my job.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Address
+    wrongAnswers:
+    - Adress
+    - Addres
+    - Adres
+    difficulty: 0
+  - questionText: "Person A: I\u2019ve decided to drop out of the chemistry course.\r\nPerson
+      B: Are you sure? You\u2019ve put so much effort into it already."
+    correctAnswer: I know, but I find it far too demanding.
+    wrongAnswers:
+    - Yes, I like chemistry.
+    - The teacher is very nice.
+    - I will buy a new book.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Accommodation
+    wrongAnswers:
+    - Acommodation
+    - Accomodation
+    - Acomodation
+    difficulty: 1
+  - questionText: 'Person A: Do you think the university will extend the deadline?
+
+      Person
+      B: ________________'
+    correctAnswer: "It\u2019s highly unlikely given the current policy."
+    wrongAnswers:
+    - The deadline is tomorrow.
+    - I am writing my essay.
+    - Yes, I think so.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Questionnaire
+    wrongAnswers:
+    - Questionaire
+    - Questionnaire
+    - Questionare
+    difficulty: 1
+  - questionText: 'Person A: We need to finalize the presentation by tomorrow.
+
+      Person
+      B: ________________'
+    correctAnswer: "I\u2019ll stay late tonight to make sure it\u2019s finished."
+    wrongAnswers:
+    - The presentation is good.
+    - Tomorrow is Friday.
+    - I don't like presenting.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Occurrence
+    wrongAnswers:
+    - Occurence
+    - Occurance
+    - Occurrance
+    difficulty: 1
+  - questionText: 'Person A: I''m struggling to keep up with the reading list.
+
+      Person
+      B: Have you tried setting aside a specific time each day?'
+    correctAnswer: That might help, but there's just so much of it.
+    wrongAnswers:
+    - I like reading books.
+    - The library is very quiet.
+    - No, I haven't read it.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Rhythm
+    wrongAnswers:
+    - Rythm
+    - Rithm
+    - Rhythum
+    difficulty: 1
+  - questionText: 'Person A: Could you lend me a hand with this equipment?
+
+      Person
+      B: ________________'
+    correctAnswer: Certainly, where do you want me to put it?
+    wrongAnswers:
+    - I have two hands.
+    - The equipment is heavy.
+    - Yes, it is mine.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Separate
+    wrongAnswers:
+    - Seperate
+    - Saparate
+    - Seperet
+    difficulty: 1
+  - questionText: 'Person A: How did your job interview go?
+
+      Person B: ________________'
+    correctAnswer: Better than expected, though the questions were tough.
+    wrongAnswers:
+    - I am looking for a job.
+    - The office is in the city.
+    - I wore a suit.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Successful
+    wrongAnswers:
+    - Sucessful
+    - Successfull
+    - Successfull
+    difficulty: 1
+  - questionText: 'Person A: I don''t think we''ve met before. I''m Sarah.
+
+      Person
+      B: ________________'
+    correctAnswer: "It\u2019s a pleasure to meet you, Sarah. I\u2019m James."
+    wrongAnswers:
+    - I am Sarah too.
+    - Where do you live?
+    - Yes, we met yesterday.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Environment
+    wrongAnswers:
+    - Enviroment
+    - Enviornment
+    - Environmant
+    difficulty: 1
+  - questionText: 'Person A: What are your thoughts on the new campus facilities?
+
+      Person
+      B: ________________'
+    correctAnswer: Overall, they are a significant improvement.
+    wrongAnswers:
+    - I go to campus every day.
+    - The library is big.
+    - I like the food.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Maintenance
+    wrongAnswers:
+    - Maintainance
+    - Maintenence
+    - Maintenanse
+    difficulty: 1
+  - questionText: "Person A: I\u2019m really nervous about the oral exam.\r\nPerson
+      B: Just stay calm and take your time answering."
+    correctAnswer: "I\u2019ll try, but my mind often goes blank."
+    wrongAnswers:
+    - The exam is in English.
+    - I am a good student.
+    - The teacher is strict.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Experience
+    wrongAnswers:
+    - Experiance
+    - Experiense
+    - Expirience
+    difficulty: 1
+  - questionText: "Person A: The CEO\u2019s proposal seems somewhat radical, don\u2019t
+      you think?\r\nPerson B: ________________"
+    correctAnswer: "On the contrary, I believe it\u2019s the most pragmatic solution."
+    wrongAnswers:
+    - Yes, he is a very nice man.
+    - The office is on the top floor.
+    - We need more money.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Manoeuvre
+    wrongAnswers:
+    - Maneuver
+    - Manoeuver
+    - Manouver
+    difficulty: 2
+  - questionText: 'Person A: I fear the ramifications of this policy will be felt
+      for years.
+
+      Person B: ________________'
+    correctAnswer: That is a valid concern, though some experts disagree.
+    wrongAnswers:
+    - The policy is very long.
+    - I feel the same way.
+    - Yes, it is a new rule.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Conscientious
+    wrongAnswers:
+    - Consciensious
+    - Conscientous
+    - Consientious
+    difficulty: 2
+  - questionText: 'Person A: Do you think his research withstands rigorous scrutiny?
+
+      Person
+      B: ________________'
+    correctAnswer: To be honest, several flaws in his methodology were apparent.
+    wrongAnswers:
+    - He works at the university.
+    - His research is about history.
+    - Yes, he is a hard worker.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Hierarchical
+    wrongAnswers:
+    - Heirarchical
+    - Hierarkical
+    - Hierarcical
+    difficulty: 2
+  - questionText: 'Person A: Her performance was nothing short of exemplary.
+
+      Person
+      B: ________________'
+    correctAnswer: Indeed, she sets a very high standard for everyone else.
+    wrongAnswers:
+    - She is a very good singer.
+    - The show was at 8 PM.
+    - I enjoyed the play.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Liaison
+    wrongAnswers:
+    - Liaison
+    - Liason
+    - Liaisonn
+    difficulty: 2
+  - questionText: 'Person A: The intricate details of the contract are somewhat overwhelming.
+
+      Person
+      B: ________________'
+    correctAnswer: Perhaps we should consult a legal expert to clarify them.
+    wrongAnswers:
+    - The contract is ten pages long.
+    - I don't like reading.
+    - Yes, it is very detailed.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Miscellaneous
+    wrongAnswers:
+    - Miscellanous
+    - Miscelaneous
+    - Miscellanious
+    difficulty: 2
+  - questionText: 'Person A: It''s imperative that we maintain objectivity throughout
+      the study.
+
+      Person B: ________________'
+    correctAnswer: I couldn't agree more; personal bias must be eliminated.
+    wrongAnswers:
+    - Objectivity is very important.
+    - We are studying biology.
+    - Yes, the study is difficult.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Pharaoh
+    wrongAnswers:
+    - Pharoah
+    - Pharao
+    - Pharo
+    difficulty: 2
+  - questionText: 'Person A: The sudden surge in market volatility has caught many
+      off guard.
+
+      Person B: ________________'
+    correctAnswer: "It\u2019s certainly a precarious time for investors."
+    wrongAnswers:
+    - The market is open now.
+    - I don't have any stocks.
+    - Yes, it is very surprising.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Pneumonia
+    wrongAnswers:
+    - Numonia
+    - Pnumonia
+    - Pneumonea
+    difficulty: 2
+  - questionText: 'Person A: His contribution to the field of linguistics is truly
+      unparalleled.
+
+      Person B: ________________'
+    correctAnswer: Absolutely, he has revolutionized our understanding of syntax.
+    wrongAnswers:
+    - He speaks five languages.
+    - Linguistics is a hard subject.
+    - Yes, he is very famous.
+    difficulty: 2
+  - questionText: 'Person A: I''m really sorry for the mess.
+
+      Person B: ________________'
+    correctAnswer: Don't worry about it, I'll help you clean up.
+    wrongAnswers:
+    - Yes, it is a mess.
+    - I am sorry too.
+    - Where is the broom?
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Tomorrow
+    wrongAnswers:
+    - Tommorrow
+    - Tomorow
+    - Toomorrow
+    difficulty: 0
+  - questionText: 'Person A: Can you tell me the time, please?
+
+      Person B: ________________'
+    correctAnswer: It's exactly half past four.
+    wrongAnswers:
+    - I have a watch.
+    - The time is time.
+    - Yes, I can.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Beautiful
+    wrongAnswers:
+    - Beatiful
+    - Beautifull
+    - Butiful
+    difficulty: 0
+  - questionText: 'Person A: Would you mind opening the window?
+
+      Person B:
+      ________________'
+    correctAnswer: Not at all, it's quite stuffy in here.
+    wrongAnswers:
+    - Yes, please.
+    - I am cold.
+    - The window is glass.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Daughter
+    wrongAnswers:
+    - Dauther
+    - Daugter
+    - Doughter
+    difficulty: 0
+  - questionText: 'Person A: How was your flight?
+
+      Person B: ________________'
+    correctAnswer: It was a bit bumpy, but we arrived on time.
+    wrongAnswers:
+    - I like flying.
+    - The airport is big.
+    - I am a pilot.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Hospital
+    wrongAnswers:
+    - Hospitel
+    - Hospitall
+    - Hospitle
+    difficulty: 0
+  - questionText: 'Person A: Is it okay if I use your phone?
+
+      Person B: ________________'
+    correctAnswer: Sure, go ahead. The battery is almost full.
+    wrongAnswers:
+    - My phone is black.
+    - I am calling my mom.
+    - No, it is a phone.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Kitchen
+    wrongAnswers:
+    - Kichen
+    - Kitchin
+    - Kittchen
+    difficulty: 0
+  - questionText: 'Person A: Do you have any siblings?
+
+      Person B: ________________'
+    correctAnswer: Yes, I have an older brother and a younger sister.
+    wrongAnswers:
+    - I have a dog.
+    - My parents are doctors.
+    - I live in a house.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Mountain
+    wrongAnswers:
+    - Mountin
+    - Mauntain
+    - Mountane
+    difficulty: 0
+  - questionText: 'Person A: Have you seen my glasses anywhere?
+
+      Person B:
+      ________________'
+    correctAnswer: I think I saw them on the kitchen counter.
+    wrongAnswers:
+    - You wear glasses.
+    - I cannot see.
+    - They are new.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Orange
+    wrongAnswers:
+    - Oranje
+    - Orenge
+    - Orangee
+    difficulty: 0
+  - questionText: 'Person A: What''s your favorite subject?
+
+      Person B: ________________'
+    correctAnswer: I've always been fascinated by history.
+    wrongAnswers:
+    - I am a student.
+    - The classroom is small.
+    - History is old.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Purple
+    wrongAnswers:
+    - Purpul
+    - Perple
+    - Purpel
+    difficulty: 0
+  - questionText: 'Person A: Let''s go to the cinema tonight.
+
+      Person B: ________________'
+    correctAnswer: That sounds like a great idea!
+    wrongAnswers:
+    - I like movies.
+    - The cinema is far.
+    - What is the time?
+    difficulty: 0
+  - questionText: 'Person A: I can''t believe how much the tuition fees have increased.
+
+      Person
+      B: ________________'
+    correctAnswer: It's becoming increasingly difficult for students to afford it.
+    wrongAnswers:
+    - The university is very old.
+    - I am studying hard.
+    - I have no money.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Aggressive
+    wrongAnswers:
+    - Agessive
+    - Aggresive
+    - Agresive
+    difficulty: 1
+  - questionText: 'Person A: Did you manage to get a copy of the lecture notes?
+
+      Person
+      B: ________________'
+    correctAnswer: Yes, I'll send them to you via email this evening.
+    wrongAnswers:
+    - The professor is very smart.
+    - I like taking notes.
+    - The lecture was long.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Committee
+    wrongAnswers:
+    - Comittee
+    - Committe
+    - Comitee
+    difficulty: 1
+  - questionText: 'Person A: Do you think social media has a negative impact on our
+      mental health?
+
+      Person B: ________________'
+    correctAnswer: It certainly can if it's used excessively.
+    wrongAnswers:
+    - I have a Facebook account.
+    - My phone is always on.
+    - Social media is fun.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Millennium
+    wrongAnswers:
+    - Millenium
+    - Milenium
+    - Milennium
+    difficulty: 1
+  - questionText: 'Person A: I''m considering applying for a scholarship abroad.
+
+      Person
+      B: ________________'
+    correctAnswer: That's a wonderful opportunity; you should definitely go for it.
+    wrongAnswers:
+    - I like traveling.
+    - Which country is it?
+    - The scholarship is big.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Embarrass
+    wrongAnswers:
+    - Embaras
+    - Emarrass
+    - Embarras
+    difficulty: 1
+  - questionText: 'Person A: How are you finding the new curriculum so far?
+
+      Person
+      B: ________________'
+    correctAnswer: It's quite challenging, but I find it very engaging.
+    wrongAnswers:
+    - I am a teacher.
+    - The school is new.
+    - I like my classmates.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Guarantee
+    wrongAnswers:
+    - Garantie
+    - Garantee
+    - Guarantie
+    difficulty: 1
+  - questionText: 'Person A: I''m really struggling with my time management.
+
+      Person
+      B: ________________'
+    correctAnswer: Maybe you should try using a digital planner to organize your
+      tasks.
+    wrongAnswers:
+    - I have a watch.
+    - What is the time?
+    - I am busy too.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Harass
+    wrongAnswers:
+    - Harrass
+    - Haras
+    - Harras
+    difficulty: 1
+  - questionText: 'Person A: Do you think robots will eventually replace humans in
+      the workforce?
+
+      Person B: ________________'
+    correctAnswer: In some sectors perhaps, but human creativity remains essential.
+    wrongAnswers:
+    - I like robots.
+    - My computer is fast.
+    - I work in an office.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Independent
+    wrongAnswers:
+    - Independant
+    - Independant
+    - Independit
+    difficulty: 1
+  - questionText: 'Person A: I''m not sure if I should major in economics or sociology.
+
+      Person
+      B: ________________'
+    correctAnswer: Why don't you talk to an academic advisor about your career goals?
+    wrongAnswers:
+    - I like both subjects.
+    - The university is big.
+    - Sociology is interesting.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Jewellery
+    wrongAnswers:
+    - Jewelery
+    - Jewellry
+    - Jewlery
+    difficulty: 1
+  - questionText: 'Person A: The presentation went much better than I had anticipated.
+
+      Person
+      B: ________________'
+    correctAnswer: I'm glad to hear that; all your hard work paid off.
+    wrongAnswers:
+    - The room was full.
+    - I was nervous too.
+    - The topic was easy.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Parallel
+    wrongAnswers:
+    - Paralell
+    - Parallell
+    - Parellel
+    difficulty: 1
+  - questionText: 'Person A: The implications of this study are quite profound, aren''t
+      they?
+
+      Person B: ________________'
+    correctAnswer: Indeed, they challenge many of our long-held assumptions.
+    wrongAnswers:
+    - The study is very long.
+    - I am a scientist.
+    - Yes, I agree with you.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Playwright
+    wrongAnswers:
+    - Playwrite
+    - Playright
+    - Playwrit
+    difficulty: 2
+  - questionText: 'Person A: It''s vital that we remain impartial during the selection
+      process.
+
+      Person B: ________________'
+    correctAnswer: Absolutely, any hint of favoritism would undermine the integrity
+      of the results.
+    wrongAnswers:
+    - I like all the candidates.
+    - We are in a meeting.
+    - Yes, it is important.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Privilege
+    wrongAnswers:
+    - Priviledge
+    - Privillege
+    - Privelege
+    difficulty: 2
+  - questionText: 'Person A: Her argument was predicated on a fundamental misunderstanding
+      of the theory.
+
+      Person B: ________________'
+    correctAnswer: That explains why her conclusions were so controversial.
+    wrongAnswers:
+    - She is a very smart woman.
+    - The theory is difficult.
+    - I didn't listen to her.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Questionnaire
+    wrongAnswers:
+    - Questionaire
+    - Questionnaire
+    - Questionare
+    difficulty: 2
+  - questionText: 'Person A: The government''s response to the crisis has been criticized
+      as inadequate.
+
+      Person B: ________________'
+    correctAnswer: Many argue that more decisive action should have been taken much
+      earlier.
+    wrongAnswers:
+    - The crisis is over now.
+    - I saw the news.
+    - The president is on TV.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Supersede
+    wrongAnswers:
+    - Supercede
+    - Supersid
+    - Superceed
+    difficulty: 2
+  - questionText: 'Person A: Do you think the current economic climate is conducive
+      to starting a new business?
+
+      Person B: ________________'
+    correctAnswer: It's certainly risky, given the high level of market uncertainty.
+    wrongAnswers:
+    - I want to be rich.
+    - The weather is nice.
+    - I have a good idea.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Threshold
+    wrongAnswers:
+    - Threshhold
+    - Threshhold
+    - Thresholde
+    difficulty: 2
+  - questionText: 'Person A: His latest novel has been met with widespread critical
+      acclaim.
+
+      Person B: ________________'
+    correctAnswer: It's well-deserved; his prose is both elegant and thought-provoking.
+    wrongAnswers:
+    - I like reading books.
+    - The book is very thick.
+    - It's on the bestseller list.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Vacuum
+    wrongAnswers:
+    - Vaccum
+    - Vacume
+    - Vacuume
+    difficulty: 2
+  - questionText: 'Person A: The complexity of the problem necessitates a multi-disciplinary
+      approach.
+
+      Person B: ________________'
+    correctAnswer: I agree; no single field of study can provide a complete solution.
+    wrongAnswers:
+    - The problem is hard.
+    - We need more time.
+    - I am a mathematician.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Weather
+    wrongAnswers:
+    - Wether
+    - Whether
+    - Wheather
+    difficulty: 2
+  - questionText: 'Person A: Her speech was characterized by a remarkable degree
+      of eloquence and poise.
+
+      Person B: ________________'
+    correctAnswer: She truly captivated the audience with her articulate delivery.
+    wrongAnswers:
+    - She wore a nice dress.
+    - The hall was very big.
+    - I heard her clearly.
+    difficulty: 2
+  - questionText: 'Person A: I''m really tired today.
+
+      Person B: ________________'
+    correctAnswer: You should go to bed early tonight.
+    wrongAnswers:
+    - I am tired too.
+    - Why are you tired?
+    - The sun is bright.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Receive
+    wrongAnswers:
+    - Recieve
+    - Receve
+    - Resieve
+    difficulty: 0
+  - questionText: 'Person A: Can I borrow your pen for a second?
+
+      Person B:
+      ________________'
+    correctAnswer: Sure, here you go.
+    wrongAnswers:
+    - I have a pen.
+    - It is blue.
+    - No, it is a pencil.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Until
+    wrongAnswers:
+    - Untill
+    - Untile
+    - Untel
+    difficulty: 0
+  - questionText: 'Person A: Where did you go for your holidays?
+
+      Person B:
+      ________________'
+    correctAnswer: We spent a week in the mountains.
+    wrongAnswers:
+    - I like holidays.
+    - The weather was hot.
+    - I am going tomorrow.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Animal
+    wrongAnswers:
+    - Anemel
+    - Animle
+    - Anemall
+    difficulty: 0
+  - questionText: 'Person A: Do you like Italian food?
+
+      Person B: ________________'
+    correctAnswer: Yes, I especially love pasta and pizza.
+    wrongAnswers:
+    - I am Italian.
+    - The restaurant is closed.
+    - I eat food every day.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Believe
+    wrongAnswers:
+    - Beleive
+    - Belive
+    - Beleeve
+    difficulty: 0
+  - questionText: 'Person A: How long does it take to get to the city center?
+
+      Person
+      B: ________________'
+    correctAnswer: It usually takes about twenty minutes by bus.
+    wrongAnswers:
+    - The city is very big.
+    - I am going there now.
+    - The bus is yellow.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Country
+    wrongAnswers:
+    - Contry
+    - Countrey
+    - Cuntry
+    difficulty: 0
+  - questionText: 'Person A: Nice to meet you.
+
+      Person B: ________________'
+    correctAnswer: Nice to meet you too.
+    wrongAnswers:
+    - I am fine.
+    - Thank you.
+    - How are you?
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: February
+    wrongAnswers:
+    - Febuary
+    - Feburary
+    - Februery
+    difficulty: 0
+  - questionText: 'Person A: Can you swim?
+
+      Person B: ________________'
+    correctAnswer: Yes, I learned when I was a child.
+    wrongAnswers:
+    - The water is cold.
+    - I like the pool.
+    - Swim is good.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Doctor
+    wrongAnswers:
+    - Docter
+    - Doctore
+    - Doktor
+    difficulty: 0
+  - questionText: 'Person A: What''s the matter?
+
+      Person B: ________________'
+    correctAnswer: I've got a terrible headache.
+    wrongAnswers:
+    - I am fine.
+    - It is a matter.
+    - Nothing is the matter.
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: People
+    wrongAnswers:
+    - Peple
+    - Peopal
+    - Peepel
+    difficulty: 0
+  - questionText: 'Person A: I think we should focus more on practical skills in
+      our seminars.
+
+      Person B: ________________'
+    correctAnswer: I agree; theory is important, but application is vital.
+    wrongAnswers:
+    - The seminar is at 10 AM.
+    - I like the professor.
+    - The room is too small.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Knowledge
+    wrongAnswers:
+    - Knowlege
+    - Knowlede
+    - Knolwedge
+    difficulty: 1
+  - questionText: 'Person A: Have you finished your research proposal yet?
+
+      Person
+      B: ________________'
+    correctAnswer: Not quite, I'm still refining the methodology section.
+    wrongAnswers:
+    - Research is very interesting.
+    - I have a lot of books.
+    - The library is quiet.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Foreign
+    wrongAnswers:
+    - Foriegn
+    - Forein
+    - Forreign
+    difficulty: 1
+  - questionText: 'Person A: Do you think online learning is as effective as face-to-face
+      instruction?
+
+      Person B: ________________'
+    correctAnswer: It offers flexibility, but it lacks the social interaction of
+      a classroom.
+    wrongAnswers:
+    - I have a laptop.
+    - The internet is fast.
+    - I like my teacher.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Height
+    wrongAnswers:
+    - Hieght
+    - Heigth
+    - Hait
+    difficulty: 1
+  - questionText: 'Person A: I''m worried about the upcoming presentation.
+
+      Person
+      B: ________________'
+    correctAnswer: Don't be; you've prepared thoroughly and you know the subject
+      well.
+    wrongAnswers:
+    - The presentation is on Friday.
+    - I am nervous too.
+    - The room is big.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Leisure
+    wrongAnswers:
+    - Liesure
+    - Leisur
+    - Leasure
+    difficulty: 1
+  - questionText: 'Person A: What''s your opinion on the university''s sustainability
+      initiative?
+
+      Person B: ________________'
+    correctAnswer: I think it's a step in the right direction, but more could be
+      done.
+    wrongAnswers:
+    - The campus is very green.
+    - I recycle my paper.
+    - Sustainability is important.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Neighbor
+    wrongAnswers:
+    - Nieghbor
+    - Naighbor
+    - Nighbor
+    difficulty: 1
+  - questionText: 'Person A: I''m finding it hard to balance my studies with my part-time
+      job.
+
+      Person B: ________________'
+    correctAnswer: Perhaps you should try to reduce your hours during the exam period.
+    wrongAnswers:
+    - I work at a cafe.
+    - I like my job.
+    - The exams are hard.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Occasion
+    wrongAnswers:
+    - Ocasion
+    - Occassion
+    - Occation
+    difficulty: 1
+  - questionText: 'Person A: Do you think the government should invest more in public
+      transportation?
+
+      Person B: ________________'
+    correctAnswer: Absolutely; it would reduce traffic congestion and carbon emissions.
+    wrongAnswers:
+    - I take the bus to school.
+    - The train is late.
+    - I have a car.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Schedule
+    wrongAnswers:
+    - Scedule
+    - Shedule
+    - Skedule
+    difficulty: 1
+  - questionText: 'Person A: I''ve been invited to attend a conference in Berlin
+      next month.
+
+      Person B: ________________'
+    correctAnswer: That's great news! It'll be a fantastic opportunity to network.
+    wrongAnswers:
+    - Berlin is a nice city.
+    - I like conferences.
+    - I will go too.
+    difficulty: 1
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Vacuum
+    wrongAnswers:
+    - Vaccum
+    - Vacume
+    - Vacuume
+    difficulty: 1
+  - questionText: 'Person A: The findings of the report are somewhat ambiguous, don''t
+      you think?
+
+      Person B: ________________'
+    correctAnswer: Yes, they could be interpreted in several different ways.
+    wrongAnswers:
+    - The report is ten pages long.
+    - I didn't read it.
+    - The font is small.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Acquiesce
+    wrongAnswers:
+    - Acquese
+    - Acquiece
+    - Aquesce
+    difficulty: 2
+  - questionText: 'Person A: It''s crucial that we adhere to the ethical guidelines
+      of the university.
+
+      Person B: ________________'
+    correctAnswer: I agree; any deviation could compromise the entire project.
+    wrongAnswers:
+    - The guidelines are on the website.
+    - Ethics is a hard subject.
+    - Yes, I know.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Belligerent
+    wrongAnswers:
+    - Beligerent
+    - Bellidgerent
+    - Beligerant
+    difficulty: 2
+  - questionText: 'Person A: The CEO''s decision was met with a great deal of skepticism.
+
+      Person
+      B: ________________'
+    correctAnswer: Many felt that his plan was overly ambitious and lacked a clear
+      strategy.
+    wrongAnswers:
+    - He is a very smart man.
+    - The office is big.
+    - I don't like him.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Chauvinism
+    wrongAnswers:
+    - Shauvinism
+    - Chauvenism
+    - Chovinism
+    difficulty: 2
+  - questionText: 'Person A: Do you think the current education system fosters creativity
+      and critical thinking?
+
+      Person B: ________________'
+    correctAnswer: To some extent, but there's often too much emphasis on rote learning.
+    wrongAnswers:
+    - I like school.
+    - The teachers are nice.
+    - The books are new.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Deteriorate
+    wrongAnswers:
+    - Deteryorate
+    - Detiriorate
+    - Deteriorat
+    difficulty: 2
+  - questionText: 'Person A: The sudden resignation of the dean has left the faculty
+      in a state of turmoil.
+
+      Person B: ________________'
+    correctAnswer: It's certainly a challenging time, and many are anxious about
+      the future.
+    wrongAnswers:
+    - The dean was very old.
+    - I saw the news.
+    - The faculty is big.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Ebullient
+    wrongAnswers:
+    - Ebulient
+    - Ebullant
+    - Ebullientt
+    difficulty: 2
+  - questionText: 'Person A: His research has significant implications for our understanding
+      of climate change.
+
+      Person B: ________________'
+    correctAnswer: Indeed, it provides compelling evidence of the impact of human
+      activity.
+    wrongAnswers:
+    - Climate change is a big problem.
+    - The research is long.
+    - He is a scientist.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Flamboyant
+    wrongAnswers:
+    - Flamboiant
+    - Flamboyent
+    - Flambiant
+    difficulty: 2
+  - questionText: 'Person A: The complexity of the legal system can be quite daunting
+      for most people.
+
+      Person B: ________________'
+    correctAnswer: That's why it's essential to seek professional advice when dealing
+      with legal matters.
+    wrongAnswers:
+    - Law is a hard subject.
+    - I want to be a lawyer.
+    - The books are thick.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Garrulous
+    wrongAnswers:
+    - Garulous
+    - Garrulus
+    - Garrallous
+    difficulty: 2
+  - questionText: 'Person A: Her performance was nothing short of extraordinary.
+
+      Person
+      B: ________________'
+    correctAnswer: She truly demonstrated a remarkable level of skill and dedication.
+    wrongAnswers:
+    - She is a very good singer.
+    - The show was long.
+    - I liked it.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Heinous
+    wrongAnswers:
+    - Hainous
+    - Heinous
+    - Hienous
+    difficulty: 2
+  - questionText: 'Person A: The project has been delayed due to unforeseen circumstances.
+
+      Person
+      B: ________________'
+    correctAnswer: That's unfortunate, but we must adapt and find a way to move forward.
+    wrongAnswers:
+    - The project is big.
+    - We need more time.
+    - I am sorry.
+    difficulty: 2
+  - questionText: Which of the following is the correct spelling?
+    correctAnswer: Innocuous
+    wrongAnswers:
+    - Inocuous
+    - Innocous
+    - Innokuous
+    difficulty: 2

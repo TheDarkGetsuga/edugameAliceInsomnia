@@ -1,0 +1,368 @@
+[
+{
+"questionText": "Which C keyword is used to define an enumeration?",
+"correctAnswer": "enum",
+"wrongAnswers": ["enumeration", "list", "define"],
+"difficulty": "Easy"
+},
+{
+"questionText": "Which C# keyword is used to define a struct?",
+"correctAnswer": "struct",
+"wrongAnswers": ["class", "record", "object"],
+"difficulty": "Easy"
+},
+{
+"questionText": "Which Java keyword is used to define constants?",
+"correctAnswer": "final",
+"wrongAnswers": ["const", "static", "fixed"],
+"difficulty": "Easy"
+},
+{
+"questionText": "Which SQL keyword removes a table?",
+"correctAnswer": "DROP TABLE",
+"wrongAnswers": ["DELETE TABLE", "REMOVE TABLE", "CLEAR TABLE"],
+"difficulty": "Easy"
+},
+{
+"questionText": "Which operator is used for modulus in C?",
+"correctAnswer": "%",
+"wrongAnswers": ["/", "*", "+"],
+"difficulty": "Easy"
+},
+{
+"questionText": "Which C# type stores whole numbers?",
+"correctAnswer": "int",
+"wrongAnswers": ["float", "double", "decimal"],
+"difficulty": "Easy"
+},
+{
+"questionText": "Which Java keyword is used for loops?",
+"correctAnswer": "for",
+"wrongAnswers": ["loop", "repeat", "iterate"],
+"difficulty": "Easy"
+},
+{
+"questionText": "Which SQL clause selects distinct values?",
+"correctAnswer": "DISTINCT",
+"wrongAnswers": ["UNIQUE", "ONLY", "FILTER"],
+"difficulty": "Easy"
+},
+{
+"questionText": "Which C function clears memory allocation?",
+"correctAnswer": "free()",
+"wrongAnswers": ["delete()", "remove()", "clear()"],
+"difficulty": "Easy"
+},
+{
+"questionText": "Fill the blank in C:[BR]int x = 5;[BR]int y = 2;[BR]int z = x ____ y;",
+"correctAnswer": "%",
+"wrongAnswers": ["/", "*", "+"],
+"difficulty": "Easy"
+},
+{
+"questionText": "Which C# keyword defines read-only field?",
+"correctAnswer": "readonly",
+"wrongAnswers": ["const", "static", "fixed"],
+"difficulty": "Easy"
+},
+{
+"questionText": "Which Java method gets string length?",
+"correctAnswer": "length()",
+"wrongAnswers": ["size()", "count()", "len()"],
+"difficulty": "Easy"
+},
+{
+"questionText": "Which SQL keyword renames a table?",
+"correctAnswer": "RENAME",
+"wrongAnswers": ["ALTER NAME", "CHANGE NAME", "MODIFY NAME"],
+"difficulty": "Easy"
+},
+{
+"questionText": "Which operator is logical AND in C?",
+"correctAnswer": "&&",
+"wrongAnswers": ["&", "AND", "||"],
+"difficulty": "Easy"
+},
+{
+"questionText": "Which C# method converts string to int?",
+"correctAnswer": "int.Parse()",
+"wrongAnswers": ["parseInt()", "toInt()", "convert()"],
+"difficulty": "Easy"
+},
+{
+"questionText": "Which Java keyword is used for switch cases?",
+"correctAnswer": "switch",
+"wrongAnswers": ["case", "select", "if"],
+"difficulty": "Easy"
+},
+{
+"questionText": "Which SQL function counts rows?",
+"correctAnswer": "COUNT()",
+"wrongAnswers": ["SUM()", "TOTAL()", "NUMBER()"],
+"difficulty": "Easy"
+},
+{
+"questionText": "Which C keyword defines union?",
+"correctAnswer": "union",
+"wrongAnswers": ["struct", "class", "combine"],
+"difficulty": "Easy"
+},
+{
+"questionText": "Which C# keyword defines enumeration?",
+"correctAnswer": "enum",
+"wrongAnswers": ["list", "array", "define"],
+"difficulty": "Easy"
+},
+{
+"questionText": "Fill the blank in Java:[BR]int a = 5;[BR]int b = 10;[BR]System.out.println(a ____ b);",
+"correctAnswer": "<",
+"wrongAnswers": [">", "=", "=="],
+"difficulty": "Easy"
+},
+
+{
+"questionText": "Which C function allocates memory for array?",
+"correctAnswer": "calloc",
+"wrongAnswers": ["malloc", "alloc", "new"],
+"difficulty": "Normal"
+},
+{
+"questionText": "Which C# keyword defines static class?",
+"correctAnswer": "static",
+"wrongAnswers": ["const", "sealed", "fixed"],
+"difficulty": "Normal"
+},
+{
+"questionText": "Which Java keyword is used to call superclass constructor?",
+"correctAnswer": "super",
+"wrongAnswers": ["this", "base", "parent"],
+"difficulty": "Normal"
+},
+{
+"questionText": "Which SQL clause is used to join tables conditionally?",
+"correctAnswer": "ON",
+"wrongAnswers": ["WHERE", "USING", "LINK"],
+"difficulty": "Normal"
+},
+{
+"questionText": "Fill the blank in C:[BR]int x = 10;[BR]if(x ____ 0){ }",
+"correctAnswer": ">",
+"wrongAnswers": ["<", "=", "=="],
+"difficulty": "Normal"
+},
+{
+"questionText": "Which C# keyword defines partial classes?",
+"correctAnswer": "partial",
+"wrongAnswers": ["part", "section", "split"],
+"difficulty": "Normal"
+},
+{
+"questionText": "Which Java collection stores unique values?",
+"correctAnswer": "Set",
+"wrongAnswers": ["List", "Array", "Map"],
+"difficulty": "Normal"
+},
+{
+"questionText": "Which SQL clause orders descending?",
+"correctAnswer": "ORDER BY DESC",
+"wrongAnswers": ["DESC ORDER", "SORT DESC", "ORDER DESC"],
+"difficulty": "Normal"
+},
+{
+"questionText": "Fill the blank in C#:[BR]int[] arr = new int[5];[BR]Console.WriteLine(arr.____);",
+"correctAnswer": "Length",
+"wrongAnswers": ["Size", "Count", "Len"],
+"difficulty": "Normal"
+},
+{
+"questionText": "Which C keyword prevents modification?",
+"correctAnswer": "const",
+"wrongAnswers": ["readonly", "fixed", "static"],
+"difficulty": "Normal"
+},
+{
+"questionText": "Which Java keyword defines interface?",
+"correctAnswer": "interface",
+"wrongAnswers": ["class", "abstract", "implements"],
+"difficulty": "Normal"
+},
+{
+"questionText": "Which SQL clause groups aggregate results?",
+"correctAnswer": "GROUP BY",
+"wrongAnswers": ["ORDER BY", "WHERE", "HAVING"],
+"difficulty": "Normal"
+},
+{
+"questionText": "Fill the blank in Java:[BR]int x = 5;[BR]while(x ____ 0){ x--; }",
+"correctAnswer": ">",
+"wrongAnswers": ["<", "=", "=="],
+"difficulty": "Normal"
+},
+{
+"questionText": "Which C# keyword allows multiple constructors?",
+"correctAnswer": "overloading",
+"wrongAnswers": ["override", "inherit", "extend"],
+"difficulty": "Normal"
+},
+{
+"questionText": "Which Java method compares strings?",
+"correctAnswer": "equals()",
+"wrongAnswers": ["==", "compare()", "same()"],
+"difficulty": "Normal"
+},
+{
+"questionText": "Which SQL function returns average?",
+"correctAnswer": "AVG()",
+"wrongAnswers": ["MEAN()", "AVERAGE()", "MID()"],
+"difficulty": "Normal"
+},
+{
+"questionText": "Fill the blank in C pointer:[BR]int x = 5;[BR]int *p = &x;[BR]printf(\"%d\", ____);",
+"correctAnswer": "*p",
+"wrongAnswers": ["p", "&p", "x"],
+"difficulty": "Normal"
+},
+{
+"questionText": "Which C# keyword handles multiple exceptions?",
+"correctAnswer": "catch",
+"wrongAnswers": ["try", "finally", "throw"],
+"difficulty": "Normal"
+},
+{
+"questionText": "Which Java keyword declares abstract class?",
+"correctAnswer": "abstract",
+"wrongAnswers": ["virtual", "interface", "static"],
+"difficulty": "Normal"
+},
+{
+"questionText": "Which SQL clause filters rows before grouping?",
+"correctAnswer": "WHERE",
+"wrongAnswers": ["HAVING", "GROUP BY", "ORDER BY"],
+"difficulty": "Normal"
+},
+
+{
+"questionText": "Which SQL query finds maximum value?",
+"correctAnswer": "SELECT MAX(column) FROM table;",
+"wrongAnswers": [
+"SELECT TOP column;",
+"SELECT column LIMIT MAX;",
+"MAX(column) SELECT;"
+],
+"difficulty": "Hard"
+},
+{
+"questionText": "Fill the blank in C recursion:[BR]int fib(int n){ if(n<=1) return n; return ____; }",
+"correctAnswer": "fib(n-1)+fib(n-2)",
+"wrongAnswers": ["fib(n+1)", "n-1+n-2", "fib(n)"],
+"difficulty": "Hard"
+},
+{
+"questionText": "Which C# keyword marks method as virtual?",
+"correctAnswer": "virtual",
+"wrongAnswers": ["override", "abstract", "new"],
+"difficulty": "Hard"
+},
+{
+"questionText": "Which Java keyword defines default interface method?",
+"correctAnswer": "default",
+"wrongAnswers": ["static", "public", "abstract"],
+"difficulty": "Hard"
+},
+{
+"questionText": "Which SQL clause performs left join?",
+"correctAnswer": "LEFT JOIN",
+"wrongAnswers": ["LEFT OUTER", "JOIN LEFT", "OUTER LEFT"],
+"difficulty": "Hard"
+},
+{
+"questionText": "Fill the blank in C dynamic memory:[BR]int *arr = (int*)malloc(5 * ____);",
+"correctAnswer": "sizeof(int)",
+"wrongAnswers": ["int", "size(int)", "5"],
+"difficulty": "Hard"
+},
+{
+"questionText": "Which C# keyword defines extension method?",
+"correctAnswer": "this",
+"wrongAnswers": ["extend", "static", "base"],
+"difficulty": "Hard"
+},
+{
+"questionText": "Which Java keyword defines functional interface?",
+"correctAnswer": "@FunctionalInterface",
+"wrongAnswers": ["@Interface", "@Lambda", "@Function"],
+"difficulty": "Hard"
+},
+{
+"questionText": "Which SQL clause filters after grouping?",
+"correctAnswer": "HAVING",
+"wrongAnswers": ["WHERE", "GROUP BY", "ORDER BY"],
+"difficulty": "Hard"
+},
+{
+"questionText": "Fill the blank in Java stream:[BR]list.stream().____(x -> x>5).count();",
+"correctAnswer": "filter",
+"wrongAnswers": ["map", "reduce", "select"],
+"difficulty": "Hard"
+},
+{
+"questionText": "Which C keyword performs bitwise AND?",
+"correctAnswer": "&",
+"wrongAnswers": ["&&", "|", "^"],
+"difficulty": "Hard"
+},
+{
+"questionText": "Which C# keyword enables nullable types?",
+"correctAnswer": "?",
+"wrongAnswers": ["null", "nullable", "option"],
+"difficulty": "Hard"
+},
+{
+"questionText": "Which Java keyword synchronizes method?",
+"correctAnswer": "synchronized",
+"wrongAnswers": ["lock", "sync", "threadsafe"],
+"difficulty": "Hard"
+},
+{
+"questionText": "Which SQL clause unions results?",
+"correctAnswer": "UNION",
+"wrongAnswers": ["JOIN", "MERGE", "COMBINE"],
+"difficulty": "Hard"
+},
+{
+"questionText": "Fill the blank in C pointer array:[BR]int arr[3] = {1,2,3};[BR]int *p = arr;[BR]printf(\"%d\", ____);",
+"correctAnswer": "*(p+1)",
+"wrongAnswers": ["p[0]", "*p", "&p"],
+"difficulty": "Hard"
+},
+{
+"questionText": "Which C# keyword defines record type?",
+"correctAnswer": "record",
+"wrongAnswers": ["struct", "class", "data"],
+"difficulty": "Hard"
+},
+{
+"questionText": "Which Java feature enables parallel streams?",
+"correctAnswer": "parallelStream()",
+"wrongAnswers": ["stream()", "multiStream()", "threadStream()"],
+"difficulty": "Hard"
+},
+{
+"questionText": "Which SQL function concatenates strings?",
+"correctAnswer": "CONCAT()",
+"wrongAnswers": ["JOIN()", "ADD()", "MERGE()"],
+"difficulty": "Hard"
+},
+{
+"questionText": "Fill the blank in C# async:[BR]await Task.____();",
+"correctAnswer": "Delay",
+"wrongAnswers": ["Wait", "Sleep", "Pause"],
+"difficulty": "Hard"
+},
+{
+"questionText": "Which Java keyword prevents method overriding?",
+"correctAnswer": "final",
+"wrongAnswers": ["static", "private", "abstract"],
+"difficulty": "Hard"
+}
+]

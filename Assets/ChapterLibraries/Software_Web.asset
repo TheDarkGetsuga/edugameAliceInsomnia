@@ -1,0 +1,2291 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fcc9d57b1a185e349ae19d21ea0a0ac5, type: 3}
+  m_Name: Software_Web
+  m_EditorClassIdentifier: 
+  subject: 10
+  questions:
+  - questionText: Which HTML tag is used to create a hyperlink?
+    correctAnswer: <a>
+    wrongAnswers:
+    - <link>
+    - <href>
+    - <hyper>
+    difficulty: 0
+  - questionText: Which of the following is the correct spelling of a CSS property?
+    correctAnswer: background-color
+    wrongAnswers:
+    - backgroundcolor
+    - bg-color
+    - backgroud-color
+    difficulty: 0
+  - questionText: What does HTML stand for?
+    correctAnswer: HyperText Markup Language
+    wrongAnswers:
+    - Hyper Tool Markup Language
+    - Home Tool Markup Language
+    - Hyperlinks Text Markup
+    difficulty: 0
+  - questionText: Which Python keyword defines a function?
+    correctAnswer: def
+    wrongAnswers:
+    - function
+    - define
+    - func
+    difficulty: 0
+  - questionText: Which CSS property controls text size?
+    correctAnswer: font-size
+    wrongAnswers:
+    - text-size
+    - font-style
+    - size
+    difficulty: 0
+  - questionText: Which HTML tag is used for the largest heading?
+    correctAnswer: <h1>
+    wrongAnswers:
+    - <h6>
+    - <head>
+    - <heading>
+    difficulty: 0
+  - questionText: Which symbol is used for comments in Python?
+    correctAnswer: '#'
+    wrongAnswers:
+    - //
+    - <!-- -->
+    - /* */
+    difficulty: 0
+  - questionText: Which JavaScript keyword declares a variable?
+    correctAnswer: let
+    wrongAnswers:
+    - varr
+    - define
+    - int
+    difficulty: 0
+  - questionText: Which HTML tag displays an image?
+    correctAnswer: <img>
+    wrongAnswers:
+    - <image>
+    - <pic>
+    - <src>
+    difficulty: 0
+  - questionText: Which CSS property changes text color?
+    correctAnswer: color
+    wrongAnswers:
+    - text-color
+    - font-color
+    - foreground
+    difficulty: 0
+  - questionText: 'Ali: I want to add a link.
+
+      Sara: Use the correct HTML
+      tag.
+
+      Ali: Which one?
+
+      ____'
+    correctAnswer: 'Sara: Use the <a> tag to create a hyperlink.'
+    wrongAnswers:
+    - 'Sara: Use the <link> tag for links.'
+    - 'Sara: Use the <url> tag for navigation.'
+    - 'Sara: Use the <nav> tag for hyperlinks.'
+    difficulty: 0
+  - questionText: Which HTML attribute specifies the URL of a link?
+    correctAnswer: href
+    wrongAnswers:
+    - src
+    - url
+    - link
+    difficulty: 0
+  - questionText: Which Python data type is used for text?
+    correctAnswer: str
+    wrongAnswers:
+    - int
+    - bool
+    - char
+    difficulty: 0
+  - questionText: Which CSS property sets background color?
+    correctAnswer: background-color
+    wrongAnswers:
+    - color-background
+    - bgcolor
+    - background-style
+    difficulty: 0
+  - questionText: Which HTML tag creates a paragraph?
+    correctAnswer: <p>
+    wrongAnswers:
+    - <para>
+    - <text>
+    - <pg>
+    difficulty: 0
+  - questionText: Which JavaScript function prints to console?
+    correctAnswer: console.log()
+    wrongAnswers:
+    - print()
+    - log.console()
+    - write.console()
+    difficulty: 0
+  - questionText: Which is correct spelling of JavaScript keyword?
+    correctAnswer: function
+    wrongAnswers:
+    - funtion
+    - fuction
+    - funciton
+    difficulty: 0
+  - questionText: Which HTML tag creates a line break?
+    correctAnswer: <br>
+    wrongAnswers:
+    - <lb>
+    - <break>
+    - <newline>
+    difficulty: 0
+  - questionText: Which CSS property sets width?
+    correctAnswer: width
+    wrongAnswers:
+    - size
+    - length
+    - element-width
+    difficulty: 0
+  - questionText: Which Python operator adds numbers?
+    correctAnswer: +
+    wrongAnswers:
+    - '*'
+    - '-'
+    - /
+    difficulty: 0
+  - questionText: Which HTML tag defines navigation links?
+    correctAnswer: <nav>
+    wrongAnswers:
+    - <div>
+    - <section>
+    - <header>
+    difficulty: 1
+  - questionText: Which CSS value hides an element completely?
+    correctAnswer: 'display: none'
+    wrongAnswers:
+    - 'visibility: hidden'
+    - 'opacity: 0'
+    - 'hidden: true'
+    difficulty: 1
+  - questionText: Which Python keyword handles exceptions?
+    correctAnswer: try
+    wrongAnswers:
+    - catch
+    - handle
+    - error
+    difficulty: 1
+  - questionText: Which JavaScript method parses JSON?
+    correctAnswer: JSON.parse()
+    wrongAnswers:
+    - JSON.stringify()
+    - parse.JSON()
+    - toObject()
+    difficulty: 1
+  - questionText: 'Ali: My CSS is not working.
+
+      Sara: Did you link it?
+
+      Ali:
+      Maybe not.
+
+      ____'
+    correctAnswer: 'Sara: You need to use the <link> tag in the head section.'
+    wrongAnswers:
+    - 'Sara: You must use <script> for CSS.'
+    - 'Sara: You should add CSS in JavaScript.'
+    - 'Sara: You only need HTML.'
+    difficulty: 1
+  - questionText: Which HTTP method sends data to server?
+    correctAnswer: POST
+    wrongAnswers:
+    - GET
+    - FETCH
+    - SEND
+    difficulty: 1
+  - questionText: Which CSS enables flexible layouts?
+    correctAnswer: 'display: flex'
+    wrongAnswers:
+    - 'position: flex'
+    - 'layout: flex'
+    - 'flex: display'
+    difficulty: 1
+  - questionText: Which Python structure stores key-value pairs?
+    correctAnswer: dictionary
+    wrongAnswers:
+    - list
+    - tuple
+    - set
+    difficulty: 1
+  - questionText: Which HTML element is semantic for footer?
+    correctAnswer: <footer>
+    wrongAnswers:
+    - <div>
+    - <bottom>
+    - <section>
+    difficulty: 1
+  - questionText: Which CSS property controls overflow?
+    correctAnswer: overflow
+    wrongAnswers:
+    - flow
+    - scroll
+    - hidden
+    difficulty: 1
+  - questionText: Which JS keyword creates a constant?
+    correctAnswer: const
+    wrongAnswers:
+    - let
+    - var
+    - constant
+    difficulty: 1
+  - questionText: Which Python keyword creates a class?
+    correctAnswer: class
+    wrongAnswers:
+    - object
+    - define
+    - struct
+    difficulty: 1
+  - questionText: Which HTML tag embeds video?
+    correctAnswer: <video>
+    wrongAnswers:
+    - <media>
+    - <movie>
+    - <embed-video>
+    difficulty: 1
+  - questionText: Which CSS property controls border?
+    correctAnswer: border
+    wrongAnswers:
+    - outline
+    - frame
+    - edge
+    difficulty: 1
+  - questionText: 'Ali: Why use semantic HTML?
+
+      Sara: It improves readability.
+
+      Ali:
+      Anything else?
+
+      ____'
+    correctAnswer: 'Sara: It also helps with SEO and accessibility.'
+    wrongAnswers:
+    - 'Sara: It makes CSS faster.'
+    - 'Sara: It removes JavaScript.'
+    - 'Sara: It changes server speed.'
+    difficulty: 1
+  - questionText: Which JavaScript method selects element by ID?
+    correctAnswer: document.getElementById()
+    wrongAnswers:
+    - getElement()
+    - queryID()
+    - selectID()
+    difficulty: 1
+  - questionText: Which Python loop repeats while condition true?
+    correctAnswer: while
+    wrongAnswers:
+    - for
+    - loop
+    - repeat
+    difficulty: 1
+  - questionText: Which HTML tag defines a form?
+    correctAnswer: <form>
+    wrongAnswers:
+    - <input>
+    - <field>
+    - <submit>
+    difficulty: 1
+  - questionText: Which CSS unit is relative to parent?
+    correctAnswer: em
+    wrongAnswers:
+    - px
+    - rem
+    - vh
+    difficulty: 1
+  - questionText: Which JS operator checks equality (value and type)?
+    correctAnswer: ===
+    wrongAnswers:
+    - ==
+    - =
+    - '!=='
+    difficulty: 1
+  - questionText: Which CSS property controls stacking order?
+    correctAnswer: z-index
+    wrongAnswers:
+    - stack-order
+    - layer
+    - index-z
+    difficulty: 2
+  - questionText: Which JavaScript concept keeps variable scope alive?
+    correctAnswer: closure
+    wrongAnswers:
+    - callback
+    - promise
+    - loop
+    difficulty: 2
+  - questionText: Which Python concept allows inner functions?
+    correctAnswer: nested functions
+    wrongAnswers:
+    - recursion
+    - inheritance
+    - lambda
+    difficulty: 2
+  - questionText: 'Ali: Why is my site slow?
+
+      Sara: Too many requests maybe.
+
+      Ali:
+      What can I do?
+
+      ____'
+    correctAnswer: 'Sara: You should minimize and combine CSS and JavaScript files.'
+    wrongAnswers:
+    - 'Sara: Remove all HTML.'
+    - 'Sara: Stop using CSS.'
+    - 'Sara: Use only Python.'
+    difficulty: 2
+  - questionText: Which HTTP code means Not Found?
+    correctAnswer: 404
+    wrongAnswers:
+    - 200
+    - 500
+    - 301
+    difficulty: 2
+  - questionText: Which CSS unit is root-relative?
+    correctAnswer: rem
+    wrongAnswers:
+    - em
+    - '%'
+    - px
+    difficulty: 2
+  - questionText: Which JS handles async operations?
+    correctAnswer: Promise
+    wrongAnswers:
+    - Loop
+    - Closure
+    - Condition
+    difficulty: 2
+  - questionText: Which Python framework is for web apps?
+    correctAnswer: Django
+    wrongAnswers:
+    - NumPy
+    - Pandas
+    - Tkinter
+    difficulty: 2
+  - questionText: Which API stores data in browser?
+    correctAnswer: localStorage
+    wrongAnswers:
+    - sessionAPI
+    - browserDB
+    - cacheAPI
+    difficulty: 2
+  - questionText: Which CSS technique is responsive design?
+    correctAnswer: media queries
+    wrongAnswers:
+    - flexbox
+    - grid
+    - float
+    difficulty: 2
+  - questionText: Which JS method converts object to JSON?
+    correctAnswer: JSON.stringify()
+    wrongAnswers:
+    - JSON.parse()
+    - toJSON()
+    - stringify.JSON()
+    difficulty: 2
+  - questionText: Which Python keyword is used for generators?
+    correctAnswer: yield
+    wrongAnswers:
+    - return
+    - generate
+    - produce
+    difficulty: 2
+  - questionText: Which CSS property enables grid layout?
+    correctAnswer: 'display: grid'
+    wrongAnswers:
+    - 'grid: display'
+    - 'layout: grid'
+    - 'position: grid'
+    difficulty: 2
+  - questionText: 'Ali: What is REST?
+
+      Sara: It is an architecture style.
+
+      Ali:
+      For what?
+
+      ____'
+    correctAnswer: 'Sara: It is used for designing networked web services.'
+    wrongAnswers:
+    - 'Sara: It is used for CSS styling.'
+    - 'Sara: It is a JavaScript loop.'
+    - 'Sara: It is a Python variable.'
+    difficulty: 2
+  - questionText: Which HTTP method updates data?
+    correctAnswer: PUT
+    wrongAnswers:
+    - GET
+    - POST
+    - READ
+    difficulty: 2
+  - questionText: Which CSS property creates animations?
+    correctAnswer: animation
+    wrongAnswers:
+    - transform
+    - transition
+    - effect
+    difficulty: 2
+  - questionText: Which JS keyword defines async function?
+    correctAnswer: async
+    wrongAnswers:
+    - await
+    - promise
+    - defer
+    difficulty: 2
+  - questionText: Which Python tool manages virtual environments?
+    correctAnswer: venv
+    wrongAnswers:
+    - pip
+    - env
+    - virtualize
+    difficulty: 2
+  - questionText: Which HTML attribute improves accessibility for images?
+    correctAnswer: alt
+    wrongAnswers:
+    - title
+    - src
+    - desc
+    difficulty: 2
+  - questionText: Which CSS property changes element transparency?
+    correctAnswer: opacity
+    wrongAnswers:
+    - visibility
+    - display
+    - alpha
+    difficulty: 2
+  - questionText: Which HTML tag is used to create an ordered list?
+    correctAnswer: <ol>
+    wrongAnswers:
+    - <ul>
+    - <li>
+    - <list>
+    difficulty: 0
+  - questionText: Which CSS property controls the space outside an element?
+    correctAnswer: margin
+    wrongAnswers:
+    - padding
+    - border
+    - spacing
+    difficulty: 0
+  - questionText: Which Python keyword is used to create a loop over a sequence?
+    correctAnswer: for
+    wrongAnswers:
+    - while
+    - loop
+    - iterate
+    difficulty: 0
+  - questionText: Which JavaScript method displays a popup message?
+    correctAnswer: alert()
+    wrongAnswers:
+    - prompt()
+    - console.log()
+    - message()
+    difficulty: 0
+  - questionText: Which HTML tag is used to create a table row?
+    correctAnswer: <tr>
+    wrongAnswers:
+    - <td>
+    - <th>
+    - <row>
+    difficulty: 0
+  - questionText: Which CSS property is used to set the font style?
+    correctAnswer: font-style
+    wrongAnswers:
+    - text-style
+    - font-weight
+    - font-type
+    difficulty: 0
+  - questionText: Which Python function returns the length of a list?
+    correctAnswer: len()
+    wrongAnswers:
+    - length()
+    - count()
+    - size()
+    difficulty: 0
+  - questionText: Which JavaScript operator assigns a value?
+    correctAnswer: =
+    wrongAnswers:
+    - ==
+    - ===
+    - '!='
+    difficulty: 0
+  - questionText: Which HTML tag is used to define a table cell?
+    correctAnswer: <td>
+    wrongAnswers:
+    - <tr>
+    - <th>
+    - <cell>
+    difficulty: 0
+  - questionText: Which CSS property sets the height of an element?
+    correctAnswer: height
+    wrongAnswers:
+    - size
+    - length
+    - element-height
+    difficulty: 0
+  - questionText: 'Ali: I want to make text bold.
+
+      Sara: Use CSS.
+
+      Ali:
+      Which property?
+
+      ____'
+    correctAnswer: 'Sara: Use font-weight to make text bold.'
+    wrongAnswers:
+    - 'Sara: Use text-bold to change weight.'
+    - 'Sara: Use font-style for bold.'
+    - 'Sara: Use weight-font property.'
+    difficulty: 0
+  - questionText: Which HTML attribute specifies an image source?
+    correctAnswer: src
+    wrongAnswers:
+    - href
+    - link
+    - path
+    difficulty: 0
+  - questionText: Which Python data type is immutable?
+    correctAnswer: tuple
+    wrongAnswers:
+    - list
+    - set
+    - dictionary
+    difficulty: 0
+  - questionText: Which CSS property aligns items in flexbox?
+    correctAnswer: align-items
+    wrongAnswers:
+    - align-content
+    - justify-items
+    - item-align
+    difficulty: 0
+  - questionText: Which HTML tag defines a button?
+    correctAnswer: <button>
+    wrongAnswers:
+    - <btn>
+    - <click>
+    - <input-button>
+    difficulty: 0
+  - questionText: Which JavaScript keyword is used for loops?
+    correctAnswer: for
+    wrongAnswers:
+    - loop
+    - repeat
+    - iterate
+    difficulty: 0
+  - questionText: Which CSS property adds space inside elements?
+    correctAnswer: padding
+    wrongAnswers:
+    - margin
+    - border
+    - spacing
+    difficulty: 0
+  - questionText: Which Python keyword is used to import modules?
+    correctAnswer: import
+    wrongAnswers:
+    - include
+    - require
+    - use
+    difficulty: 0
+  - questionText: Which HTML tag defines the document title?
+    correctAnswer: <title>
+    wrongAnswers:
+    - <head>
+    - <meta>
+    - <header>
+    difficulty: 0
+  - questionText: Which CSS property sets text alignment?
+    correctAnswer: text-align
+    wrongAnswers:
+    - align-text
+    - text-position
+    - font-align
+    difficulty: 0
+  - questionText: Which HTML tag is used to group elements for styling?
+    correctAnswer: <div>
+    wrongAnswers:
+    - <group>
+    - <span>
+    - <section>
+    difficulty: 1
+  - questionText: Which CSS property changes cursor style?
+    correctAnswer: cursor
+    wrongAnswers:
+    - pointer
+    - mouse
+    - hover
+    difficulty: 1
+  - questionText: Which Python keyword is used for inheritance?
+    correctAnswer: class
+    wrongAnswers:
+    - inherit
+    - extends
+    - base
+    difficulty: 1
+  - questionText: Which JavaScript method adds an element to the end of an array?
+    correctAnswer: push()
+    wrongAnswers:
+    - add()
+    - append()
+    - insert()
+    difficulty: 1
+  - questionText: 'Ali: I want to select all paragraphs.
+
+      Sara: Use JavaScript.
+
+      Ali:
+      Which method?
+
+      ____'
+    correctAnswer: 'Sara: Use document.querySelectorAll() to select them.'
+    wrongAnswers:
+    - 'Sara: Use getParagraphs() method.'
+    - 'Sara: Use selectAllParagraphs().'
+    - 'Sara: Use document.getAll().'
+    difficulty: 1
+  - questionText: Which HTTP method retrieves data?
+    correctAnswer: GET
+    wrongAnswers:
+    - POST
+    - PUT
+    - SEND
+    difficulty: 1
+  - questionText: Which CSS property controls position?
+    correctAnswer: position
+    wrongAnswers:
+    - place
+    - layout
+    - align
+    difficulty: 1
+  - questionText: Which Python function opens a file?
+    correctAnswer: open()
+    wrongAnswers:
+    - file()
+    - read()
+    - openfile()
+    difficulty: 1
+  - questionText: Which HTML tag defines a section?
+    correctAnswer: <section>
+    wrongAnswers:
+    - <div>
+    - <article>
+    - <part>
+    difficulty: 1
+  - questionText: Which CSS property controls flex direction?
+    correctAnswer: flex-direction
+    wrongAnswers:
+    - direction-flex
+    - flex-flow
+    - flex-align
+    difficulty: 1
+  - questionText: Which JS method removes last array element?
+    correctAnswer: pop()
+    wrongAnswers:
+    - remove()
+    - delete()
+    - shift()
+    difficulty: 1
+  - questionText: Which Python keyword creates an anonymous function?
+    correctAnswer: lambda
+    wrongAnswers:
+    - def
+    - func
+    - anon
+    difficulty: 1
+  - questionText: Which HTML tag embeds audio?
+    correctAnswer: <audio>
+    wrongAnswers:
+    - <sound>
+    - <music>
+    - <media-audio>
+    difficulty: 1
+  - questionText: Which CSS property controls text decoration?
+    correctAnswer: text-decoration
+    wrongAnswers:
+    - font-decoration
+    - decoration
+    - text-style
+    difficulty: 1
+  - questionText: 'Ali: What does CSS Grid do?
+
+      Sara: It helps layout.
+
+      Ali:
+      How?
+
+      ____'
+    correctAnswer: 'Sara: It allows creating complex two-dimensional layouts.'
+    wrongAnswers:
+    - 'Sara: It removes HTML elements.'
+    - 'Sara: It replaces JavaScript.'
+    - 'Sara: It speeds Python code.'
+    difficulty: 1
+  - questionText: Which JS method finds an element?
+    correctAnswer: querySelector()
+    wrongAnswers:
+    - findElement()
+    - select()
+    - getElement()
+    difficulty: 1
+  - questionText: Which Python loop iterates fixed times?
+    correctAnswer: for
+    wrongAnswers:
+    - while
+    - loop
+    - repeat
+    difficulty: 1
+  - questionText: Which HTML tag defines an article?
+    correctAnswer: <article>
+    wrongAnswers:
+    - <section>
+    - <div>
+    - <content>
+    difficulty: 1
+  - questionText: Which CSS property controls line height?
+    correctAnswer: line-height
+    wrongAnswers:
+    - text-height
+    - font-height
+    - line-space
+    difficulty: 1
+  - questionText: Which JS keyword handles errors?
+    correctAnswer: try
+    wrongAnswers:
+    - catch
+    - throw
+    - handle
+    difficulty: 1
+  - questionText: Which CSS property creates transitions?
+    correctAnswer: transition
+    wrongAnswers:
+    - animation
+    - transform
+    - effect
+    difficulty: 2
+  - questionText: Which JavaScript method delays execution?
+    correctAnswer: setTimeout()
+    wrongAnswers:
+    - delay()
+    - wait()
+    - timeout()
+    difficulty: 2
+  - questionText: Which Python concept allows decorators?
+    correctAnswer: functions as objects
+    wrongAnswers:
+    - loops
+    - classes only
+    - inheritance
+    difficulty: 2
+  - questionText: 'Ali: What is CORS?
+
+      Sara: It controls requests.
+
+      Ali:
+      Between what?
+
+      ____'
+    correctAnswer: 'Sara: It controls requests between different domains.'
+    wrongAnswers:
+    - 'Sara: It controls CSS styles.'
+    - 'Sara: It controls Python loops.'
+    - 'Sara: It controls HTML tags.'
+    difficulty: 2
+  - questionText: Which HTTP code means server error?
+    correctAnswer: 500
+    wrongAnswers:
+    - 200
+    - 404
+    - 301
+    difficulty: 2
+  - questionText: Which CSS property controls transform?
+    correctAnswer: transform
+    wrongAnswers:
+    - translate
+    - rotate
+    - scale
+    difficulty: 2
+  - questionText: Which JS feature pauses async code?
+    correctAnswer: await
+    wrongAnswers:
+    - async
+    - pause
+    - wait
+    difficulty: 2
+  - questionText: Which Python tool installs packages?
+    correctAnswer: pip
+    wrongAnswers:
+    - install
+    - pkg
+    - python-get
+    difficulty: 2
+  - questionText: Which HTML attribute enables form validation?
+    correctAnswer: required
+    wrongAnswers:
+    - validate
+    - must
+    - needed
+    difficulty: 2
+  - questionText: Which CSS property controls box sizing?
+    correctAnswer: box-sizing
+    wrongAnswers:
+    - box-model
+    - size-box
+    - element-size
+    difficulty: 2
+  - questionText: Which JS event fires on click?
+    correctAnswer: onclick
+    wrongAnswers:
+    - onpress
+    - onhit
+    - onselect
+    difficulty: 2
+  - questionText: Which Python concept uses generators?
+    correctAnswer: yield
+    wrongAnswers:
+    - return
+    - generate
+    - loop
+    difficulty: 2
+  - questionText: Which CSS property handles overflow scrolling?
+    correctAnswer: overflow
+    wrongAnswers:
+    - scroll
+    - flow
+    - hidden
+    difficulty: 2
+  - questionText: 'Ali: What is SPA?
+
+      Sara: It loads once.
+
+      Ali: Meaning?
+
+      ____'
+    correctAnswer: 'Sara: It updates content without reloading the page.'
+    wrongAnswers:
+    - 'Sara: It reloads every time.'
+    - 'Sara: It removes CSS.'
+    - 'Sara: It disables JavaScript.'
+    difficulty: 2
+  - questionText: Which HTTP method deletes data?
+    correctAnswer: DELETE
+    wrongAnswers:
+    - REMOVE
+    - DROP
+    - CLEAR
+    difficulty: 2
+  - questionText: Which CSS property creates shadows?
+    correctAnswer: box-shadow
+    wrongAnswers:
+    - shadow
+    - element-shadow
+    - border-shadow
+    difficulty: 2
+  - questionText: Which JS method binds context?
+    correctAnswer: bind()
+    wrongAnswers:
+    - call()
+    - apply()
+    - attach()
+    difficulty: 2
+  - questionText: Which Python concept supports async code?
+    correctAnswer: asyncio
+    wrongAnswers:
+    - threading
+    - multiprocessing
+    - sync
+    difficulty: 2
+  - questionText: Which HTML tag is used for canvas drawing?
+    correctAnswer: <canvas>
+    wrongAnswers:
+    - <draw>
+    - <graphic>
+    - <svg>
+    difficulty: 2
+  - questionText: Which CSS property controls grid columns?
+    correctAnswer: grid-template-columns
+    wrongAnswers:
+    - grid-columns
+    - columns-grid
+    - template-columns
+    difficulty: 2
+  - questionText: Which HTML tag is used to create a checkbox?
+    correctAnswer: <input type="checkbox">
+    wrongAnswers:
+    - <checkbox>
+    - <check>
+    - <input checkbox>
+    difficulty: 0
+  - questionText: Which CSS property controls the font color?
+    correctAnswer: color
+    wrongAnswers:
+    - font-color
+    - text-style
+    - foreground
+    difficulty: 0
+  - questionText: Which Python keyword is used to return a value?
+    correctAnswer: return
+    wrongAnswers:
+    - output
+    - give
+    - send
+    difficulty: 0
+  - questionText: Which JavaScript keyword is used to define a function?
+    correctAnswer: function
+    wrongAnswers:
+    - def
+    - func
+    - define
+    difficulty: 0
+  - questionText: Which HTML tag is used to create a form input?
+    correctAnswer: <input>
+    wrongAnswers:
+    - <forminput>
+    - <textfield>
+    - <enter>
+    difficulty: 0
+  - questionText: Which CSS property controls text alignment?
+    correctAnswer: text-align
+    wrongAnswers:
+    - align-text
+    - text-position
+    - font-align
+    difficulty: 0
+  - questionText: Which Python keyword is used for conditional statements?
+    correctAnswer: if
+    wrongAnswers:
+    - when
+    - condition
+    - check
+    difficulty: 0
+  - questionText: Which JavaScript symbol is used for equality comparison?
+    correctAnswer: ==
+    wrongAnswers:
+    - =
+    - ===
+    - '!='
+    difficulty: 0
+  - questionText: Which HTML tag is used to create a heading?
+    correctAnswer: <h1>
+    wrongAnswers:
+    - <head>
+    - <title>
+    - <heading>
+    difficulty: 0
+  - questionText: Which CSS property sets the background?
+    correctAnswer: background
+    wrongAnswers:
+    - bg
+    - background-color
+    - color
+    difficulty: 0
+  - questionText: 'Ali: I want to show an image.
+
+      Sara: Use HTML.
+
+      Ali:
+      Which tag?
+
+      ____'
+    correctAnswer: 'Sara: Use the <img> tag to display images.'
+    wrongAnswers:
+    - 'Sara: Use the <image> tag.'
+    - 'Sara: Use the <src> tag.'
+    - 'Sara: Use the <picture> tag only.'
+    difficulty: 0
+  - questionText: Which HTML attribute sets alternative text?
+    correctAnswer: alt
+    wrongAnswers:
+    - title
+    - desc
+    - text
+    difficulty: 0
+  - questionText: Which Python function converts to string?
+    correctAnswer: str()
+    wrongAnswers:
+    - string()
+    - convert()
+    - toString()
+    difficulty: 0
+  - questionText: Which CSS property controls borders?
+    correctAnswer: border
+    wrongAnswers:
+    - outline
+    - frame
+    - edge
+    difficulty: 0
+  - questionText: Which HTML tag is used for italic text?
+    correctAnswer: <i>
+    wrongAnswers:
+    - <italic>
+    - <emphasis>
+    - <it>
+    difficulty: 0
+  - questionText: Which JavaScript keyword is used to stop a loop?
+    correctAnswer: break
+    wrongAnswers:
+    - stop
+    - exit
+    - end
+    difficulty: 0
+  - questionText: Which CSS property controls font family?
+    correctAnswer: font-family
+    wrongAnswers:
+    - font-type
+    - text-font
+    - family
+    difficulty: 0
+  - questionText: Which Python data type stores true/false?
+    correctAnswer: bool
+    wrongAnswers:
+    - int
+    - str
+    - list
+    difficulty: 0
+  - questionText: Which HTML tag creates a dropdown list?
+    correctAnswer: <select>
+    wrongAnswers:
+    - <dropdown>
+    - <list>
+    - <option>
+    difficulty: 0
+  - questionText: Which CSS property controls display type?
+    correctAnswer: display
+    wrongAnswers:
+    - visibility
+    - show
+    - layout
+    difficulty: 0
+  - questionText: Which HTML tag defines metadata about a page?
+    correctAnswer: <meta>
+    wrongAnswers:
+    - <head>
+    - <data>
+    - <info>
+    difficulty: 1
+  - questionText: Which CSS property controls element overflow?
+    correctAnswer: overflow
+    wrongAnswers:
+    - flow
+    - scroll
+    - hidden
+    difficulty: 1
+  - questionText: Which Python method adds an item to a list?
+    correctAnswer: append()
+    wrongAnswers:
+    - add()
+    - push()
+    - insertEnd()
+    difficulty: 1
+  - questionText: Which JavaScript method converts string to number?
+    correctAnswer: parseInt()
+    wrongAnswers:
+    - toNumber()
+    - Number.parse()
+    - convertInt()
+    difficulty: 1
+  - questionText: 'Ali: I want to style multiple elements.
+
+      Sara: Use CSS
+      classes.
+
+      Ali: How?
+
+      ____'
+    correctAnswer: 'Sara: Use the class attribute to apply styles to many elements.'
+    wrongAnswers:
+    - 'Sara: Use id for all elements.'
+    - 'Sara: Use only inline styles.'
+    - 'Sara: Use script tags.'
+    difficulty: 1
+  - questionText: Which HTTP method partially updates data?
+    correctAnswer: PATCH
+    wrongAnswers:
+    - PUT
+    - POST
+    - GET
+    difficulty: 1
+  - questionText: Which CSS property aligns flex items horizontally?
+    correctAnswer: justify-content
+    wrongAnswers:
+    - align-items
+    - flex-align
+    - content-align
+    difficulty: 1
+  - questionText: Which Python keyword handles exceptions after try?
+    correctAnswer: except
+    wrongAnswers:
+    - catch
+    - handle
+    - error
+    difficulty: 1
+  - questionText: Which HTML tag groups inline elements?
+    correctAnswer: <span>
+    wrongAnswers:
+    - <div>
+    - <group>
+    - <inline>
+    difficulty: 1
+  - questionText: Which CSS property controls visibility without removing layout?
+    correctAnswer: visibility
+    wrongAnswers:
+    - display
+    - opacity
+    - hidden
+    difficulty: 1
+  - questionText: Which JS method joins array elements into string?
+    correctAnswer: join()
+    wrongAnswers:
+    - merge()
+    - concat()
+    - combine()
+    difficulty: 1
+  - questionText: Which Python keyword repeats code while condition true?
+    correctAnswer: while
+    wrongAnswers:
+    - for
+    - loop
+    - repeat
+    difficulty: 1
+  - questionText: Which HTML tag defines header section?
+    correctAnswer: <header>
+    wrongAnswers:
+    - <head>
+    - <top>
+    - <section>
+    difficulty: 1
+  - questionText: Which CSS property sets max width?
+    correctAnswer: max-width
+    wrongAnswers:
+    - width-max
+    - limit-width
+    - max-size
+    difficulty: 1
+  - questionText: 'Ali: Why use external CSS?
+
+      Sara: It separates content.
+
+      Ali:
+      Anything else?
+
+      ____'
+    correctAnswer: 'Sara: It also makes maintenance and reuse easier.'
+    wrongAnswers:
+    - 'Sara: It slows down the website.'
+    - 'Sara: It removes HTML.'
+    - 'Sara: It disables JavaScript.'
+    difficulty: 1
+  - questionText: Which JS method checks array length?
+    correctAnswer: length
+    wrongAnswers:
+    - size()
+    - count()
+    - len()
+    difficulty: 1
+  - questionText: Which Python keyword defines a generator?
+    correctAnswer: yield
+    wrongAnswers:
+    - return
+    - generate
+    - loop
+    difficulty: 1
+  - questionText: Which HTML tag defines navigation section?
+    correctAnswer: <nav>
+    wrongAnswers:
+    - <menu>
+    - <links>
+    - <navigate>
+    difficulty: 1
+  - questionText: Which CSS property controls font spacing?
+    correctAnswer: letter-spacing
+    wrongAnswers:
+    - font-spacing
+    - text-spacing
+    - word-spacing
+    difficulty: 1
+  - questionText: Which JS operator checks strict inequality?
+    correctAnswer: '!=='
+    wrongAnswers:
+    - '!='
+    - ==
+    - ===
+    difficulty: 1
+  - questionText: Which CSS property applies 3D transformations?
+    correctAnswer: transform
+    wrongAnswers:
+    - translate
+    - rotate
+    - scale
+    difficulty: 2
+  - questionText: Which JavaScript method repeats execution?
+    correctAnswer: setInterval()
+    wrongAnswers:
+    - setTimeout()
+    - repeat()
+    - loop()
+    difficulty: 2
+  - questionText: Which Python concept allows function wrappers?
+    correctAnswer: decorators
+    wrongAnswers:
+    - generators
+    - closures
+    - classes
+    difficulty: 2
+  - questionText: 'Ali: What is a cookie?
+
+      Sara: It stores data.
+
+      Ali:
+      Where?
+
+      ____'
+    correctAnswer: 'Sara: It stores data in the user''s browser.'
+    wrongAnswers:
+    - 'Sara: It stores data on server only.'
+    - 'Sara: It stores CSS styles.'
+    - 'Sara: It stores HTML tags.'
+    difficulty: 2
+  - questionText: Which HTTP status means forbidden?
+    correctAnswer: 403
+    wrongAnswers:
+    - 401
+    - 404
+    - 500
+    difficulty: 2
+  - questionText: Which CSS property controls perspective?
+    correctAnswer: perspective
+    wrongAnswers:
+    - depth
+    - view
+    - transform-depth
+    difficulty: 2
+  - questionText: Which JS feature chains promises?
+    correctAnswer: then()
+    wrongAnswers:
+    - next()
+    - after()
+    - chain()
+    difficulty: 2
+  - questionText: Which Python module handles HTTP requests?
+    correctAnswer: requests
+    wrongAnswers:
+    - http
+    - urllib3
+    - fetch
+    difficulty: 2
+  - questionText: Which HTML tag defines scalable vector graphics?
+    correctAnswer: <svg>
+    wrongAnswers:
+    - <vector>
+    - <graphic>
+    - <canvas>
+    difficulty: 2
+  - questionText: Which CSS property clips content?
+    correctAnswer: clip-path
+    wrongAnswers:
+    - clip
+    - mask
+    - crop
+    difficulty: 2
+  - questionText: Which JS keyword creates class?
+    correctAnswer: class
+    wrongAnswers:
+    - object
+    - define
+    - struct
+    difficulty: 2
+  - questionText: Which Python concept uses async/await?
+    correctAnswer: asynchronous programming
+    wrongAnswers:
+    - threading
+    - multiprocessing
+    - synchronous
+    difficulty: 2
+  - questionText: Which CSS property controls grid rows?
+    correctAnswer: grid-template-rows
+    wrongAnswers:
+    - grid-rows
+    - rows-grid
+    - template-rows
+    difficulty: 2
+  - questionText: 'Ali: What is CDN?
+
+      Sara: It improves speed.
+
+      Ali:
+      How?
+
+      ____'
+    correctAnswer: 'Sara: It delivers content from servers closer to users.'
+    wrongAnswers:
+    - 'Sara: It removes HTML.'
+    - 'Sara: It replaces CSS.'
+    - 'Sara: It blocks JavaScript.'
+    difficulty: 2
+  - questionText: Which HTTP method retrieves headers only?
+    correctAnswer: HEAD
+    wrongAnswers:
+    - GET
+    - POST
+    - OPTIONS
+    difficulty: 2
+  - questionText: Which CSS property blends backgrounds?
+    correctAnswer: background-blend-mode
+    wrongAnswers:
+    - blend
+    - mix
+    - background-mix
+    difficulty: 2
+  - questionText: Which JS method executes immediately?
+    correctAnswer: IIFE
+    wrongAnswers:
+    - run()
+    - execute()
+    - instant()
+    difficulty: 2
+  - questionText: Which Python concept uses list comprehension?
+    correctAnswer: compact loops
+    wrongAnswers:
+    - recursion
+    - inheritance
+    - decorators
+    difficulty: 2
+  - questionText: Which HTML attribute disables input?
+    correctAnswer: disabled
+    wrongAnswers:
+    - inactive
+    - readonly
+    - off
+    difficulty: 2
+  - questionText: Which CSS property defines variable?
+    correctAnswer: --variable
+    wrongAnswers:
+    - var()
+    - define
+    - css-var
+    difficulty: 2
+  - questionText: Which HTML tag is used to create a label for an input?
+    correctAnswer: <label>
+    wrongAnswers:
+    - <text>
+    - <caption>
+    - <input-label>
+    difficulty: 0
+  - questionText: Which CSS property controls the font thickness?
+    correctAnswer: font-weight
+    wrongAnswers:
+    - font-style
+    - text-weight
+    - font-size
+    difficulty: 0
+  - questionText: Which Python keyword is used to exit a loop?
+    correctAnswer: break
+    wrongAnswers:
+    - stop
+    - exit
+    - end
+    difficulty: 0
+  - questionText: Which JavaScript keyword is used to continue a loop?
+    correctAnswer: continue
+    wrongAnswers:
+    - next
+    - skip
+    - pass
+    difficulty: 0
+  - questionText: Which HTML tag is used to create a table header cell?
+    correctAnswer: <th>
+    wrongAnswers:
+    - <td>
+    - <tr>
+    - <thead>
+    difficulty: 0
+  - questionText: Which CSS property controls element visibility?
+    correctAnswer: visibility
+    wrongAnswers:
+    - display
+    - opacity
+    - show
+    difficulty: 0
+  - questionText: Which Python keyword defines a class?
+    correctAnswer: class
+    wrongAnswers:
+    - object
+    - define
+    - struct
+    difficulty: 0
+  - questionText: Which JavaScript keyword declares a block-scoped variable?
+    correctAnswer: let
+    wrongAnswers:
+    - var
+    - const
+    - define
+    difficulty: 0
+  - questionText: Which HTML tag is used for emphasized text?
+    correctAnswer: <em>
+    wrongAnswers:
+    - <i>
+    - <strong>
+    - <italic>
+    difficulty: 0
+  - questionText: Which CSS property controls element position?
+    correctAnswer: position
+    wrongAnswers:
+    - layout
+    - place
+    - align
+    difficulty: 0
+  - questionText: 'Ali: I want to create a button.
+
+      Sara: Use HTML.
+
+      Ali:
+      Which tag?
+
+      ____'
+    correctAnswer: 'Sara: Use the <button> tag to create a button.'
+    wrongAnswers:
+    - 'Sara: Use the <click> tag.'
+    - 'Sara: Use the <btn> tag.'
+    - 'Sara: Use the <input> tag only.'
+    difficulty: 0
+  - questionText: Which HTML attribute specifies a unique identifier?
+    correctAnswer: id
+    wrongAnswers:
+    - class
+    - name
+    - key
+    difficulty: 0
+  - questionText: Which Python function gets user input?
+    correctAnswer: input()
+    wrongAnswers:
+    - get()
+    - read()
+    - scan()
+    difficulty: 0
+  - questionText: Which CSS property controls text decoration?
+    correctAnswer: text-decoration
+    wrongAnswers:
+    - font-decoration
+    - decorate
+    - text-style
+    difficulty: 0
+  - questionText: Which HTML tag creates bold text?
+    correctAnswer: <strong>
+    wrongAnswers:
+    - <bld>
+    - <bold>
+    - <heavy>
+    difficulty: 0
+  - questionText: Which JavaScript method converts to string?
+    correctAnswer: toString()
+    wrongAnswers:
+    - str()
+    - string()
+    - convert()
+    difficulty: 0
+  - questionText: Which CSS property controls line spacing?
+    correctAnswer: line-height
+    wrongAnswers:
+    - text-height
+    - font-height
+    - line-space
+    difficulty: 0
+  - questionText: Which Python keyword is used for logical AND?
+    correctAnswer: and
+    wrongAnswers:
+    - '&&'
+    - '&'
+    - AND
+    difficulty: 0
+  - questionText: Which HTML tag defines a list item?
+    correctAnswer: <li>
+    wrongAnswers:
+    - <ul>
+    - <ol>
+    - <item>
+    difficulty: 0
+  - questionText: Which CSS property sets element width?
+    correctAnswer: width
+    wrongAnswers:
+    - size
+    - length
+    - dimension
+    difficulty: 0
+  - questionText: Which HTML tag defines the main content of a document?
+    correctAnswer: <main>
+    wrongAnswers:
+    - <body>
+    - <section>
+    - <content>
+    difficulty: 1
+  - questionText: Which CSS property controls stacking context?
+    correctAnswer: z-index
+    wrongAnswers:
+    - stack
+    - layer
+    - index
+    difficulty: 1
+  - questionText: Which Python method removes item from list?
+    correctAnswer: remove()
+    wrongAnswers:
+    - delete()
+    - pop()
+    - discard()
+    difficulty: 1
+  - questionText: Which JavaScript method adds element to beginning of array?
+    correctAnswer: unshift()
+    wrongAnswers:
+    - push()
+    - shift()
+    - insert()
+    difficulty: 1
+  - questionText: 'Ali: I want to reuse styles.
+
+      Sara: Use CSS classes.
+
+      Ali:
+      Why?
+
+      ____'
+    correctAnswer: 'Sara: Classes allow applying the same style to multiple elements.'
+    wrongAnswers:
+    - 'Sara: Classes only work once.'
+    - 'Sara: Classes remove HTML.'
+    - 'Sara: Classes replace IDs.'
+    difficulty: 1
+  - questionText: Which HTTP method is idempotent?
+    correctAnswer: PUT
+    wrongAnswers:
+    - POST
+    - PATCH
+    - CONNECT
+    difficulty: 1
+  - questionText: Which CSS property aligns flex items vertically?
+    correctAnswer: align-items
+    wrongAnswers:
+    - justify-content
+    - flex-align
+    - vertical-align
+    difficulty: 1
+  - questionText: Which Python keyword handles errors?
+    correctAnswer: except
+    wrongAnswers:
+    - catch
+    - error
+    - handle
+    difficulty: 1
+  - questionText: Which HTML tag defines aside content?
+    correctAnswer: <aside>
+    wrongAnswers:
+    - <side>
+    - <extra>
+    - <section>
+    difficulty: 1
+  - questionText: Which CSS property controls opacity?
+    correctAnswer: opacity
+    wrongAnswers:
+    - visibility
+    - display
+    - alpha
+    difficulty: 1
+  - questionText: Which JS method merges arrays?
+    correctAnswer: concat()
+    wrongAnswers:
+    - join()
+    - merge()
+    - combine()
+    difficulty: 1
+  - questionText: Which Python keyword defines a lambda?
+    correctAnswer: lambda
+    wrongAnswers:
+    - def
+    - func
+    - anon
+    difficulty: 1
+  - questionText: Which HTML tag defines details section?
+    correctAnswer: <details>
+    wrongAnswers:
+    - <info>
+    - <more>
+    - <expand>
+    difficulty: 1
+  - questionText: Which CSS property controls whitespace?
+    correctAnswer: white-space
+    wrongAnswers:
+    - text-space
+    - space
+    - wrap
+    difficulty: 1
+  - questionText: 'Ali: Why use IDs?
+
+      Sara: They are unique.
+
+      Ali:
+      Meaning?
+
+      ____'
+    correctAnswer: 'Sara: Each ID can only be used once per page.'
+    wrongAnswers:
+    - 'Sara: IDs can be reused many times.'
+    - 'Sara: IDs replace classes.'
+    - 'Sara: IDs are optional always.'
+    difficulty: 1
+  - questionText: Which JS method removes first element?
+    correctAnswer: shift()
+    wrongAnswers:
+    - pop()
+    - remove()
+    - delete()
+    difficulty: 1
+  - questionText: Which Python function converts to integer?
+    correctAnswer: int()
+    wrongAnswers:
+    - number()
+    - toInt()
+    - convert()
+    difficulty: 1
+  - questionText: Which HTML tag defines summary for details?
+    correctAnswer: <summary>
+    wrongAnswers:
+    - <title>
+    - <desc>
+    - <caption>
+    difficulty: 1
+  - questionText: Which CSS property controls text overflow?
+    correctAnswer: text-overflow
+    wrongAnswers:
+    - overflow-text
+    - clip-text
+    - text-flow
+    difficulty: 1
+  - questionText: Which JS operator checks logical OR?
+    correctAnswer: '||'
+    wrongAnswers:
+    - '&&'
+    - '|'
+    - or
+    difficulty: 1
+  - questionText: Which CSS property defines custom properties?
+    correctAnswer: --variable-name
+    wrongAnswers:
+    - var()
+    - define
+    - custom
+    difficulty: 2
+  - questionText: Which JavaScript method clones objects?
+    correctAnswer: Object.assign()
+    wrongAnswers:
+    - clone()
+    - copy()
+    - duplicate()
+    difficulty: 2
+  - questionText: Which Python concept supports metaprogramming?
+    correctAnswer: metaclasses
+    wrongAnswers:
+    - decorators
+    - generators
+    - closures
+    difficulty: 2
+  - questionText: 'Ali: What is HTTPS?
+
+      Sara: It is secure.
+
+      Ali: How?
+
+      ____'
+    correctAnswer: 'Sara: It encrypts data using SSL/TLS.'
+    wrongAnswers:
+    - 'Sara: It removes HTTP.'
+    - 'Sara: It speeds CSS.'
+    - 'Sara: It disables JavaScript.'
+    difficulty: 2
+  - questionText: Which HTTP status code means unauthorized?
+    correctAnswer: 401
+    wrongAnswers:
+    - 403
+    - 404
+    - 500
+    difficulty: 2
+  - questionText: Which CSS property defines animation keyframes?
+    correctAnswer: '@keyframes'
+    wrongAnswers:
+    - animation-frames
+    - keyframe
+    - frames
+    difficulty: 2
+  - questionText: Which JS method handles rejected promises?
+    correctAnswer: catch()
+    wrongAnswers:
+    - error()
+    - fail()
+    - reject()
+    difficulty: 2
+  - questionText: Which Python module handles JSON?
+    correctAnswer: json
+    wrongAnswers:
+    - js
+    - data
+    - serialize
+    difficulty: 2
+  - questionText: Which HTML attribute enables autocomplete?
+    correctAnswer: autocomplete
+    wrongAnswers:
+    - auto
+    - complete
+    - suggest
+    difficulty: 2
+  - questionText: Which CSS property creates sticky positioning?
+    correctAnswer: 'position: sticky'
+    wrongAnswers:
+    - sticky
+    - 'position: fixed'
+    - 'position: absolute'
+    difficulty: 2
+  - questionText: Which JS keyword defines generator function?
+    correctAnswer: function*
+    wrongAnswers:
+    - generator
+    - yield function
+    - gen()
+    difficulty: 2
+  - questionText: Which Python library is used for async HTTP?
+    correctAnswer: aiohttp
+    wrongAnswers:
+    - requests
+    - urllib
+    - http
+    difficulty: 2
+  - questionText: Which CSS property controls object fit?
+    correctAnswer: object-fit
+    wrongAnswers:
+    - fit-object
+    - image-fit
+    - content-fit
+    difficulty: 2
+  - questionText: 'Ali: What is WebSocket?
+
+      Sara: It is real-time.
+
+      Ali:
+      Meaning?
+
+      ____'
+    correctAnswer: 'Sara: It enables full-duplex communication between client and
+      server.'
+    wrongAnswers:
+    - 'Sara: It replaces HTML.'
+    - 'Sara: It removes CSS.'
+    - 'Sara: It stores cookies.'
+    difficulty: 2
+  - questionText: Which HTTP method checks server capabilities?
+    correctAnswer: OPTIONS
+    wrongAnswers:
+    - GET
+    - HEAD
+    - TRACE
+    difficulty: 2
+  - questionText: Which CSS property controls aspect ratio?
+    correctAnswer: aspect-ratio
+    wrongAnswers:
+    - ratio
+    - image-ratio
+    - size-ratio
+    difficulty: 2
+  - questionText: Which JS feature allows dynamic imports?
+    correctAnswer: import()
+    wrongAnswers:
+    - require()
+    - load()
+    - include()
+    difficulty: 2
+  - questionText: Which Python concept allows context management?
+    correctAnswer: with statement
+    wrongAnswers:
+    - try
+    - class
+    - lambda
+    difficulty: 2
+  - questionText: Which HTML tag defines template content?
+    correctAnswer: <template>
+    wrongAnswers:
+    - <temp>
+    - <pattern>
+    - <layout>
+    difficulty: 2
+  - questionText: Which CSS property enables backdrop blur?
+    correctAnswer: backdrop-filter
+    wrongAnswers:
+    - filter
+    - blur
+    - background-filter
+    difficulty: 2
+  - questionText: Which HTML tag is used to create a hyperlink reference within the
+      same page?
+    correctAnswer: <a>
+    wrongAnswers:
+    - <link>
+    - <ref>
+    - <nav>
+    difficulty: 0
+  - questionText: Which CSS property changes the text to uppercase?
+    correctAnswer: text-transform
+    wrongAnswers:
+    - font-case
+    - text-case
+    - transform-text
+    difficulty: 0
+  - questionText: Which Python keyword is used to define a loop that runs indefinitely?
+    correctAnswer: while
+    wrongAnswers:
+    - for
+    - loop
+    - repeat
+    difficulty: 0
+  - questionText: Which JavaScript operator is used to compare values only?
+    correctAnswer: ==
+    wrongAnswers:
+    - ===
+    - =
+    - '!=='
+    difficulty: 0
+  - questionText: Which HTML tag is used to insert a horizontal line?
+    correctAnswer: <hr>
+    wrongAnswers:
+    - <line>
+    - <break>
+    - <divider>
+    difficulty: 0
+  - questionText: Which CSS property controls the font size?
+    correctAnswer: font-size
+    wrongAnswers:
+    - text-size
+    - font-style
+    - size
+    difficulty: 0
+  - questionText: Which Python function prints output?
+    correctAnswer: print()
+    wrongAnswers:
+    - echo()
+    - output()
+    - write()
+    difficulty: 0
+  - questionText: Which JavaScript keyword declares a variable globally?
+    correctAnswer: var
+    wrongAnswers:
+    - let
+    - const
+    - global
+    difficulty: 0
+  - questionText: Which HTML tag is used to group block-level elements?
+    correctAnswer: <div>
+    wrongAnswers:
+    - <span>
+    - <group>
+    - <section>
+    difficulty: 0
+  - questionText: Which CSS property controls spacing between words?
+    correctAnswer: word-spacing
+    wrongAnswers:
+    - letter-spacing
+    - text-spacing
+    - space
+    difficulty: 0
+  - questionText: 'Ali: I want to create a list.
+
+      Sara: Use HTML list tags.
+
+      Ali:
+      Which ones?
+
+      ____'
+    correctAnswer: 'Sara: Use <ul> or <ol> with <li> elements.'
+    wrongAnswers:
+    - 'Sara: Use <list> and <item>.'
+    - 'Sara: Use <div> only.'
+    - 'Sara: Use <table> tags.'
+    difficulty: 0
+  - questionText: Which HTML attribute defines inline CSS?
+    correctAnswer: style
+    wrongAnswers:
+    - class
+    - id
+    - css
+    difficulty: 0
+  - questionText: Which Python keyword is used to define a block?
+    correctAnswer: ':'
+    wrongAnswers:
+    - '{}'
+    - ()
+    - '[]'
+    difficulty: 0
+  - questionText: Which CSS property sets background image?
+    correctAnswer: background-image
+    wrongAnswers:
+    - bg-image
+    - image-background
+    - background
+    difficulty: 0
+  - questionText: Which HTML tag is used for superscript text?
+    correctAnswer: <sup>
+    wrongAnswers:
+    - <super>
+    - <superscript>
+    - <up>
+    difficulty: 0
+  - questionText: Which JavaScript method writes to the webpage?
+    correctAnswer: document.write()
+    wrongAnswers:
+    - console.write()
+    - print()
+    - write.page()
+    difficulty: 0
+  - questionText: Which CSS property controls border radius?
+    correctAnswer: border-radius
+    wrongAnswers:
+    - corner-radius
+    - radius
+    - border-style
+    difficulty: 0
+  - questionText: Which Python operator is used for multiplication?
+    correctAnswer: '*'
+    wrongAnswers:
+    - +
+    - '-'
+    - /
+    difficulty: 0
+  - questionText: Which HTML tag is used to define a caption for a table?
+    correctAnswer: <caption>
+    wrongAnswers:
+    - <title>
+    - <label>
+    - <desc>
+    difficulty: 0
+  - questionText: Which CSS property controls font style (italic)?
+    correctAnswer: font-style
+    wrongAnswers:
+    - text-style
+    - font-weight
+    - font-type
+    difficulty: 0
+  - questionText: Which HTML tag is used to embed external content like a webpage?
+    correctAnswer: <iframe>
+    wrongAnswers:
+    - <embed>
+    - <frame>
+    - <object>
+    difficulty: 1
+  - questionText: Which CSS property controls stacking of positioned elements?
+    correctAnswer: z-index
+    wrongAnswers:
+    - layer
+    - stack
+    - index
+    difficulty: 1
+  - questionText: Which Python method sorts a list?
+    correctAnswer: sort()
+    wrongAnswers:
+    - order()
+    - arrange()
+    - sortedList()
+    difficulty: 1
+  - questionText: Which JavaScript method converts object to JSON string?
+    correctAnswer: JSON.stringify()
+    wrongAnswers:
+    - JSON.parse()
+    - toJSON()
+    - stringify.JSON()
+    difficulty: 1
+  - questionText: 'Ali: I want responsive design.
+
+      Sara: Use CSS.
+
+      Ali:
+      Which feature?
+
+      ____'
+    correctAnswer: 'Sara: Use media queries to adapt layouts.'
+    wrongAnswers:
+    - 'Sara: Use only flexbox.'
+    - 'Sara: Use JavaScript only.'
+    - 'Sara: Use tables.'
+    difficulty: 1
+  - questionText: Which HTTP method deletes a resource?
+    correctAnswer: DELETE
+    wrongAnswers:
+    - REMOVE
+    - DROP
+    - CLEAR
+    difficulty: 1
+  - questionText: Which CSS property aligns items in grid?
+    correctAnswer: align-items
+    wrongAnswers:
+    - justify-items
+    - grid-align
+    - place-items
+    difficulty: 1
+  - questionText: Which Python keyword creates a generator?
+    correctAnswer: yield
+    wrongAnswers:
+    - return
+    - generate
+    - loop
+    difficulty: 1
+  - questionText: Which HTML tag is used for progress bar?
+    correctAnswer: <progress>
+    wrongAnswers:
+    - <bar>
+    - <loading>
+    - <status>
+    difficulty: 1
+  - questionText: Which CSS property controls column count?
+    correctAnswer: column-count
+    wrongAnswers:
+    - columns
+    - column-number
+    - grid-columns
+    difficulty: 1
+  - questionText: Which JS method tests array condition?
+    correctAnswer: every()
+    wrongAnswers:
+    - all()
+    - test()
+    - check()
+    difficulty: 1
+  - questionText: Which Python function rounds numbers?
+    correctAnswer: round()
+    wrongAnswers:
+    - ceil()
+    - floor()
+    - approx()
+    difficulty: 1
+  - questionText: Which HTML tag is used to mark highlighted text?
+    correctAnswer: <mark>
+    wrongAnswers:
+    - <highlight>
+    - <hl>
+    - <em>
+    difficulty: 1
+  - questionText: Which CSS property controls gap between grid items?
+    correctAnswer: gap
+    wrongAnswers:
+    - space
+    - grid-gap
+    - margin
+    difficulty: 1
+  - questionText: 'Ali: Why use flexbox?
+
+      Sara: It simplifies layout.
+
+      Ali:
+      How?
+
+      ____'
+    correctAnswer: 'Sara: It allows easy alignment and distribution of space.'
+    wrongAnswers:
+    - 'Sara: It replaces HTML.'
+    - 'Sara: It removes CSS.'
+    - 'Sara: It slows layout.'
+    difficulty: 1
+  - questionText: Which JS method filters array elements?
+    correctAnswer: filter()
+    wrongAnswers:
+    - select()
+    - findAll()
+    - reduce()
+    difficulty: 1
+  - questionText: Which Python keyword checks exception finally?
+    correctAnswer: finally
+    wrongAnswers:
+    - end
+    - last
+    - finish
+    difficulty: 1
+  - questionText: Which HTML tag defines figure caption?
+    correctAnswer: <figcaption>
+    wrongAnswers:
+    - <caption>
+    - <figure-text>
+    - <desc>
+    difficulty: 1
+  - questionText: Which CSS property defines minimum height?
+    correctAnswer: min-height
+    wrongAnswers:
+    - height-min
+    - min-size
+    - height-limit
+    difficulty: 1
+  - questionText: Which JS operator is ternary?
+    correctAnswer: '?:'
+    wrongAnswers:
+    - ??
+    - '&&'
+    - '||'
+    difficulty: 1
+  - questionText: Which CSS property controls blend of elements?
+    correctAnswer: mix-blend-mode
+    wrongAnswers:
+    - blend-mode
+    - mix
+    - overlay
+    difficulty: 2
+  - questionText: Which JavaScript API handles fetch requests?
+    correctAnswer: fetch()
+    wrongAnswers:
+    - request()
+    - ajax()
+    - http()
+    difficulty: 2
+  - questionText: Which Python concept enables decorators stacking?
+    correctAnswer: function composition
+    wrongAnswers:
+    - inheritance
+    - loops
+    - classes
+    difficulty: 2
+  - questionText: 'Ali: What is SEO?
+
+      Sara: It improves ranking.
+
+      Ali:
+      How?
+
+      ____'
+    correctAnswer: 'Sara: It optimizes content for search engines.'
+    wrongAnswers:
+    - 'Sara: It removes HTML.'
+    - 'Sara: It disables CSS.'
+    - 'Sara: It blocks indexing.'
+    difficulty: 2
+  - questionText: Which HTTP code means redirect permanently?
+    correctAnswer: 301
+    wrongAnswers:
+    - 302
+    - 404
+    - 500
+    difficulty: 2
+  - questionText: Which CSS property controls scroll snapping?
+    correctAnswer: scroll-snap-type
+    wrongAnswers:
+    - snap-scroll
+    - scroll-type
+    - snap
+    difficulty: 2
+  - questionText: Which JS method handles async errors?
+    correctAnswer: catch()
+    wrongAnswers:
+    - error()
+    - fail()
+    - reject()
+    difficulty: 2
+  - questionText: Which Python module is used for async tasks?
+    correctAnswer: asyncio
+    wrongAnswers:
+    - threading
+    - multiprocessing
+    - sync
+    difficulty: 2
+  - questionText: Which HTML tag defines dialog box?
+    correctAnswer: <dialog>
+    wrongAnswers:
+    - <popup>
+    - <modal>
+    - <window>
+    difficulty: 2
+  - questionText: Which CSS property controls writing mode?
+    correctAnswer: writing-mode
+    wrongAnswers:
+    - text-direction
+    - direction
+    - mode
+    difficulty: 2
+  - questionText: Which JS feature supports modules?
+    correctAnswer: export/import
+    wrongAnswers:
+    - require
+    - include
+    - module()
+    difficulty: 2
+  - questionText: Which Python concept uses context managers?
+    correctAnswer: with statement
+    wrongAnswers:
+    - try
+    - lambda
+    - class
+    difficulty: 2
+  - questionText: Which CSS property controls scroll behavior?
+    correctAnswer: scroll-behavior
+    wrongAnswers:
+    - scroll-type
+    - behavior
+    - smooth-scroll
+    difficulty: 2
+  - questionText: 'Ali: What is API?
+
+      Sara: It connects systems.
+
+      Ali:
+      How?
+
+      ____'
+    correctAnswer: 'Sara: It allows communication between software components.'
+    wrongAnswers:
+    - 'Sara: It replaces HTML.'
+    - 'Sara: It removes CSS.'
+    - 'Sara: It stores images.'
+    difficulty: 2
+  - questionText: Which HTTP method traces request?
+    correctAnswer: TRACE
+    wrongAnswers:
+    - GET
+    - OPTIONS
+    - HEAD
+    difficulty: 2
+  - questionText: Which CSS property defines columns gap?
+    correctAnswer: column-gap
+    wrongAnswers:
+    - gap-column
+    - columns-gap
+    - grid-gap
+    difficulty: 2
+  - questionText: Which JS method resolves promise immediately?
+    correctAnswer: Promise.resolve()
+    wrongAnswers:
+    - resolve()
+    - then()
+    - done()
+    difficulty: 2
+  - questionText: Which Python concept supports generators?
+    correctAnswer: yield
+    wrongAnswers:
+    - return
+    - loop
+    - function
+    difficulty: 2
+  - questionText: Which HTML attribute sets input pattern?
+    correctAnswer: pattern
+    wrongAnswers:
+    - format
+    - regex
+    - validate
+    difficulty: 2
+  - questionText: Which CSS property enables container queries?
+    correctAnswer: container-type
+    wrongAnswers:
+    - container
+    - query
+    - media
+    difficulty: 2

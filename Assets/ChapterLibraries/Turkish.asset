@@ -1,0 +1,2542 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fcc9d57b1a185e349ae19d21ea0a0ac5, type: 3}
+  m_Name: Turkish
+  m_EditorClassIdentifier: 
+  subject: 1
+  questions:
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: Herkes
+    wrongAnswers:
+    - Herkez
+    - "Herke\u015F"
+    - Hergeze
+    difficulty: 0
+  - questionText: "A: Merhaba, ad\u0131n\u0131z ne?\r\nB: Benim ad\u0131m Ahmet.
+      Sizin ad\u0131n\u0131z ne?\r\nA: ..."
+    correctAnswer: "Benim ad\u0131m da Elif. Memnun oldum."
+    wrongAnswers:
+    - "Te\u015Fekk\xFCr ederim, iyiyim."
+    - "Ben Ankara'da ya\u015F\u0131yorum."
+    - "G\xFCle g\xFCle, sonra g\xF6r\xFC\u015F\xFCr\xFCz."
+    difficulty: 0
+  - questionText: "Hangi se\xE7enek bir selamla\u015Fma ifadesidir?"
+    correctAnswer: "G\xFCnayd\u0131n"
+    wrongAnswers:
+    - "L\xFCtfen"
+    - Afiyet olsun
+    - "\xD6nemli de\u011Fil"
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "Yaln\u0131z"
+    wrongAnswers:
+    - Yalniz
+    - "Yanl\u0131z"
+    - "Yanl\u0131\u015F"
+    difficulty: 0
+  - questionText: "A: Affedersiniz, saat ka\xE7?\r\nB: ...\r\nA: Te\u015Fekk\xFCr
+      ederim, iyi g\xFCnler."
+    correctAnswer: "\u015Eu an saat tam dokuz."
+    wrongAnswers:
+    - "Saatim evde kalm\u0131\u015F."
+    - "Benim saatim \xE7ok pahal\u0131."
+    - "D\xFCn saat almad\u0131m."
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki meyvelerden hangisinin yaz\u0131m\u0131
+      yanl\u0131\u015Ft\u0131r?"
+    correctAnswer: "\u015Eeftali"
+    wrongAnswers:
+    - Elma
+    - Armut
+    - Kiraz
+    difficulty: 0
+  - questionText: "A: Karn\u0131m \xE7ok ac\u0131kt\u0131.\r\nB: Hadi kantine gidelim.\r\nA:
+      ..."
+    correctAnswer: Tamam, orada ne yiyebiliriz?
+    wrongAnswers:
+    - "Hay\u0131r, bug\xFCn hava \xE7ok so\u011Fuk."
+    - "Okuldan sonra eve gidece\u011Fim."
+    - "Kitab\u0131m\u0131 k\xFCt\xFCphanede unuttum."
+    difficulty: 0
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: Eczane
+    wrongAnswers:
+    - Eczahane
+    - Ezane
+    - Ecsane
+    difficulty: 0
+  - questionText: "A: Nerelisin?\r\nB: Almanyal\u0131y\u0131m ama \u0130stanbul'da
+      ya\u015F\u0131yorum.\r\nA: ..."
+    correctAnswer: "Anl\u0131yorum, \u0130stanbul'u seviyor musun?"
+    wrongAnswers:
+    - Ben de dondurma seviyorum.
+    - "Ka\xE7 karde\u015Fin var?"
+    - "Otob\xFCs dura\u011F\u0131 nerede?"
+    difficulty: 0
+  - questionText: "Hangi say\u0131 do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "On be\u015F"
+    wrongAnswers:
+    - "Onbe\u015F"
+    - "On-be\u015F"
+    - "Onbe \u015F"
+    difficulty: 0
+  - questionText: "A: Yar\u0131nki s\u0131nav i\xE7in \xE7ok endi\u015Feliyim.\r\nB:
+      Merak etme, \xE7ok \xE7al\u0131\u015Ft\u0131n ba\u015Far\u0131l\u0131 olacaks\u0131n.\r\nA:
+      ...\r\nB: Rica ederim, kendine g\xFCven."
+    correctAnswer: "Umar\u0131m \xF6yle olur, deste\u011Fin i\xE7in te\u015Fekk\xFCrler."
+    wrongAnswers:
+    - "D\xFCn ak\u015Fam \xE7ok uyudum."
+    - "S\u0131nav ka\u011F\u0131d\u0131n\u0131 hala bulamad\u0131m."
+    - "Kitaplar\u0131m\u0131 k\xFCt\xFCphaneye b\u0131rakt\u0131m."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki c\xFCmlelerin hangisinde bir yaz\u0131m
+      yanl\u0131\u015F\u0131 vard\u0131r?"
+    correctAnswer: "Bug\xFCn orda kimseyi g\xF6remedim."
+    wrongAnswers:
+    - Burada beklemekten yoruldum.
+    - "\u015Eurada oturan adam\u0131 tan\u0131yor musun?"
+    - "Nerede oldu\u011Funuzu biliyorum."
+    difficulty: 1
+  - questionText: "A: Hafta sonu plan\u0131n var m\u0131?\r\nB: Hen\xFCz yok, belki
+      evde dinlenirim.\r\nA: Biz arkada\u015Flarla pikni\u011Fe gidece\u011Fiz, gelmek
+      ister misin?\r\nB: ..."
+    correctAnswer: "Neden olmas\u0131n? Saat ka\xE7ta bulu\u015Facaks\u0131n\u0131z?"
+    wrongAnswers:
+    - "Hafta sonlar\u0131 genellikle \xE7al\u0131\u015F\u0131yorum."
+    - "D\xFCn piknikte \xE7ok e\u011Flendik."
+    - "Piknik yapmak \xE7ok s\u0131k\u0131c\u0131 bir i\u015F."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki birle\u015Fik kelimelerden hangisinin
+      yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "Han\u0131meli"
+    wrongAnswers:
+    - "Han\u0131m eli"
+    - Hanimeli
+    - "Han\u0131m-eli"
+    difficulty: 1
+  - questionText: "A: Bu ak\u015Fam d\u0131\u015Far\u0131 \xE7\u0131kal\u0131m m\u0131?\r\nB:
+      \xC7ok isterdim ama \xF6devimi bitirmem laz\u0131m.\r\nA: Yar\u0131n bitirirsin,
+      \u015Fimdi biraz hava alal\u0131m.\r\nB: ..."
+    correctAnswer: "\xDCzg\xFCn\xFCm, teslim tarihi yar\u0131n sabah oldu\u011Fu
+      i\xE7in yapamam."
+    wrongAnswers:
+    - "Tamam, hemen haz\u0131rlan\u0131p geliyorum."
+    - "Hava bug\xFCn ger\xE7ekten \xE7ok g\xFCzel."
+    - "\xD6devimi d\xFCn okulda bitirmi\u015Ftim."
+    difficulty: 1
+  - questionText: "Hangi kelime grubunun yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "S\u0131ra d\u0131\u015F\u0131"
+    wrongAnswers:
+    - "S\u0131rad\u0131\u015F\u0131"
+    - "S\u0131ra-d\u0131\u015F\u0131"
+    - "S\u0131rad\u0131s\u0131"
+    difficulty: 1
+  - questionText: "A: Araba anahtar\u0131m\u0131 bulam\u0131yorum, g\xF6rd\xFCn m\xFC?\r\nB:
+      Az \xF6nce mutfak masas\u0131ndayd\u0131.\r\nA: Oraya bakt\u0131m ama orada
+      yoktu.\r\nB: ..."
+    correctAnswer: "Belki ceketin cebinde kalm\u0131\u015F olabilir."
+    wrongAnswers:
+    - "Araban\u0131n rengi \xE7ok g\xFCzelmi\u015F."
+    - "Mutfakta yemek pi\u015Firiyorum."
+    - "Anahtar\u0131 d\xFCn ak\u015Fam sat\u0131n ald\u0131m."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki soru eklerinden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: Sen de mi bizimle geliyorsun?
+    wrongAnswers:
+    - Sende mi bizimle geliyorsun?
+    - Sen demi bizimle geliyorsun?
+    - Sen de mibizimle geliyorsun?
+    difficulty: 1
+  - questionText: "A: T\xFCrk\xE7e \xF6\u011Frenmekte en \xE7ok neyde zorlan\u0131yorsun?\r\nB:
+      Eklerin kelimeye g\xF6re de\u011Fi\u015Fmesi kafam\u0131 kar\u0131\u015Ft\u0131r\u0131yor.\r\nA:
+      Bol bol pratik yaparsan al\u0131\u015F\u0131rs\u0131n.\r\nB: ..."
+    correctAnswer: "Hakl\u0131s\u0131n, her g\xFCn en az bir saat \xE7al\u0131\u015Fmaya
+      karar verdim."
+    wrongAnswers:
+    - "Evet, \u0130ngilizce grameri de \xE7ok zordur."
+    - "T\xFCrk yemeklerini ger\xE7ekten \xE7ok be\u011Feniyorum."
+    - "Yar\u0131n okula erken gitmem gerekiyor."
+    difficulty: 1
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 yanl\u0131\u015Ft\u0131r?"
+    correctAnswer: "K\xFCs\xFCr"
+    wrongAnswers:
+    - "K\u0131lavuz"
+    - "T\u0131ra\u015F"
+    - Hristiyan
+    difficulty: 1
+  - questionText: "A: \u015Eirketin yeni projeleri hakk\u0131nda ne d\xFC\u015F\xFCn\xFCyorsunuz?\r\nB:
+      Stratejik olarak do\u011Fru ad\u0131mlar at\u0131ld\u0131\u011F\u0131n\u0131
+      d\xFC\u015F\xFCn\xFCyorum.\r\nA: Ancak b\xFCt\xE7e k\u0131s\u0131tlamalar\u0131
+      bizi zorlayabilir mi?\r\nB: ..."
+    correctAnswer: "\xD6ng\xF6r\xFClerimiz do\u011Frultusunda bu riskleri minimize
+      etmeye \xE7al\u0131\u015F\u0131yoruz."
+    wrongAnswers:
+    - "D\xFCn ak\u015Famki yemekte bunlar\u0131 hi\xE7 konu\u015Fmad\u0131k."
+    - "\u015Eirketin binas\u0131 \u015Fehir merkezine \xE7ok uzak kal\u0131yor."
+    - "Yeni personelin e\u011Fitimi hen\xFCz tamamlanmad\u0131."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki c\xFCmlelerin hangisinde yaz\u0131m yanl\u0131\u015F\u0131
+      yoktur?"
+    correctAnswer: "Resmi belgelerdeki yanl\u0131\u015Fl\u0131klar\u0131 nihayet
+      d\xFCzeltebildik."
+    wrongAnswers:
+    - "Pek \xE7ok \xF6\u011Frenci bu konuyu anlamakta g\xFC\xE7l\xFCk \xE7ekiyormu\u015F."
+    - "Bir ka\xE7 g\xFCn sonra tatile \xE7\u0131kmay\u0131 planl\u0131yoruz."
+    - "Her\u015Feyin yolunda gitmesi i\xE7in dua ediyorum."
+    difficulty: 2
+  - questionText: "A: Son d\xF6nemdeki ekonomik dalgalanmalar sekt\xF6r\xFC nas\u0131l
+      etkiledi?\r\nB: Maliyetlerdeki art\u0131\u015F \xFCretim kapasitemizi zorlamaya
+      ba\u015Flad\u0131.\r\nA: Bu durum i\u015Ften \xE7\u0131karmalara yol a\xE7abilir
+      mi?\r\nB: ..."
+    correctAnswer: "\u015Eu an i\xE7in \xF6nceli\u011Fimiz istihdam\u0131 koruyarak
+      verimlili\u011Fi art\u0131rmak."
+    wrongAnswers:
+    - "Ekonomi derslerini \xFCniversitede \xE7ok sevmezdim."
+    - "Sekt\xF6rdeki en b\xFCy\xFCk rakibimiz iflas etmek \xFCzere."
+    - "Yar\u0131nki toplant\u0131n\u0131n g\xFCndemi hen\xFCz belli olmad\u0131."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki ifadelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: Oldubitti
+    wrongAnswers:
+    - Oldu bitti
+    - Oldubiti
+    - Oldu-bitti
+    difficulty: 2
+  - questionText: "A: Sanat\u0131n toplum \xFCzerindeki d\xF6n\xFC\u015Ft\xFCr\xFCc\xFC
+      g\xFCc\xFCne inan\u0131yor musunuz?\r\nB: Kesinlikle, sanat bireyin d\xFCnyaya
+      bak\u0131\u015F a\xE7\u0131s\u0131n\u0131 temelden sarsar.\r\nA: Peki, bu etki
+      kal\u0131c\u0131 m\u0131d\u0131r?\r\nB: ..."
+    correctAnswer: "E\u011Fer eser bireyin i\xE7 d\xFCnyas\u0131nda bir kar\u015F\u0131l\u0131k
+      bulursa, etkisi \xF6m\xFCr boyu s\xFCrer."
+    wrongAnswers:
+    - "M\xFCzeler hafta sonlar\u0131 \xE7ok kalabal\u0131k oluyor."
+    - "Ressam\u0131n son tablosu \xE7ok y\xFCksek bir fiyata sat\u0131ld\u0131."
+    - "Sinemaya gitmek yerine kitap okumay\u0131 tercih ederim."
+    difficulty: 2
+  - questionText: "Hangi se\xE7enekteki kelimenin yaz\u0131m\u0131 yanl\u0131\u015Ft\u0131r?"
+    correctAnswer: "M\xFCracat"
+    wrongAnswers:
+    - Muvaffakiyet
+    - "Entelekt\xFCel"
+    - "M\xFCteahhit"
+    difficulty: 2
+  - questionText: "A: K\xFCresel \u0131s\u0131nma ile m\xFCcadelede bireysel \xE7abalar
+      yeterli mi?\r\nB: Bireysel fark\u0131ndal\u0131k \xF6nemli ancak sistemik de\u011Fi\u015Fim
+      \u015Fart.\r\nA: H\xFCk\xFCmetlerin bu konuda daha kat\u0131 politikalar izlemesi
+      gerekmez mi?\r\nB: ..."
+    correctAnswer: "Uluslararas\u0131 i\u015F birli\u011Fi olmadan yerel politikalar\u0131n
+      etkisi s\u0131n\u0131rl\u0131 kalacakt\u0131r."
+    wrongAnswers:
+    - "D\xFCn \xE7\xF6pleri geri d\xF6n\xFC\u015F\xFCm kutusuna atmay\u0131 unuttum."
+    - "Hava s\u0131cakl\u0131klar\u0131 mevsim normallerinin \xFCzerinde seyrediyor."
+    - "Yaz aylar\u0131nda su tasarrufu yapmak \xE7ok \xF6nemlidir."
+    difficulty: 2
+  - questionText: "Hangi c\xFCmlenin yaz\u0131m\u0131 tamamen do\u011Frudur?"
+    correctAnswer: "Onunla ba\u015F ba\u015Fa verip bu sorunu \xE7\xF6zmeliyiz."
+    wrongAnswers:
+    - "Onunla ba\u015Fba\u015Fa verip bu sorunu \xE7\xF6zmeliyiz."
+    - "Onunla ba\u015F-ba\u015Fa verip bu sorunu \xE7\xF6zmeliyiz."
+    - "Onunla ba\u015F ba\u015Fa verip bu sorunu \xE7\xF6zmeli-yiz."
+    difficulty: 2
+  - questionText: "A: Felsefi metinleri analiz ederken en \xE7ok hangi y\xF6ntemi
+      kullan\u0131yorsunuz?\r\nB: Genellikle metni tarihsel ba\u011Flam\u0131ndan
+      koparmadan incelemeyi ye\u011Fliyorum.\r\nA: Bu yakla\u015F\u0131m yazar\u0131n
+      niyetini anlamam\u0131za yard\u0131mc\u0131 olur mu?\r\nB: ..."
+    correctAnswer: "Zira yazar\u0131n ya\u015Fad\u0131\u011F\u0131 d\xF6nemin zihniyeti
+      metne do\u011Frudan sirayet eder."
+    wrongAnswers:
+    - "K\xFCt\xFCphanedeki eski kitaplar\u0131n kokusunu \xE7ok seviyorum."
+    - "Felsefe okumak insan\u0131n ufkunu a\xE7an bir eylemdir."
+    - "Yar\u0131n ak\u015Famki konferansa kat\u0131lmay\u0131 d\xFC\u015F\xFCnm\xFCyorum."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "\u0130nisiyatif"
+    wrongAnswers:
+    - "\u0130nsiyatif"
+    - "\u0130niziyatif"
+    - "\u0130nisiyatip"
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "\u015Eof\xF6r"
+    wrongAnswers:
+    - "\u015E\xF6f\xF6r"
+    - "\u015Eof\xF6rr"
+    - "\u015Eofur"
+    difficulty: 0
+  - questionText: "A: Affedersiniz, k\xFCt\xFCphane nerede?\r\nB: \u015Eu binan\u0131n
+      arkas\u0131nda kal\u0131yor.\r\nA: ..."
+    correctAnswer: "Te\u015Fekk\xFCr ederim, kolay gelsin."
+    wrongAnswers:
+    - "Ben de kitap okumay\u0131 sevmem."
+    - "Yar\u0131n hava ya\u011Fmurlu olacakm\u0131\u015F."
+    - "Saat hen\xFCz \xE7ok erken."
+    difficulty: 0
+  - questionText: "Hangi se\xE7enek bir vedala\u015Fma ifadesidir?"
+    correctAnswer: "Ho\u015F\xE7a kal"
+    wrongAnswers:
+    - "Ho\u015F geldin"
+    - "Nas\u0131ls\u0131n"
+    - Rica ederim
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "Ho\u015F geldiniz"
+    wrongAnswers:
+    - "Ho\u015Fgeldiniz"
+    - "Ho\u015F-geldiniz"
+    - Hosgeldiniz
+    difficulty: 0
+  - questionText: "A: Bug\xFCn hava \xE7ok so\u011Fuk, de\u011Fil mi?\r\nB: Evet,
+      dondurucu bir ayaz var.\r\nA: ..."
+    correctAnswer: "Ke\u015Fke kal\u0131n bir palto giyseydim."
+    wrongAnswers:
+    - "D\xFCn ak\u015Fam \xE7ok yemek yedim."
+    - "En sevdi\u011Fim renk mavidir."
+    - "Bilgisayar\u0131m bozulmu\u015F."
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki g\xFCnlerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: Pazartesi
+    wrongAnswers:
+    - "Pazartes\u0131"
+    - Paartesi
+    - Pazartesisi
+    difficulty: 0
+  - questionText: "A: Merhaba Elif, nas\u0131ls\u0131n?\r\nB: \u0130yiyim, sen nas\u0131ls\u0131n?\r\nA:
+      ..."
+    correctAnswer: "Bende iyiyim, te\u015Fekk\xFCr ederim."
+    wrongAnswers:
+    - "Ali bug\xFCn okula gelmedi."
+    - "Benim ya\u015F\u0131m yirmi."
+    - "\xC7antam\u0131 evde unuttum."
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi yanl\u0131\u015Ft\u0131r?"
+    correctAnswer: "S\xFCpriz"
+    wrongAnswers:
+    - "S\xFCrpriz"
+    - Soru
+    - Cevap
+    difficulty: 0
+  - questionText: "A: Garson bey, bakar m\u0131s\u0131n\u0131z?\r\nB: Buyurun efendim,
+      ne istersiniz?\r\nA: ..."
+    correctAnswer: "L\xFCtfen bir bardak \xE7ay alabilir miyim?"
+    wrongAnswers:
+    - "Yar\u0131n tatil oldu\u011Fu i\xE7in mutluyum."
+    - "En sevdi\u011Fim film az \xF6nce bitti."
+    - "Kitab\u0131m\u0131 k\xFCt\xFCphaneden \xF6d\xFCn\xE7 ald\u0131m."
+    difficulty: 0
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: Tencere
+    wrongAnswers:
+    - Tencire
+    - Tencera
+    - "Ten\xE7ere"
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: Orijinal
+    wrongAnswers:
+    - Orjinal
+    - Orjinal
+    - Orijinalle
+    difficulty: 1
+  - questionText: "A: \xDCniversite kay\u0131tlar\u0131 ne zaman ba\u015Fl\u0131yor?\r\nB:
+      Haftaya pazartesi ba\u015Fl\u0131yormu\u015F.\r\nA: Belgelerimi haz\u0131rlamam
+      laz\u0131m.\r\nB: ..."
+    correctAnswer: "Acele etsen iyi olur, sistemde yo\u011Funluk olabilir."
+    wrongAnswers:
+    - "Ben d\xFCn ak\u015Fam sinemaya gittim."
+    - "Kay\u0131t \xFCcretleri \xE7ok ucuzlam\u0131\u015F."
+    - "Okulun kantini bug\xFCn kapal\u0131."
+    difficulty: 1
+  - questionText: "Hangi birle\u015Fik kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "Vazge\xE7mek"
+    wrongAnswers:
+    - "Vaz ge\xE7mek"
+    - "Vaz-ge\xE7mek"
+    - Vazgecmek
+    difficulty: 1
+  - questionText: "A: Sizinle bir konu hakk\u0131nda g\xF6r\xFC\u015Febilir miyim?\r\nB:
+      Tabii, buyurun sizi dinliyorum.\r\nA: Bu projenin teslim s\xFCresini uzatabilir
+      miyiz?\r\nB: ..."
+    correctAnswer: "Maalesef, \xFCst y\xF6netimden gelen talimat kesin."
+    wrongAnswers:
+    - "Hava bug\xFCn ger\xE7ekten \xE7ok bunalt\u0131c\u0131."
+    - "D\xFCn ak\u015Fam televizyonda ma\xE7 izledim."
+    - "Yeni bir araba almay\u0131 d\xFC\u015F\xFCn\xFCyorum."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: Birdenbire
+    wrongAnswers:
+    - Birden bire
+    - Birden-bire
+    - Birden bir e
+    difficulty: 1
+  - questionText: "A: K\xFCt\xFCphanede ders \xE7al\u0131\u015Fmak \xE7ok daha verimli
+      oluyor.\r\nB: Hakl\u0131s\u0131n, evde dikkat da\u011F\u0131t\u0131c\u0131
+      \xE7ok \u015Fey var.\r\nA: Yar\u0131n sabah erkenden orada bulu\u015Fal\u0131m
+      m\u0131?\r\nB: ..."
+    correctAnswer: Tamam, ben saat sekizde orada olurum.
+    wrongAnswers:
+    - "K\xFCt\xFCphanenin raflar\u0131 \xE7ok eskiymi\u015F."
+    - "Okulun bah\xE7esinde \xE7i\xE7ekler a\xE7m\u0131\u015F."
+    - "Bug\xFCn yemek yapmaya \xFC\u015Feniyorum."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki ifadelerden hangisi do\u011Frudur?"
+    correctAnswer: Arz ederim
+    wrongAnswers:
+    - Arzederim
+    - Arz-ederim
+    - Arzet ederim
+    difficulty: 1
+  - questionText: "A: T\xFCrk\xE7en her ge\xE7en g\xFCn daha da iyile\u015Fiyor.\r\nB:
+      Te\u015Fekk\xFCrler, her ak\u015Fam T\xFCrk dizileri izliyorum.\r\nA: Ger\xE7ekten
+      faydas\u0131 oluyor mu?\r\nB: ..."
+    correctAnswer: "Kesinlikle, \xF6zellikle g\xFCnl\xFCk konu\u015Fma dilini \xF6\u011Freniyorum."
+    wrongAnswers:
+    - "Dizilerin reklamlar\u0131 \xE7ok uzun s\xFCr\xFCyor."
+    - "Televizyonun kumandas\u0131 yine kaybolmu\u015F."
+    - "Mutfaktaki bula\u015F\u0131klar\u0131 y\u0131kamam laz\u0131m."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki sebzelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: Fasulye
+    wrongAnswers:
+    - "Fas\xFClye"
+    - "Fas\xFCle"
+    - "Fas\xFClle"
+    difficulty: 1
+  - questionText: "A: Yeni vizyona giren filmi izledin mi?\r\nB: Hen\xFCz f\u0131rsat
+      bulamad\u0131m ama fragman\u0131n\u0131 be\u011Fendim.\r\nA: Hafta sonu birlikte
+      gitmeye ne dersin?\r\nB: ..."
+    correctAnswer: "Harika olur, biletleri \u015Fimdiden alal\u0131m m\u0131?"
+    wrongAnswers:
+    - "Film izlemekten hi\xE7 ho\u015Flanmam."
+    - "Sineman\u0131n patlam\u0131\u015F m\u0131s\u0131r\u0131 \xE7ok tuzlu."
+    - "Ge\xE7en hafta hava \xE7ok g\xFCzeldi."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "Dok\xFCman"
+    wrongAnswers:
+    - "D\xF6k\xFCman"
+    - "D\xF6k\xFCmann"
+    - Dokuman
+    difficulty: 2
+  - questionText: "A: Tezinizin literat\xFCr taramas\u0131 k\u0131sm\u0131nda eksiklikler
+      var.\r\nB: Hangi kaynaklar\u0131 eklememi \xF6nerirsiniz?\r\nA: G\xFCncel akademik
+      yay\u0131nlara ve makalelere odaklanmal\u0131s\u0131n\u0131z.\r\nB: ..."
+    correctAnswer: "Anl\u0131yorum, bu konudaki dijital k\xFCt\xFCphaneleri tarayaca\u011F\u0131m."
+    wrongAnswers:
+    - "Kitab\u0131n kapa\u011F\u0131 \xE7ok renkli olmu\u015F."
+    - "\xDCniversitenin bah\xE7esi \xE7ok geni\u015Fmi\u015F."
+    - "\xD6\u011Frenciler genellikle kantinde vakit ge\xE7iriyor."
+    difficulty: 2
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: Laboratuvar
+    wrongAnswers:
+    - Laboratuar
+    - Labaratuar
+    - Labaratuvar
+    difficulty: 2
+  - questionText: "A: M\xFClakat s\u0131ras\u0131nda adaylar\u0131n \xF6z g\xFCveni
+      bizi etkileyen en \xF6nemli fakt\xF6r.\r\nB: Teknik bilgi ikinci planda m\u0131
+      kal\u0131yor?\r\nA: Hay\u0131r, ancak teknik bilgiyi sunu\u015F bi\xE7imi aday\u0131n
+      potansiyelini g\xF6sterir.\r\nB: ..."
+    correctAnswer: "Bu durumda ileti\u015Fim becerileri belirleyici rol oynuyor diyebiliriz."
+    wrongAnswers:
+    - "\u015Eirketin yemekhanesi \xE7ok kaliteliymi\u015F."
+    - "Bug\xFCn trafik y\xFCz\xFCnden i\u015Fe ge\xE7 kald\u0131m."
+    - "Maa\u015F \xF6demeleri her ay\u0131n ba\u015F\u0131nda yap\u0131l\u0131yor."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki giysi isimlerinden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: Pantolon
+    wrongAnswers:
+    - Pantalon
+    - Panlon
+    - Pantolun
+    difficulty: 2
+  - questionText: "A: Modern edebiyat\u0131n birey \xFCzerindeki yaln\u0131zla\u015Ft\u0131rma
+      etkisini nas\u0131l yorumluyorsunuz?\r\nB: Eserlerin \xE7o\u011Funda i\xE7sel
+      \xE7at\u0131\u015Fmalar\u0131n d\u0131\u015F d\xFCnyadan daha bask\u0131n oldu\u011Funu
+      g\xF6r\xFCyoruz.\r\nA: Bu durum okuyucuyu karamsarl\u0131\u011Fa itmez mi?\r\nB:
+      ..."
+    correctAnswer: "Aksine, okuyucu kendi yaln\u0131zl\u0131\u011F\u0131n\u0131 payla\u015Fan
+      bir ses buldu\u011Fu i\xE7in teselli bulur."
+    wrongAnswers:
+    - "K\xFCt\xFCphanedeki kitaplar\u0131n say\u0131s\u0131 her ge\xE7en y\u0131l
+      art\u0131yor."
+    - "Yazar\u0131n imza g\xFCn\xFCne \xE7ok fazla insan kat\u0131ld\u0131."
+    - "Roman okumak yerine film izlemeyi daha \xE7ok seviyorum."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki ifadelerin hangisinde 'hukuk' kelimesinin
+      eki do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "\xDClkemizin hukuku herkes i\xE7in e\u015Fittir."
+    wrongAnswers:
+    - "\xDClkemizin huku\u011Fu herkes i\xE7in e\u015Fittir."
+    - "\xDClkemizin hukugu herkes i\xE7in e\u015Fittir."
+    - "\xDClkemizin hukuk\u2019u herkes i\xE7in e\u015Fittir."
+    difficulty: 2
+  - questionText: "A: Yapay zekan\u0131n etik s\u0131n\u0131rlar\u0131 hen\xFCz tam
+      olarak belirlenmi\u015F de\u011Fil.\r\nB: Veri gizlili\u011Fi ve algoritma
+      yanl\u0131l\u0131\u011F\u0131 en b\xFCy\xFCk endi\u015Fe kayna\u011F\u0131.\r\nA:
+      Bu konuda k\xFCresel bir d\xFCzenleme yap\u0131lmas\u0131 m\xFCmk\xFCn m\xFC?\r\nB:
+      ..."
+    correctAnswer: "Teknolojinin h\u0131z\u0131, yasal d\xFCzenlemelerin \xE7ok \xF6n\xFCnde
+      ilerledi\u011Fi i\xE7in bu olduk\xE7a g\xFC\xE7."
+    wrongAnswers:
+    - "Yeni bir bilgisayar almak i\xE7in para biriktiriyorum."
+    - "Robotlar yak\u0131nda t\xFCm ev i\u015Flerini yapacaklar."
+    - "\u0130nternet ba\u011Flant\u0131m bug\xFCn \xE7ok yava\u015F."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "M\xFCteahhit"
+    wrongAnswers:
+    - "M\xFCteahit"
+    - "M\xFCtahit"
+    - "M\xFCtaahhit"
+    difficulty: 2
+  - questionText: "A: Son te\u015Fvik paketinin sanayi \xFCretimine katk\u0131s\u0131
+      ne olur?\r\nB: \u0130hracat odakl\u0131 firmalar\u0131n rekabet g\xFCc\xFCn\xFC
+      art\u0131raca\u011F\u0131n\u0131 \xF6ng\xF6r\xFCyoruz.\r\nA: Peki, yerel piyasadaki
+      enflasyonist bask\u0131y\u0131 nas\u0131l dengeleyece\u011Fiz?\r\nB: ..."
+    correctAnswer: "S\u0131k\u0131 para politikas\u0131yla birlikte arz y\xF6nl\xFC
+      destekleri art\u0131rmal\u0131y\u0131z."
+    wrongAnswers:
+    - "Dolar kuru bug\xFCn yine sabit kald\u0131."
+    - "Markete gidip ekmek ve s\xFCt almam gerekiyor."
+    - "Bankamatik kart\u0131m\u0131n \u015Fifresini unuttum."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki sebzelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: Maydanoz
+    wrongAnswers:
+    - Maydonoz
+    - Maidanoz
+    - Maydenoz
+    difficulty: 0
+  - questionText: "A: Affedersiniz, bu otob\xFCs Taksim'e gider mi?\r\nB: Hay\u0131r,
+      bu otob\xFCs Be\u015Fikta\u015F'a gider.\r\nA: ..."
+    correctAnswer: "Peki, Taksim otob\xFCs\xFC nereden kalk\u0131yor?"
+    wrongAnswers:
+    - "Te\u015Fekk\xFCrler, bir kilo elma istiyorum."
+    - "Benim saatim yine durmu\u015F."
+    - "Yar\u0131n hava \xE7ok s\u0131cak olacak."
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "Bisk\xFCvi"
+    wrongAnswers:
+    - "P\xFCsk\xFC\xFCt"
+    - "Bisk\xFCvit"
+    - "Bisk\xFCviy"
+    difficulty: 0
+  - questionText: "A: Ahmet, bu arkada\u015F\u0131m Mehmet.\r\nB: Memnun oldum Mehmet.\r\nC:
+      ..."
+    correctAnswer: Ben de memnun oldum.
+    wrongAnswers:
+    - "Ho\u015F\xE7a kal Ahmet."
+    - "\xD6nemli de\u011Fil, rica ederim."
+    - "Sa\u011Fl\u0131k olsun."
+    difficulty: 0
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "Sar\u0131msak"
+    wrongAnswers:
+    - "Sarm\u0131sak"
+    - "Sar\u0131msah"
+    - "Sar\u0131msag"
+    difficulty: 0
+  - questionText: "A: Yar\u0131n ak\u015Fam bo\u015F musun?\r\nB: Evet, bir plan\u0131m
+      yok. Neden sordun?\r\nA: ..."
+    correctAnswer: "Birlikte ak\u015Fam yeme\u011Fi yiyelim mi?"
+    wrongAnswers:
+    - "\xC7\xFCnk\xFC bug\xFCn \xE7ok yoruldum."
+    - "Kitab\u0131m\u0131 k\xFCt\xFCphaneye teslim ettim."
+    - "Okulun bah\xE7esi \xE7ok kalabal\u0131k."
+    difficulty: 0
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: Kirpik
+    wrongAnswers:
+    - Kiprik
+    - "Kirp\u0131k"
+    - Girpik
+    difficulty: 0
+  - questionText: "A: En sevdi\u011Fin mevsim hangisi?\r\nB: Ben en \xE7ok ilkbahar\u0131
+      seviyorum.\r\nA: ..."
+    correctAnswer: "Ben de \xE7i\xE7ekler a\xE7t\u0131\u011F\u0131 i\xE7in \xE7ok
+      severim."
+    wrongAnswers:
+    - "K\u0131\u015F\u0131n kar ya\u011Fmas\u0131n\u0131 sevmiyorum."
+    - "Yar\u0131n okula gitmeyece\u011Fim."
+    - "D\xFCn ak\u015Fam dondurma yedim."
+    difficulty: 0
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "A\u011Fabey"
+    wrongAnswers:
+    - Abay
+    - Abi
+    - Aabey
+    difficulty: 0
+  - questionText: "A: Ders ne zaman ba\u015Fl\u0131yor?\r\nB: Dokuzu \xE7eyrek ge\xE7e
+      ba\u015Flayacak.\r\nA: ..."
+    correctAnswer: "O zaman acele etmeliyiz, ge\xE7 kal\u0131yoruz."
+    wrongAnswers:
+    - "Benim karn\u0131m hi\xE7 ac\u0131kmad\u0131."
+    - "D\xFCn ak\u015Fam televizyon izledim."
+    - "En sevdi\u011Fim yemek kuru fasulye."
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: Unvan
+    wrongAnswers:
+    - "\xDCnvan"
+    - Unvanne
+    - "\xDCnvann"
+    difficulty: 1
+  - questionText: "A: C\xFCzdan\u0131m\u0131 s\u0131n\u0131fta unutmu\u015Fum, orada
+      m\u0131?\r\nB: Hay\u0131r, masan\u0131n \xFCst\xFCne bakt\u0131m ama bir \u015Fey
+      yoktu.\r\nA: Eyvah, o zaman kantinde d\xFC\u015F\xFCrm\xFC\u015F olabilirim.\r\nB:
+      ..."
+    correctAnswer: "Hemen gidip kantine soral\u0131m, belki birisi bulmu\u015Ftur."
+    wrongAnswers:
+    - "Yar\u0131n hava daha g\xFCzel olacakm\u0131\u015F."
+    - "C\xFCzdan\u0131n rengi \xE7ok eski g\xF6r\xFCn\xFCyor."
+    - "Yeni bir c\xFCzdan almak pahal\u0131 olabilir."
+    difficulty: 1
+  - questionText: "Hangi hayvan\u0131n yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "Z\xFCrafa"
+    wrongAnswers:
+    - "Z\xFCrafe"
+    - "Z\xFCrefa"
+    - Zurafa
+    difficulty: 1
+  - questionText: "A: Bu ayakkab\u0131n\u0131n fiyat\u0131 nedir?\r\nB: \u0130ki
+      bin be\u015F y\xFCz lira efendim.\r\nA: Biraz pahal\u0131ym\u0131\u015F, indirim
+      yapman\u0131z m\xFCmk\xFCn m\xFC?\r\nB: ..."
+    correctAnswer: "Maalesef, etiket fiyat\u0131m\u0131z sabittir."
+    wrongAnswers:
+    - "Evet, ayakkab\u0131lar \xE7ok rahat g\xF6r\xFCn\xFCyor."
+    - "D\xFCn ak\u015Fam ma\u011Fazay\u0131 erken kapatt\u0131k."
+    - "Yar\u0131n daha \xE7ok m\xFC\u015Fteri bekliyoruz."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki fiillerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "Ay\u0131rt etmek"
+    wrongAnswers:
+    - "Ay\u0131rtetmek"
+    - "Ay\u0131rt-etmek"
+    - "Ay\u0131rd etmek"
+    difficulty: 1
+  - questionText: "A: Yeni ta\u015F\u0131nd\u0131\u011F\u0131n evi be\u011Fendin
+      mi?\r\nB: Manzaras\u0131 \xE7ok g\xFCzel ama mutfa\u011F\u0131 biraz k\xFC\xE7\xFCk.\r\nA:
+      ..."
+    correctAnswer: "Olsun, merkezi bir yerde olmas\u0131 daha \xF6nemli."
+    wrongAnswers:
+    - "Buzdolab\u0131 \xE7ok eski g\xF6r\xFCn\xFCyor."
+    - "D\xFCn ak\u015Fam arkada\u015F\u0131mla sinemaya gittim."
+    - "Kira kontrat\u0131n\u0131 hen\xFCz imzalamad\u0131m."
+    difficulty: 1
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: Tabii
+    wrongAnswers:
+    - Tabi
+    - Tabiki
+    - Tabiy
+    difficulty: 1
+  - questionText: "A: Bu yeme\u011Fin i\xE7ine ne koydun, tad\u0131 \xE7ok de\u011Fi\u015Fik
+      olmu\u015F?\r\nB: Farkl\u0131 baharatlar ve biraz da Hindistan cevizi s\xFCt\xFC
+      ekledim.\r\nA: ..."
+    correctAnswer: "Ger\xE7ekten \xE7ok \xF6zg\xFCn bir lezzet olmu\u015F, ellerine
+      sa\u011Fl\u0131k."
+    wrongAnswers:
+    - "Mutfaktaki bula\u015F\u0131klar\u0131 kim y\u0131kayacak?"
+    - "Marketten s\xFCt almay\u0131 unuttum."
+    - "Yar\u0131n d\u0131\u015Far\u0131da yemek yiyelim mi?"
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: Mahcup
+    wrongAnswers:
+    - "Mah\xE7up"
+    - Mahcub
+    - "Mah\xE7ub"
+    difficulty: 1
+  - questionText: "A: Gelecek hafta i\xE7in bir otel rezervasyonu yapt\u0131rmak
+      istiyorum.\r\nB: Ka\xE7 ki\u015Filik bir oda d\xFC\u015F\xFCn\xFCyorsunuz?\r\nA:
+      \u0130ki yeti\u015Fkin, bir de \xE7ocuk i\xE7in yeriniz var m\u0131?\r\nB:
+      ..."
+    correctAnswer: "Evet, aile odalar\u0131m\u0131zda hala bo\u015F yerimiz mevcut."
+    wrongAnswers:
+    - "Otelimiz \u015Fehir merkezine \xE7ok uzak."
+    - "Havaalan\u0131 transferi \xFCcretlidir."
+    - "D\xFCn ak\u015Fam t\xFCm odalar\u0131m\u0131z doluydu."
+    difficulty: 1
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "H\xFCsn\xFCkuruntu"
+    wrongAnswers:
+    - "H\xFCsn\xFC kuruntu"
+    - "H\xFCsn\xFC-kuruntu"
+    - "H\xFCsn\xFCkuruntun"
+    difficulty: 2
+  - questionText: "A: Akademik yaz\u0131mda intihalden ka\xE7\u0131nmak i\xE7in neye
+      dikkat etmeliyiz?\r\nB: Her \u015Feyden \xF6nce, kullan\u0131lan t\xFCm kaynaklara
+      usul\xFCne uygun at\u0131f yap\u0131lmal\u0131d\u0131r.\r\nA: Do\u011Frudan
+      al\u0131nt\u0131 yapmad\u0131\u011F\u0131m\u0131zda da at\u0131f gerekli mi?\r\nB:
+      ..."
+    correctAnswer: "Kesinlikle, d\xFC\u015F\xFCnce size ait olmad\u0131\u011F\u0131
+      s\xFCrece kayna\u011F\u0131 belirtmelisiniz."
+    wrongAnswers:
+    - "K\xFCt\xFCphanedeki kitaplar\u0131 eve g\xF6t\xFCrmek yasakt\u0131r."
+    - "Yeni bir kalem almak i\xE7in k\u0131rtasiyeye gittim."
+    - "\xD6\u011Frencilerin \xE7o\u011Fu s\u0131navda zorlanm\u0131\u015F."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: Muvaffakiyet
+    wrongAnswers:
+    - Muvafakiyet
+    - Muvafakkiyet
+    - Muaffakiyet
+    difficulty: 2
+  - questionText: "A: \u015Eehirle\u015Fme oran\u0131ndaki art\u0131\u015F\u0131n
+      sosyal doku \xFCzerindeki etkilerini nas\u0131l de\u011Ferlendiriyorsunuz?\r\nB:
+      H\u0131zl\u0131 kentle\u015Fme, ne yaz\u0131k ki geleneksel mahalle k\xFClt\xFCr\xFCn\xFCn
+      zay\u0131flamas\u0131na yol a\xE7\u0131yor.\r\nA: Bu durum bireyselle\u015Fmeyi
+      mi tetikliyor?\r\nB: ..."
+    correctAnswer: "Evet, insanlar aras\u0131ndaki dayan\u0131\u015Fma azal\u0131rken
+      anonimlik art\u0131yor."
+    wrongAnswers:
+    - "Belediye parklar\u0131 bu y\u0131l yeniden d\xFCzenledi."
+    - "\u015Eehir merkezinde trafik sorunu giderek b\xFCy\xFCyor."
+    - "Yeni binalar\u0131n depreme dayan\u0131kl\u0131 olmas\u0131 gerekiyor."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki ifadelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "Pek \xE7ok"
+    wrongAnswers:
+    - "Pek\xE7ok"
+    - "Pek-\xE7ok"
+    - "Pek \xE7oklar"
+    difficulty: 2
+  - questionText: "A: Post-modern edebiyatta metinleraras\u0131l\u0131k kavram\u0131
+      neden bu kadar \xF6nemli?\r\nB: \xC7\xFCnk\xFC hi\xE7bir metin mutlak bir bo\u015Flukta
+      var olmaz, di\u011Fer metinlerle konu\u015Fur.\r\nA: Yani bir yazar asl\u0131nda
+      s\xFCrekli bir gelene\u011Fe mi eklemleniyor?\r\nB: ..."
+    correctAnswer: "Aynen \xF6yle, her yeni eser kendinden \xF6ncekilerin birer yank\u0131s\u0131n\u0131
+      ta\u015F\u0131r."
+    wrongAnswers:
+    - "Roman okumak insan\u0131n hayal g\xFCc\xFCn\xFC geli\u015Ftirir."
+    - "Kitap fiyatlar\u0131 son d\xF6nemde olduk\xE7a y\xFCkseldi."
+    - "Yazarlar genellikle sabah saatlerinde \xE7al\u0131\u015Fmay\u0131 sever."
+    difficulty: 2
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: Vadedilen
+    wrongAnswers:
+    - Vaadedilen
+    - Vadedilen
+    - Vadetilen
+    difficulty: 2
+  - questionText: "A: Duru\u015Fma s\u0131ras\u0131nda tan\u0131klar\u0131n ifadeleri
+      aras\u0131ndaki \xE7eli\u015Fkiler davan\u0131n seyrini de\u011Fi\u015Ftirebilir
+      mi?\r\nB: Mahkeme heyeti bu t\xFCr tutars\u0131zl\u0131klar\u0131 delillerle
+      kar\u015F\u0131la\u015Ft\u0131rarak de\u011Ferlendirir.\r\nA: Peki, bu durum
+      san\u0131\u011F\u0131n beraat etmesini sa\u011Flar m\u0131?\r\nB: ..."
+    correctAnswer: "E\u011Fer \u015F\xFCphe san\u0131\u011F\u0131n aleyhine giderilemezse,
+      beraat karar\u0131 verilmesi esast\u0131r."
+    wrongAnswers:
+    - "Avukat\u0131n savunmas\u0131 \xE7ok k\u0131sa s\xFCrd\xFC."
+    - "Adliye binas\u0131 kentin d\u0131\u015F\u0131nda kal\u0131yor."
+    - "Hukuk fak\xFCltesinde okumak olduk\xE7a zordur."
+    difficulty: 2
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: Kolektif
+    wrongAnswers:
+    - Kollektif
+    - Kolektif
+    - "Kolekt\u0131f"
+    difficulty: 2
+  - questionText: "A: Bilimsel bir hipotezi do\u011Frulamak i\xE7in sadece deney
+      yeterli midir?\r\nB: Deneyin yan\u0131 s\u0131ra sonu\xE7lar\u0131n tekrarlanabilir
+      ve g\xF6zlemlenebilir olmas\u0131 gerekir.\r\nA: Teori ve yasa aras\u0131ndaki
+      temel fark nedir?\r\nB: ..."
+    correctAnswer: "Yasalar fenomenleri tan\u0131mlarken, teoriler bunlar\u0131n
+      nedenlerini a\xE7\u0131klar."
+    wrongAnswers:
+    - "Laboratuvar \xF6nl\xFC\u011F\xFC giymek zorunludur."
+    - "\xDCniversitenin fen fak\xFCltesi \xE7ok eskidir."
+    - "Yeni bir ara\u015Ft\u0131rma i\xE7in b\xFCt\xE7e onay\u0131 bekliyoruz."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki e\u015Fyalardan hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "Buzdolab\u0131"
+    wrongAnswers:
+    - "Buz dolab\u0131"
+    - "Buz-dolab\u0131"
+    - "Buzdolab\u0131\u0131"
+    difficulty: 0
+  - questionText: "A: Pardon, en yak\u0131n bankamatik nerede?\r\nB: \u0130lerideki
+      marketin hemen yan\u0131nda.\r\nA: ..."
+    correctAnswer: "Anlad\u0131m, \xE7ok te\u015Fekk\xFCr ederim."
+    wrongAnswers:
+    - "Benim hi\xE7 param yok."
+    - "Hava bug\xFCn \xE7ok r\xFCzgarl\u0131."
+    - "D\xFCn ak\u015Fam erken uyudum."
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "K\u0131rtasiye"
+    wrongAnswers:
+    - "G\u0131rtasiye"
+    - "K\u0131rtas\u0131ye"
+    - Kirtasiye
+    difficulty: 0
+  - questionText: "A: Bu hafta sonu ne yapacaks\u0131n?\r\nB: Ailemle birlikte pikni\u011Fe
+      gidece\u011Fiz.\r\nA: ..."
+    correctAnswer: "Ne g\xFCzel, umar\u0131m hava g\xFCzel olur."
+    wrongAnswers:
+    - "Ben d\xFCn pikni\u011Fe gittim."
+    - "En sevdi\u011Fim ders matematik."
+    - "Kitab\u0131m\u0131 k\xFCt\xFCphaneden ald\u0131m."
+    difficulty: 0
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "\xD6\u011Frenci"
+    wrongAnswers:
+    - Ogrenci
+    - "\xD6\u011Fren\xE7i"
+    - "\xD6\u011Fren\xE7\u0131"
+    difficulty: 0
+  - questionText: "A: Senin en sevdi\u011Fin renk ne?\r\nB: Ben maviyi \xE7ok seviyorum,
+      ya sen?\r\nA: ..."
+    correctAnswer: "Ben k\u0131rm\u0131z\u0131y\u0131 daha \xE7ok seviyorum."
+    wrongAnswers:
+    - "Yar\u0131n ak\u015Fam ders \xE7al\u0131\u015Faca\u011F\u0131m."
+    - "\u0130stanbul \xE7ok kalabal\u0131k bir \u015Fehir."
+    - "D\xFCn yeni bir ayakkab\u0131 ald\u0131m."
+    difficulty: 0
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 yanl\u0131\u015Ft\u0131r?"
+    correctAnswer: "Yanl\u0131\u015F"
+    wrongAnswers:
+    - "Yaln\u0131z"
+    - "Yal\u0131n"
+    - Yalan
+    difficulty: 0
+  - questionText: "A: Karde\u015Fin ka\xE7 ya\u015F\u0131nda?\r\nB: O hen\xFCz be\u015F
+      ya\u015F\u0131nda, anaokuluna gidiyor.\r\nA: ..."
+    correctAnswer: "\xC7ok k\xFC\xE7\xFCkm\xFC\u015F, ad\u0131 ne?"
+    wrongAnswers:
+    - "Benim ablam \xFCniversitede okuyor."
+    - "D\xFCn parkta \xE7ok e\u011Flendik."
+    - Yemekten sonra meyve yedik.
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: Klavye
+    wrongAnswers:
+    - Glavye
+    - Klavyye
+    - Kelavye
+    difficulty: 0
+  - questionText: "A: Karn\u0131m \xE7ok a\u011Fr\u0131yor.\r\nB: \u0130la\xE7 i\xE7tin
+      mi?\r\nA: ..."
+    correctAnswer: "Hay\u0131r, hen\xFCz i\xE7medim. Doktora gidece\u011Fim."
+    wrongAnswers:
+    - "Evet, bug\xFCn hava \xE7ok s\u0131cak."
+    - "D\xFCn ak\u015Fam film izledim."
+    - "Okulun bah\xE7esi \xE7ok b\xFCy\xFCk."
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki birle\u015Fik fiillerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: Terk etmek
+    wrongAnswers:
+    - Terketmek
+    - Terk-etmek
+    - Terkedmek
+    difficulty: 1
+  - questionText: "A: Hocam, \xF6devimi e-posta ile g\xF6nderdim, ald\u0131n\u0131z
+      m\u0131?\r\nB: Hen\xFCz bakamad\u0131m, \xE7ok fazla ileti gelmi\u015F.\r\nA:
+      ..."
+    correctAnswer: "Anlad\u0131m, kontrol etti\u011Finizde haber verirseniz sevinirim."
+    wrongAnswers:
+    - "D\xFCn ak\u015Fam bilgisayar\u0131m bozuldu."
+    - "Okulun interneti \xE7ok h\u0131zl\u0131 \xE7al\u0131\u015F\u0131yor."
+    - "Yar\u0131n s\u0131nav olaca\u011F\u0131m\u0131z\u0131 biliyorum."
+    difficulty: 1
+  - questionText: "Hangi se\xE7enekteki kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "G\xFCler y\xFCzl\xFC"
+    wrongAnswers:
+    - "G\xFClery\xFCzl\xFC"
+    - "G\xFCler-y\xFCzl\xFC"
+    - "G\xFCler y\xFCzl\xFC\xFC"
+    difficulty: 1
+  - questionText: "A: Bu \u015Fehirde ula\u015F\u0131m i\xE7in hangi kart\u0131 kullanmal\u0131y\u0131m?\r\nB:
+      \u0130stanbulkart almal\u0131s\u0131n, her yerde ge\xE7erli.\r\nA: Peki, nereden
+      doldurabilirim?\r\nB: ..."
+    correctAnswer: "Metro giri\u015Flerindeki makinelerden y\xFCkleme yapabilirsin."
+    wrongAnswers:
+    - "Otob\xFCs dura\u011F\u0131 \xE7ok uzakta de\u011Fil."
+    - "Bug\xFCn trafik \xE7ok yo\u011Fun g\xF6r\xFCn\xFCyor."
+    - "Yeni bir araba almay\u0131 d\xFC\u015F\xFCn\xFCyorum."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: Maalesef
+    wrongAnswers:
+    - Malesef
+    - Maalesef
+    - Malisef
+    difficulty: 1
+  - questionText: "A: Yar\u0131nki grup \xE7al\u0131\u015Fmas\u0131 i\xE7in kimler
+      geliyor?\r\nB: Ali ve Ay\u015Fe kesin geliyor, Murat ise hen\xFCz cevap vermedi.\r\nA:
+      ..."
+    correctAnswer: "O zaman ben Murat'\u0131 tekrar aray\u0131p soray\u0131m."
+    wrongAnswers:
+    - "Murat'\u0131n arabas\u0131 \xE7ok h\u0131zl\u0131ym\u0131\u015F."
+    - "D\xFCn ak\u015Fam k\xFCt\xFCphanede ders \xE7al\u0131\u015Ft\u0131k."
+    - "Yar\u0131n hava ya\u011Fmurlu olacakm\u0131\u015F."
+    difficulty: 1
+  - questionText: "Hangi zaman zarf\u0131n\u0131n yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "Her g\xFCn"
+    wrongAnswers:
+    - "Herg\xFCn"
+    - "Her-g\xFCn"
+    - "Her g\xFCnn"
+    difficulty: 1
+  - questionText: "A: Ba\u015F\u0131m \xE7ok a\u011Fr\u0131yor, san\u0131r\u0131m
+      \u015Fifay\u0131 kapt\u0131m.\r\nB: Ge\xE7mi\u015F olsun, bir nane limon \xE7ay\u0131
+      yapay\u0131m m\u0131?\r\nA: ..."
+    correctAnswer: "\xC7ok iyi olur, ger\xE7ekten halsiz hissediyorum."
+    wrongAnswers:
+    - "D\xFCn ak\u015Fam \xE7ay i\xE7meyi unuttum."
+    - "Hastanenin acil servisi \xE7ok kalabal\u0131k."
+    - "Yeni bir atk\u0131 almam gerekiyor."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi yanl\u0131\u015Ft\u0131r?"
+    correctAnswer: Seyehat
+    wrongAnswers:
+    - Seyahat
+    - Tahmin
+    - Mesafe
+    difficulty: 1
+  - questionText: "A: Bu telefonun \u015Farj\u0131 neden bu kadar \xE7abuk bitiyor?\r\nB:
+      Muhtemelen arka planda \xE7al\u0131\u015Fan uygulamalar y\xFCz\xFCndendir.\r\nA:
+      ..."
+    correctAnswer: "Hakl\u0131s\u0131n, kullanmad\u0131\u011F\u0131m uygulamalar\u0131
+      kapatmal\u0131y\u0131m."
+    wrongAnswers:
+    - "Yeni bir telefon kab\u0131 almam laz\u0131m."
+    - "D\xFCn telefonumu evde unutmu\u015Fum."
+    - "\u0130nternet paketi \xE7ok pahal\u0131ym\u0131\u015F."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki sebzelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: Karnabahar
+    wrongAnswers:
+    - "Karn\u0131bahar"
+    - "Karn\u0131-bahar"
+    - Karnebahar
+    difficulty: 2
+  - questionText: "A: Modern psikolojide bili\u015Fsel s\xFCre\xE7lerin davran\u0131\u015F
+      \xFCzerindeki etkisi tart\u0131\u015F\u0131lmaz.\r\nB: Ancak duygusal zekan\u0131n
+      da bu s\xFCre\xE7lerdeki rol\xFC yads\u0131namaz.\r\nA: Sizce hangisi karar
+      alma mekanizmas\u0131nda daha bask\u0131n?\r\nB: ..."
+    correctAnswer: "Bireyin i\xE7inde bulundu\u011Fu duruma g\xF6re her iki fakt\xF6r
+      de dengeleyici rol oynar."
+    wrongAnswers:
+    - "Psikoloji kitaplar\u0131 k\xFCt\xFCphanenin \xFCst kat\u0131nda bulunuyor."
+    - "D\xFCn ak\u015Fam izledi\u011Fim film psikolojik bir gerilimdi."
+    - "Yeni bir terapi y\xF6ntemine ba\u015Flamaya karar verdim."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "M\xFCtevaz\u0131"
+    wrongAnswers:
+    - "M\xFCtevazi"
+    - "M\xFCtevaz\u0131\u0131"
+    - Mutevazi
+    difficulty: 2
+  - questionText: "A: Diplomatik krizin a\u015F\u0131lmas\u0131 i\xE7in taraflar\u0131n
+      masaya oturmas\u0131 \u015Fart.\r\nB: Ancak kar\u015F\u0131l\u0131kl\u0131
+      g\xFCven ortam\u0131 hen\xFCz tesis edilebilmi\u015F de\u011Fil.\r\nA: Uluslararas\u0131
+      arabulucular\u0131n bu s\xFCre\xE7teki rol\xFC ne olabilir?\r\nB: ..."
+    correctAnswer: "M\xFCzakere zeminini haz\u0131rlayarak taraflar aras\u0131ndaki
+      ileti\u015Fimi kolayla\u015Ft\u0131rabilirler."
+    wrongAnswers:
+    - "B\xFCy\xFCkel\xE7ilik binas\u0131 kentin en g\xFCvenli b\xF6lgesinde yer al\u0131yor."
+    - "Yar\u0131nki d\u0131\u015F politika haberlerini heyecanla bekliyorum."
+    - "Pasaport yenileme i\u015Flemleri i\xE7in randevu almam gerekiyor."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki hayvanlardan hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: Dinozor
+    wrongAnswers:
+    - Dinazor
+    - Dinozor
+    - Dino-zor
+    difficulty: 2
+  - questionText: "A: S\xFCrd\xFCr\xFClebilir enerji kaynaklar\u0131na ge\xE7i\u015F
+      s\xFCreci olduk\xE7a maliyetli g\xF6r\xFCn\xFCyor.\r\nB: Uzun vadede \xE7evresel
+      kazan\u0131mlar\u0131n ekonomik maliyetten daha \xF6nemli oldu\u011Fu a\u015Fikar.\r\nA:
+      Karbon ayak izini azaltmak i\xE7in bireysel olarak ne yapabiliriz?\r\nB: ..."
+    correctAnswer: "Enerji tasarrufu yapman\u0131n yan\u0131 s\u0131ra t\xFCketim
+      al\u0131\u015Fkanl\u0131klar\u0131m\u0131z\u0131 da g\xF6zden ge\xE7irmeliyiz."
+    wrongAnswers:
+    - "G\xFCne\u015F panelleri k\u0131\u015F aylar\u0131nda daha az enerji \xFCretiyor."
+    - "Elektrik faturalar\u0131 bu ay olduk\xE7a y\xFCksek geldi."
+    - "Yeni bir bisiklet alarak i\u015Fe gitmeye ba\u015Flad\u0131m."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "Gard\u0131rop"
+    wrongAnswers:
+    - Gardolap
+    - Gardrop
+    - Gardirop
+    difficulty: 2
+  - questionText: "A: \u015Eiirde kullan\u0131lan metaforlar bazen metnin anlam\u0131n\u0131
+      daha da mu\u011Flakla\u015Ft\u0131r\u0131yor.\r\nB: Belki de \u015Fair, okuyucunun
+      kendi anlam\u0131n\u0131 yaratmas\u0131n\u0131 istiyordur.\r\nA: Bu durum metnin
+      nesnelli\u011Fine zarar vermez mi?\r\nB: ..."
+    correctAnswer: "Edebiyatta nesnellikten ziyade \xF6znel yorumun zenginli\u011Fi
+      \xF6n plandad\u0131r."
+    wrongAnswers:
+    - "K\xFCt\xFCphanedeki \u015Fiir kitaplar\u0131n\u0131 alfabetik s\u0131raya
+      g\xF6re dizdik."
+    - "\u015Eairin son kitab\u0131 \xE7ok k\u0131sa s\xFCrede t\xFCkendi."
+    - "Okulun edebiyat kul\xFCb\xFC her hafta toplan\u0131yor."
+    difficulty: 2
+  - questionText: "Hangi kelime grubunun yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "Yan\u0131 s\u0131ra"
+    wrongAnswers:
+    - "Yan\u0131-s\u0131ra"
+    - "Yan\u0131 s\u0131ra"
+    - "Yan\u0131s\u0131ra"
+    difficulty: 2
+  - questionText: "A: Mikro-finans sisteminin yerel kalk\u0131nma \xFCzerindeki etkilerini
+      nas\u0131l de\u011Ferlendiriyorsunuz?\r\nB: \xD6zellikle k\xFC\xE7\xFCk giri\u015Fimcilerin
+      sermayeye eri\u015Fimini kolayla\u015Ft\u0131rmas\u0131 a\xE7\u0131s\u0131ndan
+      \xE7ok k\u0131ymetli.\r\nA: Peki, faiz oranlar\u0131n\u0131n y\xFCksekli\u011Fi
+      bu sistemi tehdit etmiyor mu?\r\nB: ..."
+    correctAnswer: "S\xFCrd\xFCr\xFClebilirlik ad\u0131na faizlerin makul seviyelerde
+      tutulmas\u0131 elzemdir."
+    wrongAnswers:
+    - "Banka kredisi \xE7ekmek i\xE7in bir\xE7ok belge haz\u0131rlad\u0131m."
+    - "D\xFCn ak\u015Fam ekonomi haberlerini izlerken uyuya kalm\u0131\u015F\u0131m."
+    - "Yeni bir b\xFCt\xE7e planlamas\u0131 yapmam\u0131z gerekiyor."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: Gazete
+    wrongAnswers:
+    - Gazeete
+    - Gezete
+    - Gazata
+    difficulty: 0
+  - questionText: "A: Karn\u0131m \xE7ok tok, hi\xE7bir \u015Fey yiyemem.\r\nB: Bir
+      fincan kahve i\xE7er misin?\r\nA: ..."
+    correctAnswer: "Evet, bir kahve \xE7ok iyi olur."
+    wrongAnswers:
+    - "Hay\u0131r, bug\xFCn hava \xE7ok bulutlu."
+    - "Benim anahtar\u0131m masada kalm\u0131\u015F."
+    - "Okulun k\xFCt\xFCphanesi \xE7ok sessiz."
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: Makine
+    wrongAnswers:
+    - Makina
+    - Makiyna
+    - Makineh
+    difficulty: 0
+  - questionText: "A: Okula nas\u0131l gidiyorsun?\r\nB: Genellikle otob\xFCsle gidiyorum.\r\nA:
+      ..."
+    correctAnswer: "Yolculuk ne kadar s\xFCr\xFCyor?"
+    wrongAnswers:
+    - "Elmalar\u0131n fiyat\u0131 ne kadar?"
+    - "D\xFCn ak\u015Fam erken yatt\u0131m."
+    - "En sevdi\u011Fim spor futbol."
+    difficulty: 0
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "\xC7ikolata"
+    wrongAnswers:
+    - "\xC7ukolata"
+    - "\xC7ikolat"
+    - "\xC7ikolota"
+    difficulty: 0
+  - questionText: "A: Yar\u0131n T\xFCrk\xE7e s\u0131nav\u0131 var m\u0131?\r\nB:
+      Hay\u0131r, s\u0131nav haftaya \xE7ar\u015Famba g\xFCn\xFC.\r\nA: ..."
+    correctAnswer: "Harika, o zaman daha \xE7ok vaktimiz var."
+    wrongAnswers:
+    - "Yar\u0131n ak\u015Fam sinemaya gidelim."
+    - "Dersimiz az \xF6nce bitti."
+    - "Kitaplar\u0131m\u0131 \xE7antama koydum."
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "E\u011Flence"
+    wrongAnswers:
+    - Eglence
+    - "E\u011Flen\xE7e"
+    - "E\u011Flen\xE7e"
+    difficulty: 0
+  - questionText: "A: Bu kitap senin mi?\r\nB: Hay\u0131r, o Ali'nin kitab\u0131.\r\nA:
+      ..."
+    correctAnswer: "Peki, benim kitab\u0131m nerede?"
+    wrongAnswers:
+    - "D\xFCn hava \xE7ok ya\u011Fmurluydu."
+    - Yemekte ne var biliyor musun?
+    - "Otob\xFCs dura\u011F\u0131n\u0131 bulamad\u0131m."
+    difficulty: 0
+  - questionText: "Hangi teknolojik aletin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: Kamera
+    wrongAnswers:
+    - Gamera
+    - Kamara
+    - Kamerra
+    difficulty: 0
+  - questionText: "A: \xC7ay m\u0131 istersin yoksa kahve mi?\r\nB: \xC7ay alay\u0131m
+      l\xFCtfen.\r\nA: ..."
+    correctAnswer: "\u015Eekerli mi olsun \u015Fekersiz mi?"
+    wrongAnswers:
+    - "Televizyonun sesi \xE7ok a\xE7\u0131k."
+    - "D\xFCn ak\u015Fam \xE7ok ge\xE7 geldim."
+    - "Okulun bah\xE7esinde \xE7i\xE7ekler var."
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "E\u015Fofman"
+    wrongAnswers:
+    - "E\u015Fofman"
+    - "E\u015Fortman"
+    - "A\u015Fortman"
+    difficulty: 1
+  - questionText: "A: Bu elbisenin ba\u015Fka rengi var m\u0131?\r\nB: Maalesef,
+      elimizde sadece mavi ve siyah kald\u0131.\r\nA: Siyah olan\u0131n 38 bedeni
+      var m\u0131?\r\nB: ..."
+    correctAnswer: "Hemen depoya bak\u0131p geliyorum."
+    wrongAnswers:
+    - "D\xFCn ald\u0131\u011F\u0131m pantolon \xE7ok dar geldi."
+    - "Ma\u011Fazam\u0131z ak\u015Fam saat sekizde kapan\u0131yor."
+    - "Yar\u0131n yeni \xFCr\xFCnler gelecek mi?"
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki yiyeceklerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "Po\u011Fa\xE7a"
+    wrongAnswers:
+    - "Po\xE7a"
+    - "Pu\u011Fa\xE7a"
+    - "Bora\xE7a"
+    difficulty: 1
+  - questionText: "A: D\xFCn neden derse gelmedin?\r\nB: \xC7ok hastayd\u0131m, b\xFCt\xFCn
+      g\xFCn uyudum.\r\nA: Ge\xE7mi\u015F olsun, \u015Fimdi nas\u0131l hissediyorsun?\r\nB:
+      ..."
+    correctAnswer: "Te\u015Fekk\xFCr ederim, biraz daha iyiyim."
+    wrongAnswers:
+    - "D\xFCn ak\u015Fam yemek yapmad\u0131m."
+    - "Ders notlar\u0131n\u0131 arkada\u015F\u0131mdan ald\u0131m."
+    - "Yar\u0131n hava daha so\u011Fuk olacakm\u0131\u015F."
+    difficulty: 1
+  - questionText: "Hangi birle\u015Fik kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "Zeytinya\u011F\u0131"
+    wrongAnswers:
+    - "Zeytin ya\u011F\u0131"
+    - "Zeytin-ya\u011F\u0131"
+    - "Zeyt\u0131nyag\u0131"
+    difficulty: 1
+  - questionText: "A: Tatil i\xE7in nereye gideceksiniz?\r\nB: Bu y\u0131l Antalya'ya
+      gitmeyi d\xFC\u015F\xFCn\xFCyoruz.\r\nA: Oras\u0131 yaz\u0131n \xE7ok s\u0131cak
+      olmaz m\u0131?\r\nB: ..."
+    correctAnswer: "Hakl\u0131s\u0131n ama denizi \xE7ok g\xFCzel oldu\u011Fu i\xE7in
+      tercih ediyoruz."
+    wrongAnswers:
+    - "D\xFCn ak\u015Fam otel rezervasyonu yapt\u0131rd\u0131k."
+    - "Antalya T\xFCrkiye'nin g\xFCneyinde bir \u015Fehirdir."
+    - "Yolculuk u\xE7akla yakla\u015F\u0131k bir saat s\xFCr\xFCyor."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: Aktivite
+    wrongAnswers:
+    - Aktive
+    - Akdivite
+    - Aktivitey
+    difficulty: 1
+  - questionText: "A: Bilgisayar\u0131m \xE7ok yava\u015Flad\u0131, ne yapmam\u0131
+      \xF6nerirsin?\r\nB: Gereksiz dosyalar\u0131 silmeli ve vir\xFCs taramas\u0131
+      yapmal\u0131s\u0131n.\r\nA: ..."
+    correctAnswer: "\xD6nerin i\xE7in te\u015Fekk\xFCrler, hemen deneyece\u011Fim."
+    wrongAnswers:
+    - "Yeni bir bilgisayar almak \xE7ok pahal\u0131."
+    - "\u0130nternet ba\u011Flant\u0131s\u0131 bug\xFCn kesildi."
+    - "Bilgisayar\u0131n ekran\u0131 \xE7ok tozlanm\u0131\u015F."
+    difficulty: 1
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "S\xF6mestir"
+    wrongAnswers:
+    - "S\xF6mestr"
+    - "S\xF6mestire"
+    - "S\xF6mest\u0131r"
+    difficulty: 1
+  - questionText: "A: Bu hafta sonu \xE7al\u0131\u015F\u0131yor musun?\r\nB: Cumartesi
+      \xE7al\u0131\u015F\u0131yorum ama pazar g\xFCn\xFC bo\u015Fum.\r\nA: O zaman
+      pazar g\xFCn\xFC kahvalt\u0131 yapal\u0131m m\u0131?\r\nB: ..."
+    correctAnswer: "Harika olur, saat ka\xE7ta bulu\u015Fal\u0131m?"
+    wrongAnswers:
+    - "Cumartesi g\xFCn\xFC i\u015Fe gitmek \xE7ok zor."
+    - "Pazar g\xFCnleri genellikle ge\xE7 uyan\u0131r\u0131m."
+    - "D\xFCn ak\u015Fam arkada\u015F\u0131mla yemek yedik."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "Hiyerar\u015Fi"
+    wrongAnswers:
+    - "Hiyera\u015Fi"
+    - "Hiyera\u015Fi"
+    - "Hiyerar\u015Fi"
+    difficulty: 2
+  - questionText: "A: Dijital d\xF6n\xFC\u015F\xFCm\xFCn i\u015F g\xFCc\xFC \xFCzerindeki
+      etkileri hakk\u0131nda ne d\xFC\u015F\xFCn\xFCyorsunuz?\r\nB: Baz\u0131 meslekler
+      yok olurken yeni uzmanl\u0131k alanlar\u0131n\u0131n do\u011Fdu\u011Funu g\xF6r\xFCyoruz.\r\nA:
+      Peki, \xE7al\u0131\u015Fanlar\u0131n bu de\u011Fi\u015Fime uyum sa\u011Flamas\u0131
+      i\xE7in ne yap\u0131lmal\u0131?\r\nB: ..."
+    correctAnswer: "S\xFCrekli e\u011Fitim ve yetkinlik geli\u015Ftirme programlar\u0131
+      hayati \xF6nem ta\u015F\u0131yor."
+    wrongAnswers:
+    - "Bilgisayar oyunlar\u0131 gen\xE7ler aras\u0131nda \xE7ok pop\xFCler."
+    - "Ofis mobilyalar\u0131n\u0131n yenilenmesi verimlili\u011Fi art\u0131rd\u0131."
+    - "\u0130nternet \xFCzerinden al\u0131\u015Fveri\u015F yapmak art\u0131k \xE7ok
+      kolay."
+    difficulty: 2
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: Karakteristik
+    wrongAnswers:
+    - Karekteristik
+    - Karakderistik
+    - Karakteriztik
+    difficulty: 2
+  - questionText: "A: Antropolojik ara\u015Ft\u0131rmalarda saha \xE7al\u0131\u015Fmas\u0131n\u0131n
+      \xF6nemi nedir?\r\nB: Bir toplumu anlamak i\xE7in o toplumun i\xE7inde ya\u015Fayarak
+      g\xF6zlem yapmak esast\u0131r.\r\nA: Bu durum ara\u015Ft\u0131rmac\u0131n\u0131n
+      nesnelli\u011Fini bozar m\u0131?\r\nB: ..."
+    correctAnswer: "Kat\u0131l\u0131mc\u0131 g\xF6zlem tekni\u011Finde ara\u015Ft\u0131rmac\u0131,
+      bu dengeyi kurmakla y\xFCk\xFCml\xFCd\xFCr."
+    wrongAnswers:
+    - "Eski medeniyetlerin tarihini okumay\u0131 \xE7ok seviyorum."
+    - "M\xFCzedeki eserler binlerce y\u0131l \xF6ncesine ait."
+    - "Yeni bir ara\u015Ft\u0131rma i\xE7in \xFCniversiteden fon ald\u0131k."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "Entelekt\xFCel"
+    wrongAnswers:
+    - "Entellekt\xFCel"
+    - "Entekt\xFCel"
+    - Entelektuel
+    difficulty: 2
+  - questionText: "A: Hukuk sisteminde kuvvetler ayr\u0131l\u0131\u011F\u0131 ilkesi
+      neden vazge\xE7ilmezdir?\r\nB: Yasama, y\xFCr\xFCtme ve yarg\u0131n\u0131n
+      tek elde toplanmas\u0131 demokratik denetimi imkans\u0131z k\u0131lar.\r\nA:
+      Yani bu sistem bir denge mekanizmas\u0131 m\u0131 yarat\u0131yor?\r\nB: ..."
+    correctAnswer: "Evet, her bir erkin di\u011Ferini hukuk \xE7er\xE7evesinde denetlemesi
+      sa\u011Flan\u0131r."
+    wrongAnswers:
+    - "Avukatlar mahkeme salonunda c\xFCbbe giyerler."
+    - "Anayasa kitap\xE7\u0131\u011F\u0131 k\u0131rtasiyelerde sat\u0131l\u0131yor."
+    - "Hukuk fak\xFCltesi \xF6\u011Frencileri \xE7ok fazla kitap okuyor."
+    difficulty: 2
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "M\xFCsamaha"
+    wrongAnswers:
+    - "M\xFCsamaya"
+    - "M\xFCsahama"
+    - "M\xFCsammaha"
+    difficulty: 2
+  - questionText: "A: Ekolojik dengenin bozulmas\u0131 biyo\xE7e\u015Fitlili\u011Fi
+      nas\u0131l tehdit ediyor?\r\nB: Habitat kayb\u0131, t\xFCrlerin neslinin t\xFCkenmesine
+      neden olan birincil fakt\xF6r.\r\nA: Bu s\xFCre\xE7 geri d\xF6nd\xFCr\xFClebilir
+      mi?\r\nB: ..."
+    correctAnswer: "Ancak radikal koruma politikalar\u0131 ve restorasyon \xE7al\u0131\u015Fmalar\u0131yla
+      yava\u015Flat\u0131labilir."
+    wrongAnswers:
+    - "Orman yang\u0131nlar\u0131 her yaz ci\u011Ferlerimizi yak\u0131yor."
+    - "Deniz k\u0131y\u0131s\u0131ndaki kasabalar k\u0131\u015F\u0131n \xE7ok sakin
+      oluyor."
+    - "Hayvanat bah\xE7elerini etik bulmuyorum."
+    difficulty: 2
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "\u0130ll\xFCzyon"
+    wrongAnswers:
+    - "\u0130l\xFCzyon"
+    - "\u0130l\xFCzion"
+    - "\u0130ll\xFCzyon"
+    difficulty: 2
+  - questionText: "A: Felsefede varolu\u015F\xE7uluk ak\u0131m\u0131 bireyin \xF6zg\xFCrl\xFC\u011F\xFCn\xFC
+      nas\u0131l tan\u0131mlar?\r\nB: \u0130nsan\u0131n \xF6nce var oldu\u011Funu,
+      sonra kendi \xF6z\xFCn\xFC se\xE7imleriyle yaratt\u0131\u011F\u0131n\u0131
+      savunur.\r\nA: Bu durumda birey eylemlerinden tamamen sorumlu mudur?\r\nB:
+      ..."
+    correctAnswer: "Kesinlikle, bu sorumluluk duygusu beraberinde varolu\u015Fsal
+      bir sanc\u0131 getirir."
+    wrongAnswers:
+    - "Kitap okumak felsefe bilgisini art\u0131r\u0131r."
+    - "\xDCniversite y\u0131llar\u0131mda felsefe dersi alm\u0131\u015Ft\u0131m."
+    - "Yar\u0131n ak\u015Famki seminerin konusu \xE7ok ilgi \xE7ekici."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "S\xFCrpriz"
+    wrongAnswers:
+    - "S\xFCpriz"
+    - "S\xFCpriz"
+    - "S\xFCrpiriz"
+    difficulty: 0
+  - questionText: "A: En sevdi\u011Fin yemek nedir?\r\nB: Ben en \xE7ok mant\u0131y\u0131
+      seviyorum.\r\nA: ..."
+    correctAnswer: "Ben de \xE7ok severim, \xFCzerine sar\u0131msakl\u0131 yo\u011Furt
+      harika oluyor."
+    wrongAnswers:
+    - "Yar\u0131n ak\u015Fam hava \xE7ok so\u011Fuk olacakm\u0131\u015F."
+    - "Okulun kantini bug\xFCn kapal\u0131."
+    - "Kitab\u0131m\u0131 k\xFCt\xFCphanede unuttum."
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: Herkes
+    wrongAnswers:
+    - Herkez
+    - "Herke\u015F"
+    - Hergeze
+    difficulty: 0
+  - questionText: "A: Affedersiniz, bu kalem sizin mi?\r\nB: Hay\u0131r, benim kalemim
+      \xE7antamda.\r\nA: ..."
+    correctAnswer: "O zaman bu kalem Ay\u015Fe'nin olmal\u0131."
+    wrongAnswers:
+    - "Te\u015Fekk\xFCrler, bir bardak su alay\u0131m."
+    - "Bug\xFCn g\xFCnlerden per\u015Fembe."
+    - "En sevdi\u011Fim renk mavidir."
+    difficulty: 0
+  - questionText: "Hangi say\u0131n\u0131n yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "\u0130ki y\xFCz elli"
+    wrongAnswers:
+    - "\u0130kiy\xFCzelli"
+    - "\u0130ki-y\xFCz-elli"
+    - "\u0130kiy\xFCz elli"
+    difficulty: 0
+  - questionText: 'A: Hafta sonu sinemaya gidelim mi?
+
+      B: Harika bir fikir!
+      Hangi filme gidelim?
+
+      A: ...'
+    correctAnswer: "Yeni \xE7\u0131kan komedi filmi \xE7ok g\xFCzelmi\u015F, ona
+      ne dersin?"
+    wrongAnswers:
+    - "D\xFCn ak\u015Fam \xE7ok \xF6devim vard\u0131."
+    - "Benim k\xF6pe\u011Fim \xE7ok h\u0131zl\u0131 ko\u015Fuyor."
+    - "Yaz tatilinde \u0130zmir'e gidece\u011Fiz."
+    difficulty: 0
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: Mutfak
+    wrongAnswers:
+    - Mutvak
+    - Mudfak
+    - "Mutfa\u011F"
+    difficulty: 0
+  - questionText: "A: Merhaba, ben Can. Seninle tan\u0131\u015Ft\u0131\u011F\u0131ma
+      sevindim.\r\nB: Ben de memnun oldum.\r\nA: ..."
+    correctAnswer: Nerede oturuyorsun?
+    wrongAnswers:
+    - "Ka\xE7 kilo elma ald\u0131n?"
+    - "Televizyonun sesi \xE7ok a\xE7\u0131k."
+    - "D\xFCn hava ya\u011Fmurluydu."
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: Papatya
+    wrongAnswers:
+    - Babatya
+    - Papatiya
+    - Papatye
+    difficulty: 0
+  - questionText: "A: Karn\u0131m \xE7ok ac\u0131kt\u0131.\r\nB: Hadi mutfa\u011Fa
+      gidelim, sana bir \u015Feyler haz\u0131rlayay\u0131m.\r\nA: ..."
+    correctAnswer: "\xC7ok naziksin, te\u015Fekk\xFCr ederim."
+    wrongAnswers:
+    - "Yar\u0131n s\u0131navda ba\u015Far\u0131lar dilerim."
+    - "Araban\u0131n anahtar\u0131 nerede?"
+    - "Hava bug\xFCn \xE7ok r\xFCzgarl\u0131."
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "\u015Eof\xF6r"
+    wrongAnswers:
+    - "\u015E\xF6f\xF6r"
+    - "\u015E\xF6fer"
+    - "\u015Eof\xF6rr"
+    difficulty: 1
+  - questionText: "A: Bu yaz tatile nereye gitmeyi planl\u0131yorsunuz?\r\nB: Ege
+      k\u0131y\u0131lar\u0131n\u0131 gezmek istiyoruz.\r\nA: Rotan\u0131z belli mi?\r\nB:
+      ..."
+    correctAnswer: "\xD6nce \u0130zmir, sonra Bodrum'a ge\xE7meyi d\xFC\u015F\xFCn\xFCyoruz."
+    wrongAnswers:
+    - "D\xFCn ak\u015Fam yemekte bal\u0131k yedik."
+    - "Araban\u0131n lastiklerini de\u011Fi\u015Ftirmek laz\u0131m."
+    - "Hava liman\u0131 \u015Fehir merkezine \xE7ok uzak."
+    difficulty: 1
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "Gard\u0131rop"
+    wrongAnswers:
+    - Gardrop
+    - Gardirop
+    - Gardolap
+    difficulty: 1
+  - questionText: "A: Son okudu\u011Fun kitab\u0131 bitirdin mi?\r\nB: Evet, sonu
+      hi\xE7 beklemedi\u011Fim bir \u015Fekilde bitti.\r\nA: ..."
+    correctAnswer: "\xD6yleyse ben de okumal\u0131y\u0131m, merak ettim."
+    wrongAnswers:
+    - "K\xFCt\xFCphanenin kart\u0131 bende de\u011Fil."
+    - "D\xFCn ak\u015Fam erken uyumu\u015Fum."
+    - "Okulun bah\xE7esi \xE7ok sessiz."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki birle\u015Fik fiilin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: Sabretmek
+    wrongAnswers:
+    - "Sab\u0131r etmek"
+    - Sabretmekk
+    - Sabr-etmek
+    difficulty: 1
+  - questionText: "A: Bu ak\u015Famki toplant\u0131ya kat\u0131labilecek misin?\r\nB:
+      Maalesef, \xE7ok \xF6nemli bir randevum var.\r\nA: ..."
+    correctAnswer: "Anlad\u0131m, o zaman ben sana notlar\u0131 iletirim."
+    wrongAnswers:
+    - "Toplant\u0131 odas\u0131 \xE7ok kalabal\u0131k olacak."
+    - "Randevun i\xE7in yeni bir g\xF6mlek almal\u0131s\u0131n."
+    - "D\xFCn ak\u015Fam televizyonda dizi izledim."
+    difficulty: 1
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "K\u0131lavuz"
+    wrongAnswers:
+    - Kilavuz
+    - Klavyuz
+    - "K\u0131lavuz"
+    difficulty: 1
+  - questionText: "A: T\xFCrk mutfa\u011F\u0131n\u0131n en \xE7ok hangi yeme\u011Fini
+      seviyorsun?\r\nB: Kesinlikle karn\u0131yar\u0131k ve pilav ikilisini.\r\nA:
+      ..."
+    correctAnswer: "Ben de patl\u0131canl\u0131 yemeklere bay\u0131l\u0131r\u0131m."
+    wrongAnswers:
+    - "Yemekten sonra bula\u015F\u0131klar\u0131 y\u0131kad\u0131m."
+    - "Marketten bir kilo patl\u0131can almal\u0131s\u0131n."
+    - "D\xFCn ak\u015Fam mutfakta lamba bozuldu."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: Aparatif
+    wrongAnswers:
+    - Apparatif
+    - Aparetif
+    - Aperatif
+    difficulty: 1
+  - questionText: "A: Ders notlar\u0131n\u0131 payla\u015Fabilir misin?\r\nB: Tabii,
+      ama baz\u0131 k\u0131s\u0131mlar\u0131 eksik alm\u0131\u015F olabilirim.\r\nA:
+      ..."
+    correctAnswer: "Sorun de\u011Fil, ana ba\u015Fl\u0131klar olsa da yeterli."
+    wrongAnswers:
+    - "D\xFCn ak\u015Fam kalemimi kaybetmi\u015Fim."
+    - Okulun fotokopi makinesi bozuk.
+    - "Yar\u0131n hava daha s\u0131cak olacak."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "\u0130nisiyatif"
+    wrongAnswers:
+    - "\u0130nsiyatif"
+    - "\u0130niziyatif"
+    - "\u0130nisiyatip"
+    difficulty: 2
+  - questionText: "A: \u015Eirketin vizyonu hakk\u0131nda personelin yeterince bilgilendirilmedi\u011Fini
+      d\xFC\u015F\xFCn\xFCyorum.\r\nB: \xDCst y\xF6netim ile \xE7al\u0131\u015Fanlar
+      aras\u0131ndaki ileti\u015Fim kanallar\u0131 g\xFC\xE7lendirilmeli.\r\nA: Bu
+      konuda somut bir \xF6neriniz var m\u0131?\r\nB: ..."
+    correctAnswer: "D\xFCzenli geri bildirim toplant\u0131lar\u0131 ve \u015Feffaf
+      bir raporlama sistemi kurulabilir."
+    wrongAnswers:
+    - "Ofisteki masalar\u0131n yerini de\u011Fi\u015Ftirmeliyiz."
+    - "\u015Eirket yeme\u011Fi i\xE7in uygun bir restoran se\xE7ilmeli."
+    - "Yeni personel al\u0131m\u0131 i\xE7in ilan vermemiz gerekiyor."
+    difficulty: 2
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "Me\u015Fruiyet"
+    wrongAnswers:
+    - "Me\u015Fruiyet"
+    - "Me\u015Fruiyet"
+    - Mesruiyet
+    difficulty: 2
+  - questionText: "A: Sanayi devriminin toplumsal yap\u0131y\u0131 k\xF6kten de\u011Fi\u015Ftirdi\u011Fi
+      bir ger\xE7ek.\r\nB: Kesinlikle, k\u0131rsaldan kente g\xF6\xE7le birlikte
+      yeni bir s\u0131n\u0131f do\u011Fdu.\r\nA: Bu durumun aile yap\u0131s\u0131
+      \xFCzerindeki etkisi ne oldu?\r\nB: ..."
+    correctAnswer: "Geni\u015F aile modelinden \xE7ekirdek aile modeline ge\xE7i\u015F
+      h\u0131z kazand\u0131."
+    wrongAnswers:
+    - "\u015Eehir merkezindeki kiralar \xE7ok artt\u0131."
+    - "Fabrikalarda \xE7al\u0131\u015Fma saatleri \xE7ok uzundu."
+    - "\u0130\u015F\xE7ilerin sosyal haklar\u0131 konusunda yeni yasalar \xE7\u0131kt\u0131."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: Kolektif
+    wrongAnswers:
+    - Kollektif
+    - Kolekdife
+    - Kolektiv
+    difficulty: 2
+  - questionText: "A: Bilimsel bir makalede hipotezin test edilebilir olmas\u0131
+      elzemdir.\r\nB: Aksi takdirde sunulan iddialar spek\xFClasyondan \xF6teye gidemez.\r\nA:
+      Metodolojik yakla\u015F\u0131mdaki titizlik sonu\xE7lar\u0131n g\xFCvenirli\u011Fini
+      art\u0131r\u0131r m\u0131?\r\nB: ..."
+    correctAnswer: "Evet, verilerin do\u011Frulu\u011Fu ve analizin objektifli\u011Fi
+      buna ba\u011Fl\u0131d\u0131r."
+    wrongAnswers:
+    - "\xDCniversitenin k\xFCt\xFCphanesinde \xE7ok fazla makale var."
+    - "D\xFCn ak\u015Fam bilgisayar\u0131m g\xFCncelleme yaparken kapand\u0131."
+    - "Ara\u015Ft\u0131rma b\xFCt\xE7esi hen\xFCz onaylanmad\u0131."
+    difficulty: 2
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "M\xFCte\u015Fekkir"
+    wrongAnswers:
+    - "M\xFCte\u015Fekir"
+    - "M\xFCta\u015Fekkir"
+    - "M\xFCta\u015Fekir"
+    difficulty: 2
+  - questionText: "A: K\xFClt\xFCrel emperyalizmin yerel diller \xFCzerindeki bask\u0131s\u0131
+      her ge\xE7en g\xFCn art\u0131yor.\r\nB: K\xFCreselle\u015Fme, ne yaz\u0131k
+      ki dillerin tek tiple\u015Fmesine yol a\xE7\u0131yor.\r\nA: Bu yozla\u015Fman\u0131n
+      \xF6n\xFCne ge\xE7mek m\xFCmk\xFCn m\xFC?\r\nB: ..."
+    correctAnswer: "E\u011Fitim politikalar\u0131nda ana dil bilincinin g\xFC\xE7lendirilmesi
+      hayati bir ad\u0131md\u0131r."
+    wrongAnswers:
+    - "Yabanc\u0131 dil \xF6\u011Frenmek kariyer i\xE7in \xE7ok \xF6nemlidir."
+    - "\u0130nternet \xFCzerinden s\xF6zl\xFCk kullanmak \xE7ok pratik."
+    - "D\xFCn ak\u015Fam televizyonda yabanc\u0131 bir film izledim."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "Hiyerar\u015Fi"
+    wrongAnswers:
+    - "Hiyera\u015Fi"
+    - "Hiyerar\u015Fi"
+    - "Hiye-rar\u015Fi"
+    difficulty: 2
+  - questionText: "A: Siyaset biliminde 'me\u015Fruiyet' kavram\u0131 bir otoritenin
+      kabul g\xF6rmesi i\xE7in kilit rol oynar.\r\nB: R\u0131za \xFCretilmeyen bir
+      sistemde s\xFCrd\xFCr\xFClebilirlik sa\u011Flamak olduk\xE7a g\xFC\xE7t\xFCr.\r\nA:
+      Sizce demokratik sistemlerin en b\xFCy\xFCk meydan okumas\u0131 nedir?\r\nB:
+      ..."
+    correctAnswer: "Toplumsal \xE7o\u011Fulculu\u011Fu korurken ortak bir mutabakat
+      zemini in\u015Fa edebilmektir."
+    wrongAnswers:
+    - "Se\xE7im sonu\xE7lar\u0131 yar\u0131n sabah a\xE7\u0131klanacakm\u0131\u015F."
+    - "Meclis binas\u0131 ge\xE7en y\u0131l tadilattan ge\xE7ti."
+    - "Halk\u0131n sand\u0131\u011Fa gitme oran\u0131 her y\u0131l de\u011Fi\u015Fiyor."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "T\u0131ra\u015F"
+    wrongAnswers:
+    - "Tra\u015F"
+    - "Tira\u015F"
+    - "T\u0131ra\u015F\u015F"
+    difficulty: 0
+  - questionText: "A: Affedersiniz, bu koltuk bo\u015F mu?\r\nB: Evet, bo\u015F.
+      Buyurun oturun.\r\nA: ..."
+    correctAnswer: "Te\u015Fekk\xFCr ederim, \xE7ok naziksiniz."
+    wrongAnswers:
+    - "Benim ad\u0131m Ali, sizinle tan\u0131\u015Ft\u0131\u011F\u0131ma sevindim."
+    - "Yar\u0131n sabah saat yedi de uyanaca\u011F\u0131m."
+    - "K\xFCt\xFCphaneden \xFC\xE7 kitap \xF6d\xFCn\xE7 ald\u0131m."
+    difficulty: 0
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: Sandalye
+    wrongAnswers:
+    - Sandalya
+    - Sandelye
+    - Santaliye
+    difficulty: 0
+  - questionText: "A: En sevdi\u011Fin spor hangisi?\r\nB: Ben y\xFCzmeyi \xE7ok
+      seviyorum.\r\nA: ..."
+    correctAnswer: "Ben de yaz\u0131n denize gitmeyi \xE7ok severim."
+    wrongAnswers:
+    - "D\xFCn ak\u015Fam \xE7ok fazla uyumu\u015Fum."
+    - "Okulun bah\xE7esi bug\xFCn \xE7ok kirli."
+    - "Yeni bir bilgisayar almam laz\u0131m."
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "\xD6\u011Fretmen"
+    wrongAnswers:
+    - Oretmen
+    - "\xD6\u011Fretmenn"
+    - "\xD6retmen"
+    difficulty: 0
+  - questionText: "A: Kahvalt\u0131n\u0131 yapt\u0131n m\u0131?\r\nB: Evet, evde
+      peynir ve zeytin yedim.\r\nA: ..."
+    correctAnswer: "Afiyet olsun, o zaman derse ba\u015Flayabiliriz."
+    wrongAnswers:
+    - "G\xFCle g\xFCle, yar\u0131n g\xF6r\xFC\u015F\xFCr\xFCz."
+    - "L\xFCtfen bana kalemi verir misin?"
+    - "D\xFCn ak\u015Fam televizyonda ma\xE7 vard\u0131."
+    difficulty: 0
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 yanl\u0131\u015Ft\u0131r?"
+    correctAnswer: "Ayakkab\u0131"
+    wrongAnswers:
+    - "Ayakkab\u0131"
+    - Defter
+    - Silgi
+    difficulty: 0
+  - questionText: "A: Saat ka\xE7ta bulu\u015Fuyoruz?\r\nB: Ak\u015Fam saat sekizde
+      Taksim'de.\r\nA: ..."
+    correctAnswer: "Tamam, ben orada olaca\u011F\u0131m."
+    wrongAnswers:
+    - "Benim karn\u0131m hi\xE7 ac\u0131kmad\u0131."
+    - "D\xFCn ak\u015Fam \xE7ok ya\u011Fmur ya\u011Fd\u0131."
+    - "En sevdi\u011Fim mevsim k\u0131\u015Ft\u0131r."
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Frudur?"
+    correctAnswer: "\xC7ar\u015Famba"
+    wrongAnswers:
+    - "Car\u015Famba"
+    - "\xC7ar\u015Fanba"
+    - "\xC7ar\u015Famba"
+    difficulty: 0
+  - questionText: "A: Bu hafta sonu \xE7al\u0131\u015F\u0131yor musun?\r\nB: Hay\u0131r,
+      tatilim. Dinlenmek istiyorum.\r\nA: ..."
+    correctAnswer: "\u0130yi tatiller o zaman, g\xF6r\xFC\u015F\xFCr\xFCz."
+    wrongAnswers:
+    - "Marketten ekmek almay\u0131 unutma."
+    - "Bilgisayar\u0131n \u015Fifresini biliyor musun?"
+    - "D\xFCn ak\u015Fam \xE7ok g\xFCzel bir film izledim."
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "S\xFCrpriz"
+    wrongAnswers:
+    - "S\xFCpriz"
+    - "S\xFCrpiriz"
+    - "S\xFCpriz"
+    difficulty: 1
+  - questionText: "A: Araban\u0131n anahtar\u0131n\u0131 bulam\u0131yorum, g\xF6rd\xFCn
+      m\xFC?\r\nB: Masan\u0131n \xFCzerine b\u0131rakm\u0131\u015Ft\u0131n, oraya
+      bakt\u0131n m\u0131?\r\nA: Evet bakt\u0131m, orada yoktu.\r\nB: ..."
+    correctAnswer: "\xD6yleyse ceketinin cebine bakmay\u0131 dene."
+    wrongAnswers:
+    - "Araban\u0131n rengi \xE7ok parlak g\xF6r\xFCn\xFCyor."
+    - "Yar\u0131n ak\u015Fam trafik \xE7ok yo\u011Fun olabilir."
+    - "Yeni bir anahtarl\u0131k almam\u0131z laz\u0131m."
+    difficulty: 1
+  - questionText: "Hangi birle\u015Fik kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "Vazge\xE7mek"
+    wrongAnswers:
+    - "Vaz ge\xE7mek"
+    - "Vaz-ge\xE7mek"
+    - "Vazge\xE7mek"
+    difficulty: 1
+  - questionText: "A: Bu ak\u015Fam d\u0131\u015Far\u0131da yemek yiyelim mi?\r\nB:
+      Olur, ne yemek istersin?\r\nA: \u0130talyan mutfa\u011F\u0131na ne dersin?\r\nB:
+      ..."
+    correctAnswer: "Harika fikir, bildi\u011Fim g\xFCzel bir pizzac\u0131 var."
+    wrongAnswers:
+    - "D\xFCn ak\u015Fam evde makarna pi\u015Firdim."
+    - "Okulun kantini bu ak\u015Fam kapal\u0131ym\u0131\u015F."
+    - "Yar\u0131n sabah erken kalkmam gerekiyor."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "R\xF6portaj"
+    wrongAnswers:
+    - "Rop\xF6rtaj"
+    - Repertaj
+    - "R\xF6portaj"
+    difficulty: 1
+  - questionText: "A: \u0130ngilizce \xF6\u011Frenmek mi daha zor yoksa T\xFCrk\xE7e
+      mi?\r\nB: Bence ikisinin de kendine g\xF6re zorluklar\u0131 var.\r\nA: Sence
+      T\xFCrk\xE7enin en zor k\u0131sm\u0131 nedir?\r\nB: ..."
+    correctAnswer: "Kesinlikle sondan eklemeli yap\u0131s\u0131 ve ses uyumlar\u0131."
+    wrongAnswers:
+    - "\u0130ngilizce grameri \xE7ok daha karma\u015F\u0131k g\xF6r\xFCn\xFCyor."
+    - "D\xFCn ak\u015Fam T\xFCrk\xE7e \xF6devimi bitirdim."
+    - "Yeni bir dil \xF6\u011Frenmek \xE7ok zaman al\u0131yor."
+    difficulty: 1
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "M\xFCracaat"
+    wrongAnswers:
+    - "M\xFCracat"
+    - "M\xFCracaat"
+    - "M\xFCraacat"
+    difficulty: 1
+  - questionText: "A: Konser biletleri t\xFCkenmi\u015F mi?\r\nB: Evet, sat\u0131\u015Fa
+      \xE7\u0131kar \xE7\u0131kmaz bitmi\u015F.\r\nA: ..."
+    correctAnswer: "T\xFCh, \xE7ok izlemek istiyordum, sa\u011Fl\u0131k olsun."
+    wrongAnswers:
+    - "Konserin ses sistemi \xE7ok kaliteliymi\u015F."
+    - "D\xFCn ak\u015Fam k\xFCt\xFCphanede ders \xE7al\u0131\u015Ft\u0131m."
+    - "Yeni bir gitar almay\u0131 d\xFC\u015F\xFCn\xFCyorum."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi yanl\u0131\u015Ft\u0131r?"
+    correctAnswer: Orjinal
+    wrongAnswers:
+    - Orijinal
+    - Kriter
+    - Fasulye
+    difficulty: 1
+  - questionText: "A: Telefonumun ekran\u0131 \xE7atlad\u0131, tamiri ne kadar tutar?\r\nB:
+      Markas\u0131na g\xF6re de\u011Fi\u015Fir ama bin liray\u0131 ge\xE7er san\u0131r\u0131m.\r\nA:
+      ..."
+    correctAnswer: "O kadar pahal\u0131ysa yenisini almak daha mant\u0131kl\u0131."
+    wrongAnswers:
+    - "Telefonun \u015Farj aleti \xE7antan\u0131n i\xE7inde."
+    - "D\xFCn ak\u015Fam yeni bir uygulama indirdim."
+    - "Hava bug\xFCn foto\u011Fraf \xE7ekmek i\xE7in \xE7ok g\xFCzel."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "M\xFCteahhit"
+    wrongAnswers:
+    - "M\xFCteahit"
+    - "M\xFCtahit"
+    - "M\xFCtaahhit"
+    difficulty: 2
+  - questionText: "A: E-ticaretin geleneksel perakendecili\u011Fi bitirece\u011Fini
+      d\xFC\u015F\xFCn\xFCyor musunuz?\r\nB: Bitirmekten ziyade, fiziksel ma\u011Fazalar\u0131
+      d\xF6n\xFC\u015F\xFCme zorluyor.\r\nA: Deneyim odakl\u0131 ma\u011Fazac\u0131l\u0131k
+      bu noktada bir \xE7\xF6z\xFCm olabilir mi?\r\nB: ..."
+    correctAnswer: "Kesinlikle, t\xFCketicinin dokunma ve deneme ihtiyac\u0131 hala
+      devam ediyor."
+    wrongAnswers:
+    - "Kargo \xFCcretleri son d\xF6nemde olduk\xE7a y\xFCkseldi."
+    - "D\xFCn internetten yeni bir kulakl\u0131k sipari\u015F ettim."
+    - "Marketlerdeki fiyat art\u0131\u015F\u0131 herkesi zorluyor."
+    difficulty: 2
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: Laboratuvar
+    wrongAnswers:
+    - Laboratuar
+    - Labaratuar
+    - Labaratuvar
+    difficulty: 2
+  - questionText: "A: Sanat eserinin de\u011Ferini belirleyen temel kriter nedir?\r\nB:
+      Estetik kayg\u0131lar\u0131n yan\u0131 s\u0131ra, eserin toplumsal ve tarihsel
+      ba\u011Flam\u0131 \xE7ok \xF6nemlidir.\r\nA: Peki ya sanat\xE7\u0131n\u0131n
+      \u015F\xF6hreti?\r\nB: ..."
+    correctAnswer: "Pop\xFClarite bazen sanatsal de\u011Ferin \xF6n\xFCne ge\xE7se
+      de kal\u0131c\u0131l\u0131\u011F\u0131 sa\u011Flamaz."
+    wrongAnswers:
+    - "M\xFCzeler hafta sonlar\u0131 \xFCcretsiz ziyaret edilebilir."
+    - "D\xFCn ak\u015Fam resim sergisine gitmeye karar verdim."
+    - "Yeni bir f\u0131r\xE7a seti almak i\xE7in k\u0131rtasiyeye gittim."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "\u0130nisiyatif"
+    wrongAnswers:
+    - "\u0130nsiyatif"
+    - "\u0130niziyatif"
+    - "\u0130nisiyatip"
+    difficulty: 2
+  - questionText: "A: Veri madencili\u011Fi algoritmalar\u0131n\u0131n etik s\u0131n\u0131rlar\u0131
+      nas\u0131l belirlenmeli?\r\nB: Bireysel mahremiyetin korunmas\u0131 ve \u015Feffafl\u0131k
+      en \xF6ncelikli konu olmal\u0131.\r\nA: Algoritmalar tarafs\u0131z olabilir
+      mi?\r\nB: ..."
+    correctAnswer: "Veriyi haz\u0131rlayan insan\u0131n \xF6n yarg\u0131lar\u0131
+      maalesef koda da sirayet edebilir."
+    wrongAnswers:
+    - "Bilgisayar m\xFChendisli\u011Fi b\xF6l\xFCm\xFC \xE7ok zor derslere sahip."
+    - "\u0130nternet \xFCzerinden veri payla\u015Fmak bazen risklidir."
+    - "D\xFCn ak\u015Fam veri taban\u0131 s\u0131nav\u0131 i\xE7in \xE7al\u0131\u015Ft\u0131m."
+    difficulty: 2
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "M\xFCtevaz\u0131"
+    wrongAnswers:
+    - "M\xFCtevazi"
+    - "M\xFCtevaz\u0131"
+    - "M\xFCtevazzi"
+    difficulty: 2
+  - questionText: "A: Varolu\u015F\xE7u felsefede 'sa\xE7ma' kavram\u0131 insan\u0131n
+      anlam aray\u0131\u015F\u0131yla nas\u0131l \xE7eli\u015Fir?\r\nB: Evrenin sessizli\u011Fi
+      kar\u015F\u0131s\u0131nda insan\u0131n anlam bulma \xE7abas\u0131 trajik bir
+      durumdur.\r\nA: Camus'ye g\xF6re bu durumdan kurtulu\u015F m\xFCmk\xFCn m\xFCd\xFCr?\r\nB:
+      ..."
+    correctAnswer: "Sadece bu sa\xE7mal\u0131\u011F\u0131 kabullenip ona ra\u011Fmen
+      ya\u015Famaya devam ederek."
+    wrongAnswers:
+    - "K\xFCt\xFCphanedeki felsefe raflar\u0131 olduk\xE7a tozlanm\u0131\u015F."
+    - "D\xFCn ak\u015Fam felsefe kul\xFCb\xFCn\xFCn toplant\u0131s\u0131 vard\u0131."
+    - "Yeni bir kitap almak i\xE7in sahaflar\u0131 gezdim."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "Entelekt\xFCel"
+    wrongAnswers:
+    - "Entellekt\xFCel"
+    - "Entekt\xFCel"
+    - "Entelekt\xFCel"
+    difficulty: 2
+  - questionText: "A: Kripto paralar\u0131n geleneksel bankac\u0131l\u0131k sistemini
+      alt\xFCst etme potansiyeli nedir?\r\nB: Merkeziyetsiz yap\u0131, g\xFCveni
+      sistemden ziyade protokole aktar\u0131yor.\r\nA: Bu durum devletlerin egemenlik
+      haklar\u0131n\u0131 tehdit etmez mi?\r\nB: ..."
+    correctAnswer: "Para basma tekeli ve vergilendirme a\xE7\u0131s\u0131ndan b\xFCy\xFCk
+      bir belirsizlik yarat\u0131yor."
+    wrongAnswers:
+    - "Banka kart\u0131m\u0131n son kullanma tarihi ge\xE7mi\u015F."
+    - "D\xFCn ak\u015Fam borsa haberlerini takip ettim."
+    - "Yeni bir yat\u0131r\u0131m hesab\u0131 a\xE7t\u0131rmak istiyorum."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "S\xFCrpriz"
+    wrongAnswers:
+    - "S\xFCpriz"
+    - "S\xFCpris"
+    - "S\xFCrpiriz"
+    difficulty: 0
+  - questionText: "A: Merhaba, bu dosya sizin mi?\r\nB: Hay\u0131r, o benim de\u011Fil.
+      Can'\u0131n dosyas\u0131.\r\nA: ..."
+    correctAnswer: "Tamam, ona teslim ederim. Te\u015Fekk\xFCrler."
+    wrongAnswers:
+    - Ben de dondurma yemek istiyorum.
+    - "Yar\u0131n hava \xE7ok bulutlu olacak."
+    - "Otob\xFCs dura\u011F\u0131 \xE7ok uzak."
+    difficulty: 0
+  - questionText: "Hangi se\xE7enek bir rica ifadesidir?"
+    correctAnswer: "L\xFCtfen"
+    wrongAnswers:
+    - "Hay\u0131r"
+    - Nerede
+    - Asla
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: Herkes
+    wrongAnswers:
+    - Herkez
+    - Herkesz
+    - "Herke\u015F"
+    difficulty: 0
+  - questionText: "A: Affedersiniz, en yak\u0131n eczane nerede?\r\nB: \u015Eu k\xF6\u015Feden
+      sa\u011Fa d\xF6n\xFCn, marketin yan\u0131nda.\r\nA: ..."
+    correctAnswer: "Te\u015Fekk\xFCr ederim, iyi g\xFCnler."
+    wrongAnswers:
+    - "Benim karn\u0131m \xE7ok a\xE7."
+    - "D\xFCn \xE7ok kar ya\u011Fd\u0131."
+    - "Ka\xE7 ya\u015F\u0131ndas\u0131n\u0131z?"
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi yanl\u0131\u015Ft\u0131r?"
+    correctAnswer: "Yanl\u0131z"
+    wrongAnswers:
+    - "Yaln\u0131z"
+    - "Yanl\u0131\u015F"
+    - Yalan
+    difficulty: 0
+  - questionText: "A: Ak\u015Fam bize yeme\u011Fe gelir misin?\r\nB: \xC7ok isterim
+      ama yar\u0131n s\u0131nav\u0131m var.\r\nA: ..."
+    correctAnswer: "Anl\u0131yorum, o zaman ba\u015Fka bir zaman g\xF6r\xFC\u015F\xFCr\xFCz."
+    wrongAnswers:
+    - "Benim en sevdi\u011Fim renk k\u0131rm\u0131z\u0131."
+    - "\u0130stanbul'da trafik \xE7ok yo\u011Fun."
+    - "Kitap okumay\u0131 \xE7ok seviyorum."
+    difficulty: 0
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "Sar\u0131msak"
+    wrongAnswers:
+    - "Sarm\u0131sak"
+    - "Sar\u0131msah"
+    - Sarmsak
+    difficulty: 0
+  - questionText: "A: \xC7ay\u0131na \u015Feker ister misin?\r\nB: Hay\u0131r, ben
+      \xE7ay\u0131 \u015Fekersiz i\xE7iyorum.\r\nA: ..."
+    correctAnswer: Tamam, o zaman buyur afiyet olsun.
+    wrongAnswers:
+    - "Yar\u0131n k\xFCt\xFCphaneye gidece\u011Fim."
+    - "Bence bu film \xE7ok s\u0131k\u0131c\u0131."
+    - "D\xFCn yeni bir palto ald\u0131m."
+    difficulty: 0
+  - questionText: "Hangi say\u0131 do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "Yirmi be\u015F"
+    wrongAnswers:
+    - "Yirmibe\u015F"
+    - "Yirmi-be\u015F"
+    - "Yirm\u0131be\u015F"
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "K\u0131lavuz"
+    wrongAnswers:
+    - Klavuz
+    - "G\u0131lavuz"
+    - Kilavuz
+    difficulty: 1
+  - questionText: "A: Yar\u0131nki toplant\u0131 saat ka\xE7ta ba\u015Flayacak?\r\nB:
+      Hen\xFCz kesinle\u015Fmedi ama muhtemelen sabah dokuzda.\r\nA: O zaman erkenden
+      ofiste olmam\u0131z gerekecek.\r\nB: ..."
+    correctAnswer: "Evet, haz\u0131rl\u0131klar\u0131 tamamlamak i\xE7in vaktimiz
+      kalmal\u0131."
+    wrongAnswers:
+    - "D\xFCn ak\u015Fam \xE7ok g\xFCzel bir yemek yedik."
+    - "Toplant\u0131 salonu \xE7ok so\u011Fuktu."
+    - "Yeni bir bilgisayar almay\u0131 d\xFC\u015F\xFCn\xFCyorum."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki birle\u015Fik fiillerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "Ay\u0131rt etmek"
+    wrongAnswers:
+    - "Ay\u0131rtetmek"
+    - "Ay\u0131rdetmek"
+    - "Ay\u0131rt-etmek"
+    difficulty: 1
+  - questionText: "A: \u0130ngilizce seviyeni nas\u0131l geli\u015Ftirdin?\r\nB:
+      Bol bol dizi izledim ve yabanc\u0131 arkada\u015Flarla konu\u015Ftum.\r\nA:
+      Ger\xE7ekten konu\u015Fma prati\u011Fi \xE7ok \xF6nemli, de\u011Fil mi?\r\nB:
+      ..."
+    correctAnswer: Kesinlikle, hata yapmaktan korkmamak gerekiyor.
+    wrongAnswers:
+    - "Okulun bah\xE7esinde \xE7ok a\u011Fa\xE7 var."
+    - "Dizilerin reklamlar\u0131 \xE7ok uzun."
+    - "D\xFCn ak\u015Fam erken yatt\u0131m."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: Orijinal
+    wrongAnswers:
+    - Orjinal
+    - Orjinal
+    - Orijinalle
+    difficulty: 1
+  - questionText: "A: Araba kiralarken nelere dikkat etmeliyim?\r\nB: Sigorta kapsam\u0131na
+      ve yak\u0131t politikas\u0131na mutlaka bakmal\u0131s\u0131n.\r\nA: Bir de
+      hasar kayd\u0131 olup olmad\u0131\u011F\u0131n\u0131 kontrol edeyim.\r\nB:
+      ..."
+    correctAnswer: "Mant\u0131kl\u0131, teslim almadan \xF6nce foto\u011Fraflar\u0131n\u0131
+      \xE7ek."
+    wrongAnswers:
+    - "D\xFCn trafik \xE7ok yo\u011Fundu."
+    - "Yeni arabalar \xE7ok konforlu."
+    - "Ehliyetimi evde unutmu\u015Fum."
+    difficulty: 1
+  - questionText: "Hangi kelime grubunun yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "Hafta i\xE7i"
+    wrongAnswers:
+    - "Haftai\xE7i"
+    - "Hafta-i\xE7i"
+    - "Haftai\xE7\u0131"
+    difficulty: 1
+  - questionText: "A: Bu hafta sonu hava ya\u011Fmurlu olacakm\u0131\u015F.\r\nB:
+      O zaman piknik plan\u0131m\u0131z\u0131 iptal mi edelim?\r\nA: Evet, onun yerine
+      m\xFCze gezmeye ne dersin?\r\nB: ..."
+    correctAnswer: "Harika olur, en az\u0131ndan \u0131slanmay\u0131z."
+    wrongAnswers:
+    - "Ya\u011Fmur ya\u011F\u0131nca \xE7i\xE7ekler a\xE7ar."
+    - "D\xFCn \u015Femsiyemi kaybettim."
+    - "M\xFCzeler pazartesi g\xFCnleri kapal\u0131d\u0131r."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi yanl\u0131\u015Ft\u0131r?"
+    correctAnswer: Seyehat
+    wrongAnswers:
+    - Seyahat
+    - Maalesef
+    - Mesafe
+    difficulty: 1
+  - questionText: "A: Mezuniyet t\xF6renine ailen gelecek mi?\r\nB: Evet, annem ve
+      babam d\xFCn biletlerini ald\u0131lar.\r\nA: \xC7ok sevineceklerine eminim,
+      b\xFCy\xFCk bir ba\u015Far\u0131.\r\nB: ..."
+    correctAnswer: "Te\u015Fekk\xFCrler, onlar\u0131n deste\u011Fi olmadan yapamazd\u0131m."
+    wrongAnswers:
+    - "Okulun yemekleri \xE7ok lezzetli."
+    - "T\xF6ren salonu \xE7ok kalabal\u0131k olacak."
+    - "D\xFCn mezuniyet c\xFCbbemi ald\u0131m."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "Dok\xFCman"
+    wrongAnswers:
+    - "D\xF6k\xFCman"
+    - "D\xF6k\xFCmann"
+    - Dokuman
+    difficulty: 2
+  - questionText: "A: Kurumsal sosyal sorumluluk projelerinin marka imaj\u0131na
+      katk\u0131s\u0131 nedir?\r\nB: T\xFCketiciler art\u0131k sadece \xFCr\xFCnle
+      de\u011Fil, markan\u0131n de\u011Ferleriyle de ilgileniyor.\r\nA: Bu durum
+      uzun vadede sadakati art\u0131r\u0131r m\u0131?\r\nB: ..."
+    correctAnswer: "Kesinlikle, toplumsal fayda sa\u011Flayan markalar daha \xE7ok
+      g\xFCven veriyor."
+    wrongAnswers:
+    - "Marketteki \xFCr\xFCnlerin fiyat\u0131 her hafta de\u011Fi\u015Fiyor."
+    - "Yeni bir reklam kampanyas\u0131 ba\u015Flatmal\u0131y\u0131z."
+    - "\u015Eirketin logosu \xE7ok eski g\xF6r\xFCn\xFCyor."
+    difficulty: 2
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "Entelekt\xFCel"
+    wrongAnswers:
+    - "Entellekt\xFCel"
+    - "Entekt\xFCel"
+    - "Entelekt\xFCel"
+    difficulty: 2
+  - questionText: "A: \u015Eehir planlamas\u0131nda dikey mimari yerine yatay mimari
+      neden tercih edilmeli?\r\nB: \xC7\xFCnk\xFC yatay mimari toplumsal etkile\u015Fimi
+      ve ye\u015Fil alan kullan\u0131m\u0131n\u0131 art\u0131r\u0131r.\r\nA: Ancak
+      artan n\xFCfus i\xE7in yeterli alan kalacak m\u0131?\r\nB: ..."
+    correctAnswer: "Bu durum, kentsel yay\u0131lman\u0131n d\xFCzenli bir \u015Fekilde
+      kontrol edilmesini gerektirir."
+    wrongAnswers:
+    - "Yeni yap\u0131lan binalar \xE7ok y\xFCksek."
+    - "Parklarda \xE7ocuklar \xE7ok e\u011Fleniyor."
+    - "D\xFCn belediye binas\u0131na gittim."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "M\xFCteahhit"
+    wrongAnswers:
+    - "M\xFCteahit"
+    - "M\xFCtahit"
+    - "M\xFCtaahhit"
+    difficulty: 2
+  - questionText: "A: Sanat\u0131n teknoloji ile dijitalle\u015Fmesi sanat\u0131n
+      '\xF6zg\xFCnl\xFC\u011F\xFCn\xFC' zedeler mi?\r\nB: Benjamin'e g\xF6re mekanik
+      yeniden \xFCretim eserin 'aura's\u0131n\u0131 yok eder.\r\nA: Peki dijital
+      sanat eserlerinin NFT ile tescillenmesi bu sorunu \xE7\xF6zer mi?\r\nB: ..."
+    correctAnswer: "Bu, m\xFClkiyet sorununu \xE7\xF6zse de sanat\u0131n estetik
+      deneyimini tart\u0131\u015Fmaya a\xE7ar."
+    wrongAnswers:
+    - "Bilgisayar oyunlar\u0131 bir sanat dal\u0131 say\u0131labilir."
+    - "D\xFCn ak\u015Fam bir dijital sergiye kat\u0131ld\u0131m."
+    - "\u0130nternet ba\u011Flant\u0131s\u0131 bug\xFCn \xE7ok yava\u015F."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "Gard\u0131rop"
+    wrongAnswers:
+    - Gardrop
+    - Gardirop
+    - Gardolap
+    difficulty: 2
+  - questionText: "A: Mikro-plastiklerin okyanus ekosistemi \xFCzerindeki etkileri
+      endi\u015Fe verici boyutta.\r\nB: Sadece deniz canl\u0131lar\u0131n\u0131 de\u011Fil,
+      besin zinciri yoluyla insan sa\u011Fl\u0131\u011F\u0131n\u0131 da etkiliyor.\r\nA:
+      Plastik kullan\u0131m\u0131n\u0131 yasaklamak bir \xE7\xF6z\xFCm olabilir mi?\r\nB:
+      ..."
+    correctAnswer: "Yasaklardan ziyade s\xFCrd\xFCr\xFClebilir ve biyobozunur alternatiflere
+      y\xF6nelmeliyiz."
+    wrongAnswers:
+    - "Deniz kenar\u0131nda y\xFCr\xFCy\xFC\u015F yapmak \xE7ok keyifli."
+    - "Bal\u0131k yemek sa\u011Fl\u0131kl\u0131 bir beslenme tarz\u0131d\u0131r."
+    - "Yeni bir su ar\u0131tma cihaz\u0131 ald\u0131m."
+    difficulty: 2
+  - questionText: "Hangi kelime grubunun yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "Yan\u0131 s\u0131ra"
+    wrongAnswers:
+    - "Yan\u0131s\u0131ra"
+    - "Yan\u0131-s\u0131ra"
+    - "Yan\u0131 s\u0131ra"
+    difficulty: 2
+  - questionText: "A: Modern edebiyatta 'bilin\xE7 ak\u0131\u015F\u0131' tekni\u011Fi
+      okuyucuyu karakterin zihnine hapseder.\r\nB: Bu durum, olay \xF6rg\xFCs\xFCn\xFCn
+      par\xE7al\u0131 ve karma\u015F\u0131k hale gelmesine neden olur.\r\nA: Okuyucunun
+      bu karma\u015Fay\u0131 \xE7\xF6z\xFCmlemesi metinden kopmas\u0131na yol a\xE7maz
+      m\u0131?\r\nB: ..."
+    correctAnswer: "Aksine, okuyucuyu metne dahil ederek aktif bir anlamland\u0131rma
+      s\xFCrecine iter."
+    wrongAnswers:
+    - "K\xFCt\xFCphanedeki kitaplar\u0131 alfabetik dizmeliyiz."
+    - "Roman yazmak i\xE7in sessiz bir yer ar\u0131yorum."
+    - "D\xFCn ak\u015Fam bir edebiyat dergisi okudum."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: Aferin
+    wrongAnswers:
+    - Aferim
+    - Aferrin
+    - Afferin
+    difficulty: 0
+  - questionText: "A: En sevdi\u011Fin meyve hangisidir?\r\nB: Ben \xE7ile\u011Fi
+      \xE7ok severim, ya sen?\r\nA: ..."
+    correctAnswer: "Ben en \xE7ok muz ve elma severim."
+    wrongAnswers:
+    - "Yar\u0131n hava ya\u011Fmurlu olacakm\u0131\u015F."
+    - "Okulun bah\xE7esi \xE7ok kalabal\u0131k."
+    - "Saat hen\xFCz dokuz olmad\u0131."
+    difficulty: 0
+  - questionText: "Hangi se\xE7enek bir te\u015Fekk\xFCr ifadesidir?"
+    correctAnswer: "Sa\u011F ol"
+    wrongAnswers:
+    - "G\xFCle g\xFCle"
+    - "G\xFCnayd\u0131n"
+    - Maalesef
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: Pijama
+    wrongAnswers:
+    - Bijama
+    - Pijama
+    - Pijame
+    difficulty: 0
+  - questionText: "A: Affedersiniz, en yak\u0131n durak nerede?\r\nB: Hemen \u015Fu
+      binan\u0131n \xF6n\xFCnde.\r\nA: ..."
+    correctAnswer: "Te\u015Fekk\xFCr ederim, iyi \xE7al\u0131\u015Fmalar."
+    wrongAnswers:
+    - "Ben bug\xFCn okula gitmeyece\u011Fim."
+    - "En sevdi\u011Fim renk ye\u015Fildir."
+    - "D\xFCn \xE7ok dondurma yedim."
+    difficulty: 0
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 yanl\u0131\u015Ft\u0131r?"
+    correctAnswer: "Po\u011Fa\xE7a"
+    wrongAnswers:
+    - "Po\u011Fa\xE7a"
+    - Ekmek
+    - Simit
+    difficulty: 0
+  - questionText: "A: Bug\xFCn kendimi hi\xE7 iyi hissetmiyorum.\r\nB: Neren a\u011Fr\u0131yor?\r\nA:
+      ..."
+    correctAnswer: "San\u0131r\u0131m biraz ate\u015Fim var ve ba\u015F\u0131m a\u011Fr\u0131yor."
+    wrongAnswers:
+    - "Mavi g\xF6mle\u011Fim \xE7ok g\xFCzel g\xF6r\xFCn\xFCyor."
+    - "Yar\u0131n ak\u015Fam sinemaya gidelim."
+    - "Kitaplar\u0131m\u0131 masaya b\u0131rakt\u0131m."
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki hayvanlardan hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "Kaplumba\u011Fa"
+    wrongAnswers:
+    - Kaplumba
+    - "Kaplunba\u011Fa"
+    - "Gablumba\u011Fa"
+    difficulty: 0
+  - questionText: "A: Bu ak\u015Fam televizyonda ne var?\r\nB: \xC7ok g\xFCzel bir
+      belgesel ba\u015Flayacak.\r\nA: ..."
+    correctAnswer: "\xD6yleyse m\u0131s\u0131r patlat\u0131p izleyelim."
+    wrongAnswers:
+    - "D\xFCn sabah kahvalt\u0131 yapmad\u0131m."
+    - "Otob\xFCs dura\u011F\u0131nda seni bekledim."
+    - "En sevdi\u011Fim ders biyoloji."
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: Domates
+    wrongAnswers:
+    - Domatis
+    - Domatez
+    - Domatiz
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "\u0130ll\xFCzyon"
+    wrongAnswers:
+    - "\u0130l\xFCzyon"
+    - "\u0130l\xFCzyon"
+    - "\u0130ll\xFCzyon"
+    difficulty: 1
+  - questionText: "A: Hafta sonu i\xE7in herhangi bir plan\u0131n var m\u0131?\r\nB:
+      Hay\u0131r, hen\xFCz bir \u015Fey d\xFC\u015F\xFCnmedim.\r\nA: Biz arkada\u015Flarla
+      kamp yapmaya gidece\u011Fiz, bize kat\u0131lsana.\r\nB: ..."
+    correctAnswer: "Kula\u011Fa harika geliyor, yan\u0131ma ne almam gerekir?"
+    wrongAnswers:
+    - "D\xFCn ak\u015Fam kampa gitmekten vazge\xE7tik."
+    - "Hava liman\u0131 \u015Fehir merkezine \xE7ok uzak."
+    - "Yeni bir \xE7ad\u0131r almay\u0131 d\xFC\u015F\xFCnm\xFCyorum."
+    difficulty: 1
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "M\xFCsk\xFClat"
+    wrongAnswers:
+    - "M\xFC\u015Fk\xFClat"
+    - "M\xFC\u015Fk\xFClat"
+    - "M\xFC\u015Fg\xFClhat"
+    difficulty: 1
+  - questionText: "A: Bilgisayar oyunlar\u0131 sence \xE7ocuklar\u0131n geli\u015Fimini
+      olumsuz etkiler mi?\r\nB: A\u015F\u0131r\u0131ya ka\xE7\u0131lmad\u0131\u011F\u0131
+      s\xFCrece stratejik d\xFC\u015F\xFCnme yetene\u011Fini art\u0131rabilir.\r\nA:
+      Ama sosyal becerilerini k\xF6reltmez mi?\r\nB: ..."
+    correctAnswer: "\xC7evrimi\xE7i oyunlar asl\u0131nda dijital bir sosyalle\u015Fme
+      imkan\u0131 sunuyor."
+    wrongAnswers:
+    - "D\xFCn yeni bir oyun konsolu sat\u0131n ald\u0131m."
+    - "Okulun bilgisayar laboratuvar\u0131 \xE7ok eski."
+    - "Hava bug\xFCn oyun oynamak i\xE7in \xE7ok kapal\u0131."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "Silah\u015For"
+    wrongAnswers:
+    - "Silah\u015F\xF6r"
+    - "Silah\u015F\xF6r"
+    - "Silah\u015F\xF6rr"
+    difficulty: 1
+  - questionText: "A: Araba kullanmay\u0131 ne zaman \xF6\u011Frendin?\r\nB: Ge\xE7en
+      yaz babamdan ders ald\u0131m.\r\nA: Trafi\u011Fe \xE7\u0131karken hala heyecanlan\u0131yor
+      musun?\r\nB: ..."
+    correctAnswer: "Ba\u015Flarda evet ama art\u0131k kendime daha \xE7ok g\xFCveniyorum."
+    wrongAnswers:
+    - "Ehliyet s\u0131nav\u0131 sorular\u0131 \xE7ok kolaym\u0131\u015F."
+    - "D\xFCn arabay\u0131 y\u0131katmak i\xE7in servise gittim."
+    - "Benzin fiyatlar\u0131 son zamanlarda \xE7ok artt\u0131."
+    difficulty: 1
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: Meyve
+    wrongAnswers:
+    - Meyva
+    - Meiva
+    - Meyvee
+    difficulty: 1
+  - questionText: "A: T\xFCrk kahvesini \u015Fekerli mi i\xE7ersiniz orta m\u0131?\r\nB:
+      Ben her zaman orta i\xE7meyi tercih ederim.\r\nA: ..."
+    correctAnswer: "Hemen haz\u0131rl\u0131yorum, yan\u0131nda lokum da ister misiniz?"
+    wrongAnswers:
+    - "Kahve \xE7ekirdekleri Brezilya'dan gelmi\u015F."
+    - "D\xFCn ak\u015Fam \xE7ay i\xE7mekten uyuyamad\u0131m."
+    - "Kafedeki fincanlar \xE7ok \u015F\u0131k g\xF6r\xFCn\xFCyor."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi yanl\u0131\u015Ft\u0131r?"
+    correctAnswer: "Pek \xE7ok"
+    wrongAnswers:
+    - "Pek \xE7ok"
+    - Herhangi
+    - "Birka\xE7"
+    difficulty: 1
+  - questionText: "A: Bu projeyi bitirmek i\xE7in sadece iki g\xFCn\xFCm\xFCz kald\u0131.\r\nB:
+      Gece g\xFCnd\xFCz \xE7al\u0131\u015F\u0131p yeti\u015Ftirmemiz laz\u0131m.\r\nA:
+      ..."
+    correctAnswer: "Tamam, ben veri analizlerini bitireyim sen de sunumu haz\u0131rla."
+    wrongAnswers:
+    - "Yar\u0131n ak\u015Fam sinemaya gitmeye ne dersin?"
+    - "Ofisin bah\xE7esindeki a\u011Fa\xE7lar budanm\u0131\u015F."
+    - "D\xFCn bilgisayar\u0131m\u0131n \u015Fifresini unuttum."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "\u0130nisiyatif"
+    wrongAnswers:
+    - "\u0130nsiyatif"
+    - "\u0130niziyatif"
+    - "\u0130nisiyatif"
+    difficulty: 2
+  - questionText: "A: Biyoteknoloji alan\u0131ndaki geli\u015Fmeler insan \xF6mr\xFCn\xFC
+      uzatabilir mi?\r\nB: Genetik m\xFCdahaleler sayesinde bir\xE7ok hastal\u0131\u011F\u0131n
+      k\xF6k\xFC kaz\u0131nabilir.\r\nA: Bu durumun n\xFCfus patlamas\u0131na yol
+      a\xE7ma riski yok mu?\r\nB: ..."
+    correctAnswer: "Kaynaklar\u0131n yetersizli\u011Fi ve etik sorunlar bu noktada
+      en b\xFCy\xFCk engel."
+    wrongAnswers:
+    - "Hastanenin yeni binas\u0131 olduk\xE7a modern yap\u0131lm\u0131\u015F."
+    - "D\xFCn ak\u015Fam biyoloji kitab\u0131m\u0131 okulda unuttum."
+    - "Yeni bir vitamin takviyesi kullanmaya ba\u015Flad\u0131m."
+    difficulty: 2
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "M\xFCte\u015Fekkir"
+    wrongAnswers:
+    - "M\xFCte\u015Fekir"
+    - "M\xFCta\u015Fekkir"
+    - "M\xFCte\u015Fekir"
+    difficulty: 2
+  - questionText: "A: Modern sanat eserlerini anlamland\u0131rmak bazen \xE7ok g\xFC\xE7
+      olabiliyor.\r\nB: Belki de sanat\xE7\u0131n\u0131n amac\u0131 anla\u015F\u0131lmaktan
+      ziyade hissettirmektir.\r\nA: Ama bir eserin sanatsal de\u011Feri sadece hissettirmesiyle
+      mi \xF6l\xE7\xFCl\xFCr?\r\nB: ..."
+    correctAnswer: "Teknik yetkinlik ve kavramsal derinlik de bu de\u011Ferlendirmenin
+      par\xE7as\u0131d\u0131r."
+    wrongAnswers:
+    - "M\xFCzelerdeki bilet fiyatlar\u0131 \xF6\u011Frenciye indirimli."
+    - "Ressam\u0131n son tablosu a\xE7\u0131k art\u0131rmada sat\u0131ld\u0131."
+    - "D\xFCn resim kursuna yaz\u0131lmaya karar verdim."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: Pantolon
+    wrongAnswers:
+    - Pantalon
+    - Pantolun
+    - Pantalon
+    difficulty: 2
+  - questionText: "A: Yapay zekan\u0131n yarat\u0131c\u0131 yazarl\u0131k \xFCzerindeki
+      etkisi sence edebiyat\u0131 \xF6ld\xFCr\xFCr m\xFC?\r\nB: Algoritmalar taklit
+      edebilir ancak 'insan ruhu'nu yans\u0131tmakta zorlan\u0131r.\r\nA: Ama ya
+      ileride duygular\u0131 da taklit edebilecek d\xFCzeye gelirse?\r\nB: ..."
+    correctAnswer: "O zaman 'yazar' kavram\u0131n\u0131 ve sanat\u0131n tan\u0131m\u0131n\u0131
+      yeniden yapmam\u0131z gerekir."
+    wrongAnswers:
+    - "Yeni \xE7\u0131kan roman\u0131n ilk bask\u0131s\u0131 \xE7ok h\u0131zl\u0131
+      t\xFCkendi."
+    - "K\xFCt\xFCphanedeki bilgisayarlar\u0131n hepsi bozuk."
+    - "D\xFCn ak\u015Fam bir bilim kurgu filmi izledim."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "Gard\u0131rop"
+    wrongAnswers:
+    - Gardrop
+    - Gardirop
+    - Gardolap
+    difficulty: 2
+  - questionText: "A: Kaos teorisine g\xF6re k\xFC\xE7\xFCk bir ba\u015Flang\u0131\xE7
+      fark\u0131 neden devasa sonu\xE7lara yol a\xE7ar?\r\nB: Dinamik sistemlerin
+      hassas ba\u011F\u0131ml\u0131l\u0131\u011F\u0131 'kelebek etkisi' olarak adland\u0131r\u0131l\u0131r.\r\nA:
+      Yani gelece\u011Fi \xF6ng\xF6rmek tamamen imkans\u0131z m\u0131?\r\nB: ..."
+    correctAnswer: "Belirli bir s\xFCre i\xE7in m\xFCmk\xFCn olsa da uzun vadede
+      deterministik kaos hakimdir."
+    wrongAnswers:
+    - "Hava tahmini yapmak her zaman do\u011Fru sonu\xE7 vermez."
+    - "Matematik dersinde bug\xFCn integral konusunu i\u015Fledik."
+    - Yeni bir hesap makinesi almam gerekiyor.
+    difficulty: 2
+  - questionText: "Hangi kelime grubunun yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "Yan\u0131 s\u0131ra"
+    wrongAnswers:
+    - "Yan\u0131-s\u0131ra"
+    - "Yan\u0131 s\u0131ra"
+    - "Yan\u0131s\u0131ra"
+    difficulty: 2
+  - questionText: "A: Mimari tasar\u0131mlarda s\xFCrd\xFCr\xFClebilirlik sadece
+      enerji tasarrufu mudur?\r\nB: Hay\u0131r, yerel malzeme kullan\u0131m\u0131
+      ve sosyal uyum da bu s\xFCrecin par\xE7as\u0131d\u0131r.\r\nA: Peki, bu binalar\u0131n
+      maliyeti yat\u0131r\u0131mc\u0131y\u0131 korkutmaz m\u0131?\r\nB: ..."
+    correctAnswer: "\u0130lk maliyet y\xFCksek olsa da i\u015Fletme giderlerindeki
+      tasarruf bunu amorti eder."
+    wrongAnswers:
+    - "Yeni yap\u0131lan k\xF6pr\xFC trafi\u011Fi olduk\xE7a rahatlatt\u0131."
+    - "M\xFChendislik fak\xFCltesinin dersleri \xE7ok a\u011F\u0131rd\u0131r."
+    - "\u0130n\u015Faat alan\u0131na girmek g\xFCvenlik nedeniyle yasakt\u0131r."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "Yaln\u0131z"
+    wrongAnswers:
+    - "Yanl\u0131z"
+    - Yalniz
+    - "Yal\u0131n\u0131z"
+    difficulty: 0
+  - questionText: "A: Affedersiniz, bu kitap ka\xE7 lira?\r\nB: Elli T\xFCrk liras\u0131
+      efendim.\r\nA: ..."
+    correctAnswer: Tamam, almak istiyorum. Buyurun.
+    wrongAnswers:
+    - "D\xFCn ak\u015Fam \xE7ok ya\u011Fmur ya\u011Fd\u0131."
+    - "En sevdi\u011Fim renk ye\u015Fildir."
+    - "Yar\u0131n sabah erken uyanaca\u011F\u0131m."
+    difficulty: 0
+  - questionText: "Hangi se\xE7enek bir \xF6z\xFCr dileme ifadesidir?"
+    correctAnswer: "Kusura bakmay\u0131n"
+    wrongAnswers:
+    - "G\xF6r\xFC\u015F\xFCr\xFCz"
+    - "Ho\u015F geldiniz"
+    - "Ma\u015Fallah"
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: Kirpik
+    wrongAnswers:
+    - Kiprik
+    - "Kirp\u0131k"
+    - Girpik
+    difficulty: 0
+  - questionText: "A: Merhaba, nas\u0131ls\u0131n?\r\nB: ...\r\nA: Ben de iyiyim,
+      te\u015Fekk\xFCr ederim."
+    correctAnswer: "\u0130yiyim, sa\u011F ol. Sen nas\u0131ls\u0131n?"
+    wrongAnswers:
+    - "Benim ad\u0131m Mehmet."
+    - "Saat \u015Fu an iki."
+    - "Okula otob\xFCsle gidiyorum."
+    difficulty: 0
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 yanl\u0131\u015Ft\u0131r?"
+    correctAnswer: Herkez
+    wrongAnswers:
+    - Herkes
+    - Defter
+    - Sokak
+    difficulty: 0
+  - questionText: "A: Karn\u0131m \xE7ok ac\u0131kt\u0131.\r\nB: ...\r\nA: Harika
+      olur, ben \xE7ok severim."
+    correctAnswer: Hadi gidip pizza yiyelim.
+    wrongAnswers:
+    - "D\xFCn ak\u015Fam \xE7ok uyudum."
+    - "G\xF6mle\u011Fin \xE7ok yak\u0131\u015Fm\u0131\u015F."
+    - "Hava bug\xFCn \xE7ok so\u011Fuk."
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki meyvelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "\u015Eeftali"
+    wrongAnswers:
+    - "\u015Eefteli"
+    - "\u015Eetfali"
+    - "\u015Eeftalii"
+    difficulty: 0
+  - questionText: "A: Yar\u0131n okul var m\u0131?\r\nB: Hay\u0131r, yar\u0131n bayram
+      oldu\u011Fu i\xE7in tatil.\r\nA: ..."
+    correctAnswer: "O zaman yar\u0131n ge\xE7 uyanabilirim."
+    wrongAnswers:
+    - "En sevdi\u011Fim ders matematik."
+    - "Kitab\u0131m\u0131 k\xFCt\xFCphaneden ald\u0131m."
+    - "D\xFCn \xE7ok dondurma yedim."
+    difficulty: 0
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "Bisk\xFCvi"
+    wrongAnswers:
+    - "P\xFCsk\xFC\xFCt"
+    - "B\xFCsk\xFCvi"
+    - "Bisk\xFCit"
+    difficulty: 0
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: Muvaffakiyet
+    wrongAnswers:
+    - Muvafakiyet
+    - Muaffakiyet
+    - Muvafakkiyet
+    difficulty: 1
+  - questionText: "A: Bu hafta sonu i\xE7in otel rezervasyonu yapt\u0131n m\u0131?\r\nB:
+      Evet, ama kahvalt\u0131n\u0131n dahil olup olmad\u0131\u011F\u0131n\u0131 sormay\u0131
+      unuttum.\r\nA: ..."
+    correctAnswer: "Hemen aray\u0131p \xF6\u011Frenmelisin, sonra ma\u011Fdur olmayal\u0131m."
+    wrongAnswers:
+    - "D\xFCn ak\u015Fam otelin bah\xE7esinde oturduk."
+    - "Yeni bir araba almak \xE7ok mant\u0131kl\u0131."
+    - "Hava bug\xFCn y\xFCzmek i\xE7in \xE7ok g\xFCzel."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki birle\u015Fik kelimelerden hangisinin
+      yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: Huzurevi
+    wrongAnswers:
+    - Huzur evi
+    - Huzur-evi
+    - Huzurev
+    difficulty: 1
+  - questionText: "A: T\xFCrk\xE7eyi bu kadar k\u0131sa s\xFCrede nas\u0131l \xF6\u011Frendin?\r\nB:
+      T\xFCrk arkada\u015Flar edindim ve her g\xFCn pratik yapt\u0131m.\r\nA: ..."
+    correctAnswer: "Ger\xE7ekten dile maruz kalmak en h\u0131zl\u0131 y\xF6ntem."
+    wrongAnswers:
+    - "Okulun kantini bug\xFCn \xE7ok kalabal\u0131k."
+    - "D\xFCn ak\u015Fam T\xFCrk\xE7e \xF6devimi yapmad\u0131m."
+    - "Yeni bir s\xF6zl\xFCk almam gerekiyor."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: Laboratuvar
+    wrongAnswers:
+    - Laboratuar
+    - Labaratuar
+    - Labaratuvar
+    difficulty: 1
+  - questionText: "A: Ofis ta\u015F\u0131nma i\u015Fi ne zaman bitecek?\r\nB: Muhtemelen
+      \xF6n\xFCm\xFCzdeki ay\u0131n ba\u015F\u0131nda yeni yere ge\xE7eriz.\r\nA:
+      ..."
+    correctAnswer: "\xD6yleyse kolileme i\u015Flemlerine \u015Fimdiden ba\u015Flamal\u0131y\u0131z."
+    wrongAnswers:
+    - "D\xFCn ofiste elektrikler kesildi."
+    - "Yeni ofisin manzaras\u0131 \xE7ok k\xF6t\xFCym\xFC\u015F."
+    - "Maa\u015Flara zam yap\u0131laca\u011F\u0131 s\xF6yleniyor."
+    difficulty: 1
+  - questionText: "Hangi kelime grubunun yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "S\u0131ra d\u0131\u015F\u0131"
+    wrongAnswers:
+    - "S\u0131rad\u0131\u015F\u0131"
+    - "S\u0131ra-d\u0131\u015F\u0131"
+    - "S\u0131rad\u0131s\u0131"
+    difficulty: 1
+  - questionText: "A: Ak\u015Famki ma\xE7\u0131n skorunu tahmin edebilir misin?\r\nB:
+      Bence iki tak\u0131m da \xE7ok g\xFC\xE7l\xFC, berabere biter.\r\nA: ..."
+    correctAnswer: "Ben ayn\u0131 fikirde de\u011Filim, ev sahibi kazan\u0131r."
+    wrongAnswers:
+    - "D\xFCn stadyumun \xF6n\xFCnden ge\xE7tim."
+    - "Ma\xE7 biletleri \xE7ok pahal\u0131ym\u0131\u015F."
+    - "En sevdi\u011Fim sporcu sakatlanm\u0131\u015F."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi yanl\u0131\u015Ft\u0131r?"
+    correctAnswer: Muanet
+    wrongAnswers:
+    - Emniyet
+    - "At\xF6lye"
+    - Zanaat
+    difficulty: 1
+  - questionText: "A: Bu ilac\u0131n yan etkileri var m\u0131?\r\nB: Hafif uyku yapabilir,
+      ara\xE7 kullan\u0131rken dikkatli olmal\u0131s\u0131n\u0131z.\r\nA: ..."
+    correctAnswer: "Anlad\u0131m, o zaman ilac\u0131 gece yatmadan \xF6nce alay\u0131m."
+    wrongAnswers:
+    - "Eczanenin \xF6n\xFCnde \xE7ok s\u0131ra vard\u0131."
+    - "D\xFCn ak\u015Fam ba\u015F\u0131m hi\xE7 a\u011Fr\u0131mad\u0131."
+    - "Doktorun re\xE7etesini kaybettim."
+    difficulty: 1
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "Entelekt\xFCel"
+    wrongAnswers:
+    - "Entellekt\xFCel"
+    - "Entekt\xFCel"
+    - "Entelekt\xFCel"
+    difficulty: 2
+  - questionText: "A: Sizce yapay zeka taraf\u0131ndan \xFCretilen bir eser 'sanat'
+      kategorisine girer mi?\r\nB: Sanat\u0131n \xF6z\xFCnde 'insan deneyimi' ve
+      'duygu' varsa, bu olduk\xE7a tart\u0131\u015Fmal\u0131.\r\nA: Ancak estetik
+      olarak kusursuzsa, okuyucu bunu fark edebilir mi?\r\nB: ..."
+    correctAnswer: "Mesele estetik kusursuzluk de\u011Fil, eserin arkas\u0131ndaki
+      niyet ve ruhtur."
+    wrongAnswers:
+    - "Bilgisayarlar\u0131n i\u015Flemci h\u0131z\u0131 her ge\xE7en g\xFCn art\u0131yor."
+    - "D\xFCn ak\u015Fam bir robot resmi sergisine gittim."
+    - "Yeni bir yaz\u0131l\u0131m \xF6\u011Frenmek kariyerim i\xE7in \u015Fart."
+    difficulty: 2
+  - questionText: "Hangi kelimenin yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: "M\xFCtevaz\u0131"
+    wrongAnswers:
+    - "M\xFCtevazi"
+    - "M\xFCtevaz\u0131"
+    - "M\xFCtevazzi"
+    difficulty: 2
+  - questionText: "A: K\xFCresel \u0131s\u0131nman\u0131n kutuplardaki buzullar \xFCzerindeki
+      etkisi geri d\xF6nd\xFCr\xFClemez bir noktada m\u0131?\r\nB: Bir\xE7ok bilim
+      insan\u0131 kritik e\u015Fi\u011Fin a\u015F\u0131ld\u0131\u011F\u0131n\u0131
+      savunuyor.\r\nA: Peki, emisyonlar\u0131 s\u0131f\u0131rlamak bu s\xFCreci yava\u015Flatmaz
+      m\u0131?\r\nB: ..."
+    correctAnswer: "Yava\u015Flatabilir ancak ekosistemin kendini toparlamas\u0131
+      y\xFCzy\u0131llar alacakt\u0131r."
+    wrongAnswers:
+    - "K\u0131\u015F\u0131n Erzurum'da hava \xE7ok so\u011Fuk olur."
+    - "D\xFCn ak\u015Fam iklim de\u011Fi\u015Fikli\u011Fi \xFCzerine bir film izledim."
+    - "G\xFCne\u015F enerjisi panelleri olduk\xE7a pahal\u0131ym\u0131\u015F."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisi do\u011Fru yaz\u0131lm\u0131\u015Ft\u0131r?"
+    correctAnswer: "\u0130nisiyatif"
+    wrongAnswers:
+    - "\u0130nsiyatif"
+    - "\u0130niziyatif"
+    - "\u0130nisiyatif"
+    difficulty: 2
+  - questionText: "A: Sosyolojide 'yabanc\u0131la\u015Fma' kavram\u0131 modern \xE7al\u0131\u015Fma
+      hayat\u0131nda nas\u0131l kar\u015F\u0131l\u0131k buluyor?\r\nB: Bireyin \xFCretti\u011Fi
+      \xFCr\xFCne ve nihayetinde kendisine yabanc\u0131la\u015Fmas\u0131 olarak tezah\xFCr
+      ediyor.\r\nA: Bu durumun ruh sa\u011Fl\u0131\u011F\u0131 \xFCzerindeki etkileri
+      nelerdir?\r\nB: ..."
+    correctAnswer: "Anlams\u0131zl\u0131k hissi ve toplumsal ba\u011Flar\u0131n zay\u0131flamas\u0131
+      en belirgin sonu\xE7lard\u0131r."
+    wrongAnswers:
+    - "\u0130\u015F yerinde her sabah kahve i\xE7meyi severim."
+    - "Ofisin bah\xE7esindeki kediler \xE7ok sevimli."
+    - "D\xFCn ak\u015Fam mesaiye kalmak zorunda kald\u0131m."
+    difficulty: 2
+  - questionText: "A\u015Fa\u011F\u0131daki kelimelerden hangisinin yaz\u0131m\u0131
+      do\u011Frudur?"
+    correctAnswer: "Hiyerar\u015Fi"
+    wrongAnswers:
+    - "Hiyera\u015Fi"
+    - "Hiyera\u015Fi"
+    - "Hiye-rar\u015Fi"
+    difficulty: 2
+  - questionText: "A: Kuantum fizi\u011Findeki 'belirsizlik ilkesi' klasik determinizmi
+      nas\u0131l sarsm\u0131\u015Ft\u0131r?\r\nB: Bir par\xE7ac\u0131\u011F\u0131n
+      konumunu ve momentumunu ayn\u0131 anda kesin olarak bilemeyece\u011Fimizi ortaya
+      koydu.\r\nA: Yani evrenin temelinde rastlant\u0131sall\u0131k m\u0131 var?\r\nB:
+      ..."
+    correctAnswer: "En az\u0131ndan atom alt\u0131 seviyede olas\u0131l\u0131klar\u0131n
+      hakim oldu\u011Fu bir d\xFCzen s\xF6z konusu."
+    wrongAnswers:
+    - "Fizik dersinde bug\xFCn optik konusunu i\u015Fleyece\u011Fiz."
+    - "Laboratuvar \xF6nl\xFC\u011F\xFCm\xFC evde unutmu\u015Fum."
+    - "Yeni bir teleskop almak i\xE7in para biriktiriyorum."
+    difficulty: 2
+  - questionText: "Hangi kelime grubunun yaz\u0131m\u0131 do\u011Frudur?"
+    correctAnswer: Oldubitti
+    wrongAnswers:
+    - Oldu bitti
+    - Oldubitti
+    - Oldu-bitti
+    difficulty: 2
+  - questionText: "A: Bir dilin yok olmas\u0131, o dili konu\u015Fan toplumun k\xFClt\xFCrel
+      haf\u0131zas\u0131n\u0131 nas\u0131l etkiler?\r\nB: Dil, sadece bir ileti\u015Fim
+      arac\u0131 de\u011Fil, bir d\xFCnya g\xF6r\xFC\u015F\xFC ve tarihsel birikimdir.\r\nA:
+      O zaman bir dili kaybetmek, asl\u0131nda bir d\xFCnyay\u0131 kaybetmek midir?\r\nB:
+      ..."
+    correctAnswer: "Kesinlikle, \xE7\xFCnk\xFC o dildeki kavramlar ba\u015Fka bir
+      dile tam olarak terc\xFCme edilemez."
+    wrongAnswers:
+    - "Yabanc\u0131 dil kurslar\u0131 hafta sonlar\u0131 \xE7ok kalabal\u0131k."
+    - "D\xFCn ak\u015Fam bir dil bilgisi kitab\u0131 sat\u0131n ald\u0131m."
+    - "S\xF6zl\xFCkteki baz\u0131 kelimelerin anlam\u0131 \xE7ok de\u011Fi\u015Fmi\u015F."
+    difficulty: 2

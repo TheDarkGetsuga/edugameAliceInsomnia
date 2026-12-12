@@ -1,0 +1,30 @@
+fileFormatVersion: 2
+guid: 15babd540ed4de94a97a935d675f7de5
+AssetOrigin:
+  serializedVersion: 1
+  productId: 275530
+  packageName: Free 6 Fantsy Ambient Tracks
+  packageVersion: 1.0
+  assetPath: Assets/6 Fantasy Ambient Tracks/Loops/5 - Enchanted Labyrinth (Loop).wav
+  uploadId: 640136
+AudioImporter:
+  externalObjects: {}
+  serializedVersion: 8
+  defaultSettings:
+    serializedVersion: 2
+    loadType: 0
+    sampleRateSetting: 0
+    sampleRateOverride: 44100
+    compressionFormat: 1
+    quality: 1
+    conversionMode: 0
+    preloadAudioData: 1
+  platformSettingOverrides: {}
+  forceToMono: 0
+  normalize: 1
+  loadInBackground: 1
+  ambisonic: 0
+  3D: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

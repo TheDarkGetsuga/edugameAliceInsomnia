@@ -1,0 +1,1445 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fcc9d57b1a185e349ae19d21ea0a0ac5, type: 3}
+  m_Name: Software_System
+  m_EditorClassIdentifier: 
+  subject: 11
+  questions:
+  - questionText: Which keyword is used to declare an integer variable in C?
+    correctAnswer: int
+    wrongAnswers:
+    - integer
+    - num
+    - var
+    difficulty: 0
+  - questionText: Which C# keyword is used to define a class?
+    correctAnswer: class
+    wrongAnswers:
+    - object
+    - define
+    - struct
+    difficulty: 0
+  - questionText: Which Java keyword is used to start a program?
+    correctAnswer: public static void main
+    wrongAnswers:
+    - main()
+    - start()
+    - run()
+    difficulty: 0
+  - questionText: Which SQL statement retrieves data from a table?
+    correctAnswer: SELECT
+    wrongAnswers:
+    - GET
+    - FETCH
+    - SHOW
+    difficulty: 0
+  - questionText: Which symbol ends a statement in C?
+    correctAnswer: ;
+    wrongAnswers:
+    - .
+    - ':'
+    - ','
+    difficulty: 0
+  - questionText: Which C# method prints output?
+    correctAnswer: Console.WriteLine()
+    wrongAnswers:
+    - print()
+    - echo()
+    - Write()
+    difficulty: 0
+  - questionText: Which Java keyword declares a variable?
+    correctAnswer: int
+    wrongAnswers:
+    - var
+    - define
+    - number
+    difficulty: 0
+  - questionText: Which SQL clause filters results?
+    correctAnswer: WHERE
+    wrongAnswers:
+    - FILTER
+    - HAVING
+    - SELECT
+    difficulty: 0
+  - questionText: Which operator adds numbers in C?
+    correctAnswer: +
+    wrongAnswers:
+    - '-'
+    - '*'
+    - /
+    difficulty: 0
+  - questionText: 'Fill the blank in C code:
+
+      int x = 5;
+
+      printf("%d",
+      ____ );'
+    correctAnswer: x
+    wrongAnswers:
+    - '&x'
+    - '*x'
+    - int x
+    difficulty: 0
+  - questionText: 'Complete the C# code to print text:
+
+      ____("Hello");'
+    correctAnswer: Console.WriteLine
+    wrongAnswers:
+    - print
+    - Write
+    - Console.Print
+    difficulty: 1
+  - questionText: Which Java statement creates an object?
+    correctAnswer: MyClass obj = new MyClass();
+    wrongAnswers:
+    - MyClass obj();
+    - new obj MyClass();
+    - MyClass = obj();
+    difficulty: 1
+  - questionText: Which SQL statement inserts data?
+    correctAnswer: INSERT INTO
+    wrongAnswers:
+    - ADD
+    - PUT
+    - CREATE
+    difficulty: 1
+  - questionText: 'Fill the blank in C code:
+
+      int a = 10;
+
+      int b =
+      5;
+
+      int c = a ____ b;'
+    correctAnswer: +
+    wrongAnswers:
+    - =
+    - ==
+    - ':'
+    difficulty: 1
+  - questionText: Which C# keyword handles exceptions?
+    correctAnswer: try
+    wrongAnswers:
+    - catch
+    - handle
+    - error
+    difficulty: 1
+  - questionText: Which Java loop runs at least once?
+    correctAnswer: do-while
+    wrongAnswers:
+    - for
+    - while
+    - foreach
+    difficulty: 1
+  - questionText: Which SQL keyword sorts results?
+    correctAnswer: ORDER BY
+    wrongAnswers:
+    - SORT
+    - GROUP BY
+    - FILTER
+    difficulty: 1
+  - questionText: 'Fill the blank in Java:
+
+      int x = 5;
+
+      if(x ____ 5){
+      }'
+    correctAnswer: ==
+    wrongAnswers:
+    - =
+    - '!='
+    - <>
+    difficulty: 1
+  - questionText: Which C keyword is used for loops?
+    correctAnswer: for
+    wrongAnswers:
+    - loop
+    - repeat
+    - iterate
+    difficulty: 1
+  - questionText: Which C# statement creates an array?
+    correctAnswer: int[] arr = new int[5];
+    wrongAnswers:
+    - int arr[5];
+    - array int[5];
+    - int arr = new[5];
+    difficulty: 1
+  - questionText: Which SQL query selects all columns from a table named users?
+    correctAnswer: SELECT * FROM users;
+    wrongAnswers:
+    - SELECT users;
+    - GET * users;
+    - SELECT ALL users;
+    difficulty: 2
+  - questionText: 'Fill the blank in C pointer code:
+
+      int x = 10;
+
+      int
+      *p = ____;'
+    correctAnswer: '&x'
+    wrongAnswers:
+    - x
+    - '*x'
+    - p
+    difficulty: 2
+  - questionText: Which C# code correctly defines a property?
+    correctAnswer: public int Age { get; set; }
+    wrongAnswers:
+    - int Age();
+    - public Age int;
+    - Age { get; set; }
+    difficulty: 2
+  - questionText: Which Java keyword is used for inheritance?
+    correctAnswer: extends
+    wrongAnswers:
+    - implements
+    - inherits
+    - super
+    difficulty: 2
+  - questionText: Which SQL clause groups rows?
+    correctAnswer: GROUP BY
+    wrongAnswers:
+    - ORDER BY
+    - WHERE
+    - HAVING
+    difficulty: 2
+  - questionText: 'Fill the blank in C loop:
+
+      for(int i=0; i<10; i____){ }'
+    correctAnswer: ++
+    wrongAnswers:
+    - --
+    - +
+    - +=
+    difficulty: 2
+  - questionText: Which C# keyword defines interface implementation?
+    correctAnswer: implements
+    wrongAnswers:
+    - extends
+    - inherits
+    - uses
+    difficulty: 2
+  - questionText: Which Java feature enables polymorphism?
+    correctAnswer: method overriding
+    wrongAnswers:
+    - inheritance
+    - encapsulation
+    - abstraction
+    difficulty: 2
+  - questionText: Which SQL statement updates data?
+    correctAnswer: UPDATE
+    wrongAnswers:
+    - MODIFY
+    - SET
+    - CHANGE
+    difficulty: 2
+  - questionText: 'Fill the blank in Java method:
+
+      public ____ add(int a,
+      int b){ return a+b; }'
+    correctAnswer: int
+    wrongAnswers:
+    - void
+    - return
+    - sum
+    difficulty: 2
+  - questionText: Which C keyword is used to define a constant?
+    correctAnswer: const
+    wrongAnswers:
+    - constant
+    - final
+    - define
+    difficulty: 0
+  - questionText: Which C# keyword is used to declare a method that does not return
+      a value?
+    correctAnswer: void
+    wrongAnswers:
+    - null
+    - empty
+    - return
+    difficulty: 0
+  - questionText: Which Java keyword is used to print output?
+    correctAnswer: System.out.println
+    wrongAnswers:
+    - print()
+    - echo()
+    - Console.WriteLine
+    difficulty: 0
+  - questionText: Which SQL statement removes data from a table?
+    correctAnswer: DELETE
+    wrongAnswers:
+    - REMOVE
+    - DROP
+    - CLEAR
+    difficulty: 0
+  - questionText: Which operator is used for subtraction in C?
+    correctAnswer: '-'
+    wrongAnswers:
+    - +
+    - '*'
+    - /
+    difficulty: 0
+  - questionText: Which C# symbol is used to end a statement?
+    correctAnswer: ;
+    wrongAnswers:
+    - .
+    - ':'
+    - ','
+    difficulty: 0
+  - questionText: Which Java keyword is used to define a class?
+    correctAnswer: class
+    wrongAnswers:
+    - object
+    - define
+    - struct
+    difficulty: 0
+  - questionText: Which SQL keyword creates a new table?
+    correctAnswer: CREATE TABLE
+    wrongAnswers:
+    - NEW TABLE
+    - ADD TABLE
+    - MAKE TABLE
+    difficulty: 0
+  - questionText: Which C function is used to print output?
+    correctAnswer: printf()
+    wrongAnswers:
+    - print()
+    - echo()
+    - write()
+    difficulty: 0
+  - questionText: 'Fill the blank in Java:
+
+      int x = 10;
+
+      System.out.println(____);'
+    correctAnswer: x
+    wrongAnswers:
+    - '&x'
+    - '*x'
+    - int x
+    difficulty: 0
+  - questionText: 'Complete the C code:
+
+      int a = 5;
+
+      int b = 3;
+
+      int
+      c = a ____ b;'
+    correctAnswer: '*'
+    wrongAnswers:
+    - +
+    - '-'
+    - =
+    difficulty: 1
+  - questionText: Which C# keyword is used to inherit a class?
+    correctAnswer: ':'
+    wrongAnswers:
+    - extends
+    - inherits
+    - implements
+    difficulty: 1
+  - questionText: Which Java keyword is used to stop a loop?
+    correctAnswer: break
+    wrongAnswers:
+    - stop
+    - exit
+    - end
+    difficulty: 1
+  - questionText: Which SQL clause limits number of results?
+    correctAnswer: LIMIT
+    wrongAnswers:
+    - TOP
+    - MAX
+    - COUNT
+    difficulty: 1
+  - questionText: 'Fill the blank in C#:
+
+      int x = 5;
+
+      if(x ____ 5){
+      }'
+    correctAnswer: ==
+    wrongAnswers:
+    - =
+    - '!='
+    - <>
+    difficulty: 1
+  - questionText: Which C keyword is used to return a value from a function?
+    correctAnswer: return
+    wrongAnswers:
+    - output
+    - give
+    - send
+    difficulty: 1
+  - questionText: Which Java keyword is used to handle exceptions?
+    correctAnswer: try
+    wrongAnswers:
+    - catch
+    - handle
+    - error
+    difficulty: 1
+  - questionText: Which SQL statement modifies existing data?
+    correctAnswer: UPDATE
+    wrongAnswers:
+    - MODIFY
+    - CHANGE
+    - SET
+    difficulty: 1
+  - questionText: 'Fill the blank in Java loop:
+
+      for(int i=0; i<5; i____){
+      }'
+    correctAnswer: ++
+    wrongAnswers:
+    - --
+    - +
+    - +=
+    difficulty: 1
+  - questionText: Which C# keyword creates an object?
+    correctAnswer: new
+    wrongAnswers:
+    - create
+    - init
+    - object
+    difficulty: 1
+  - questionText: Which SQL query deletes a table completely?
+    correctAnswer: DROP TABLE table_name;
+    wrongAnswers:
+    - DELETE table_name;
+    - REMOVE TABLE table_name;
+    - CLEAR TABLE table_name;
+    difficulty: 2
+  - questionText: 'Fill the blank in C pointer code:
+
+      int x = 20;
+
+      int
+      *p;
+
+      p = ____;'
+    correctAnswer: '&x'
+    wrongAnswers:
+    - x
+    - '*x'
+    - p
+    difficulty: 2
+  - questionText: Which C# syntax defines a constructor?
+    correctAnswer: public MyClass() { }
+    wrongAnswers:
+    - void MyClass() { }
+    - MyClass void() { }
+    - constructor MyClass() { }
+    difficulty: 2
+  - questionText: Which Java keyword is used to implement interfaces?
+    correctAnswer: implements
+    wrongAnswers:
+    - extends
+    - inherits
+    - uses
+    difficulty: 2
+  - questionText: Which SQL clause filters grouped data?
+    correctAnswer: HAVING
+    wrongAnswers:
+    - WHERE
+    - GROUP BY
+    - ORDER BY
+    difficulty: 2
+  - questionText: 'Fill the blank in C function:
+
+      int add(int a, int b){ ____
+      a+b; }'
+    correctAnswer: return
+    wrongAnswers:
+    - output
+    - give
+    - send
+    difficulty: 2
+  - questionText: Which C# keyword allows overriding methods?
+    correctAnswer: override
+    wrongAnswers:
+    - virtual
+    - new
+    - base
+    difficulty: 2
+  - questionText: Which Java concept supports runtime polymorphism?
+    correctAnswer: method overriding
+    wrongAnswers:
+    - method overloading
+    - encapsulation
+    - abstraction
+    difficulty: 2
+  - questionText: Which SQL statement creates an index?
+    correctAnswer: CREATE INDEX
+    wrongAnswers:
+    - ADD INDEX
+    - MAKE INDEX
+    - NEW INDEX
+    difficulty: 2
+  - questionText: 'Fill the blank in Java method:
+
+      public static void main(String[]
+      ____){ }'
+    correctAnswer: args
+    wrongAnswers:
+    - params
+    - input
+    - values
+    difficulty: 2
+  - questionText: Which C keyword is used to include libraries?
+    correctAnswer: '#include'
+    wrongAnswers:
+    - import
+    - using
+    - require
+    difficulty: 0
+  - questionText: Which C# keyword is used to import namespaces?
+    correctAnswer: using
+    wrongAnswers:
+    - include
+    - import
+    - require
+    difficulty: 0
+  - questionText: Which Java keyword is used to import packages?
+    correctAnswer: import
+    wrongAnswers:
+    - using
+    - include
+    - package
+    difficulty: 0
+  - questionText: Which SQL keyword removes all rows but keeps table?
+    correctAnswer: TRUNCATE
+    wrongAnswers:
+    - DELETE
+    - DROP
+    - REMOVE
+    difficulty: 0
+  - questionText: Which operator is used for division in C?
+    correctAnswer: /
+    wrongAnswers:
+    - '*'
+    - +
+    - '-'
+    difficulty: 0
+  - questionText: Which C# type stores true/false?
+    correctAnswer: bool
+    wrongAnswers:
+    - boolean
+    - bit
+    - flag
+    difficulty: 0
+  - questionText: Which Java type stores decimal numbers?
+    correctAnswer: double
+    wrongAnswers:
+    - int
+    - float32
+    - decimal
+    difficulty: 0
+  - questionText: Which SQL keyword sorts ascending by default?
+    correctAnswer: ORDER BY
+    wrongAnswers:
+    - SORT
+    - GROUP
+    - FILTER
+    difficulty: 0
+  - questionText: Which C function reads input?
+    correctAnswer: scanf()
+    wrongAnswers:
+    - input()
+    - read()
+    - get()
+    difficulty: 0
+  - questionText: 'Fill the blank in C:
+
+      int x;
+
+      ____("%d", &x);'
+    correctAnswer: scanf
+    wrongAnswers:
+    - printf
+    - input
+    - read
+    difficulty: 0
+  - questionText: Which C# keyword declares an array?
+    correctAnswer: 'int[]'
+    wrongAnswers:
+    - array int
+    - int array
+    - arr int
+    difficulty: 0
+  - questionText: Which Java keyword is used for inheritance?
+    correctAnswer: extends
+    wrongAnswers:
+    - implements
+    - inherits
+    - super
+    difficulty: 0
+  - questionText: Which SQL clause selects specific columns?
+    correctAnswer: SELECT column_name
+    wrongAnswers:
+    - GET column_name
+    - FETCH column_name
+    - SHOW column_name
+    difficulty: 0
+  - questionText: Which operator compares equality in C?
+    correctAnswer: ==
+    wrongAnswers:
+    - =
+    - '!='
+    - ===
+    difficulty: 0
+  - questionText: Which C# method reads user input?
+    correctAnswer: Console.ReadLine()
+    wrongAnswers:
+    - input()
+    - read()
+    - Console.Input()
+    difficulty: 0
+  - questionText: Which Java keyword is used for boolean type?
+    correctAnswer: boolean
+    wrongAnswers:
+    - bool
+    - bit
+    - truefalse
+    difficulty: 0
+  - questionText: Which SQL statement creates a database?
+    correctAnswer: CREATE DATABASE
+    wrongAnswers:
+    - NEW DATABASE
+    - MAKE DATABASE
+    - ADD DATABASE
+    difficulty: 0
+  - questionText: Which C keyword defines a structure?
+    correctAnswer: struct
+    wrongAnswers:
+    - class
+    - object
+    - record
+    difficulty: 0
+  - questionText: Which C# keyword defines a constant?
+    correctAnswer: const
+    wrongAnswers:
+    - readonly
+    - static
+    - final
+    difficulty: 0
+  - questionText: 'Fill the blank in Java:
+
+      int a = 5;
+
+      int b = 2;
+
+      int
+      c = a ____ b;'
+    correctAnswer: /
+    wrongAnswers:
+    - '*'
+    - +
+    - =
+    difficulty: 0
+  - questionText: 'Complete the C code:
+
+      int x = 5;
+
+      if(x ____ 5){
+      }'
+    correctAnswer: ==
+    wrongAnswers:
+    - =
+    - '!='
+    - <>
+    difficulty: 1
+  - questionText: Which C# keyword is used for static members?
+    correctAnswer: static
+    wrongAnswers:
+    - fixed
+    - global
+    - shared
+    difficulty: 1
+  - questionText: Which Java loop iterates through collections?
+    correctAnswer: for-each
+    wrongAnswers:
+    - while
+    - do-while
+    - loop
+    difficulty: 1
+  - questionText: Which SQL clause groups rows?
+    correctAnswer: GROUP BY
+    wrongAnswers:
+    - ORDER BY
+    - WHERE
+    - HAVING
+    difficulty: 1
+  - questionText: 'Fill the blank in C#:
+
+      int x = 10;
+
+      Console.WriteLine(x
+      ____ 5);'
+    correctAnswer: '>'
+    wrongAnswers:
+    - =
+    - ==
+    - <
+    difficulty: 1
+  - questionText: Which C keyword allocates memory dynamically?
+    correctAnswer: malloc
+    wrongAnswers:
+    - alloc
+    - new
+    - create
+    difficulty: 1
+  - questionText: Which Java keyword handles exceptions?
+    correctAnswer: catch
+    wrongAnswers:
+    - try
+    - throw
+    - handle
+    difficulty: 1
+  - questionText: Which SQL clause limits output rows?
+    correctAnswer: LIMIT
+    wrongAnswers:
+    - TOP
+    - COUNT
+    - MAX
+    difficulty: 1
+  - questionText: 'Fill the blank in Java:
+
+      String s = "Hi";
+
+      System.out.println(s.____());'
+    correctAnswer: length
+    wrongAnswers:
+    - size
+    - count
+    - len
+    difficulty: 1
+  - questionText: Which C# keyword creates properties?
+    correctAnswer: get; set;
+    wrongAnswers:
+    - get()
+    - set()
+    - property
+    difficulty: 1
+  - questionText: Which C operator gets address?
+    correctAnswer: '&'
+    wrongAnswers:
+    - '*'
+    - '#'
+    - '%'
+    difficulty: 1
+  - questionText: Which Java keyword refers to current object?
+    correctAnswer: this
+    wrongAnswers:
+    - self
+    - current
+    - object
+    difficulty: 1
+  - questionText: Which SQL clause filters grouped results?
+    correctAnswer: HAVING
+    wrongAnswers:
+    - WHERE
+    - GROUP BY
+    - ORDER BY
+    difficulty: 1
+  - questionText: 'Fill the blank in C loop:
+
+      while(x ____ 10){ }'
+    correctAnswer: <
+    wrongAnswers:
+    - '>'
+    - =
+    - ==
+    difficulty: 1
+  - questionText: Which C# keyword is used for inheritance override base?
+    correctAnswer: base
+    wrongAnswers:
+    - super
+    - this
+    - parent
+    difficulty: 1
+  - questionText: Which Java keyword throws exception?
+    correctAnswer: throw
+    wrongAnswers:
+    - throws
+    - catch
+    - try
+    difficulty: 1
+  - questionText: Which SQL clause joins tables?
+    correctAnswer: JOIN
+    wrongAnswers:
+    - MERGE
+    - LINK
+    - CONNECT
+    difficulty: 1
+  - questionText: 'Fill the blank in C:
+
+      int *p;
+
+      int x = 5;
+
+      p
+      = ____;'
+    correctAnswer: '&x'
+    wrongAnswers:
+    - x
+    - '*x'
+    - p
+    difficulty: 1
+  - questionText: Which C# keyword defines interface?
+    correctAnswer: interface
+    wrongAnswers:
+    - class
+    - struct
+    - type
+    difficulty: 1
+  - questionText: Which Java method converts string to int?
+    correctAnswer: Integer.parseInt()
+    wrongAnswers:
+    - parseInt()
+    - toInt()
+    - convertInt()
+    difficulty: 1
+  - questionText: Which SQL query finds duplicate values?
+    correctAnswer: SELECT column, COUNT(*) FROM table GROUP BY column HAVING COUNT(*)
+      > 1;
+    wrongAnswers:
+    - SELECT * FROM table WHERE duplicates;
+    - FIND DUPLICATES table;
+    - SELECT COUNT FROM table;
+    difficulty: 2
+  - questionText: 'Fill the blank in C pointer dereference:
+
+      int x = 10;
+
+      int
+      *p = &x;
+
+      printf("%d", ____);'
+    correctAnswer: '*p'
+    wrongAnswers:
+    - p
+    - '&p'
+    - x
+    difficulty: 2
+  - questionText: Which C# code overrides method?
+    correctAnswer: public override void Method() { }
+    wrongAnswers:
+    - public void Method() override { }
+    - override public Method() { }
+    - public override Method void() { }
+    difficulty: 2
+  - questionText: Which Java keyword defines abstract method?
+    correctAnswer: abstract
+    wrongAnswers:
+    - virtual
+    - override
+    - static
+    difficulty: 2
+  - questionText: Which SQL clause performs subqueries?
+    correctAnswer: SELECT ... (SELECT ...)
+    wrongAnswers:
+    - SUBQUERY SELECT
+    - NEST SELECT
+    - INNER SELECT
+    difficulty: 2
+  - questionText: 'Fill the blank in C memory free:
+
+      int *p = malloc(sizeof(int));
+
+      ____(p);'
+    correctAnswer: free
+    wrongAnswers:
+    - delete
+    - remove
+    - clear
+    difficulty: 2
+  - questionText: Which C# keyword prevents inheritance?
+    correctAnswer: sealed
+    wrongAnswers:
+    - final
+    - static
+    - private
+    difficulty: 2
+  - questionText: Which Java concept allows multiple inheritance?
+    correctAnswer: interfaces
+    wrongAnswers:
+    - classes
+    - abstract classes
+    - methods
+    difficulty: 2
+  - questionText: Which SQL statement creates view?
+    correctAnswer: CREATE VIEW
+    wrongAnswers:
+    - MAKE VIEW
+    - NEW VIEW
+    - ADD VIEW
+    difficulty: 2
+  - questionText: 'Fill the blank in Java lambda:
+
+      (a, b) -> ____;'
+    correctAnswer: a + b
+    wrongAnswers:
+    - return a+b
+    - a = b
+    - a,b
+    difficulty: 2
+  - questionText: Which C operator dereferences pointer?
+    correctAnswer: '*'
+    wrongAnswers:
+    - '&'
+    - '%'
+    - '#'
+    difficulty: 2
+  - questionText: Which C# keyword defines asynchronous method?
+    correctAnswer: async
+    wrongAnswers:
+    - await
+    - thread
+    - task
+    difficulty: 2
+  - questionText: Which Java keyword synchronizes thread?
+    correctAnswer: synchronized
+    wrongAnswers:
+    - threadsafe
+    - lock
+    - sync
+    difficulty: 2
+  - questionText: Which SQL clause performs full outer join?
+    correctAnswer: FULL OUTER JOIN
+    wrongAnswers:
+    - OUTER JOIN
+    - FULL JOIN
+    - JOIN ALL
+    difficulty: 2
+  - questionText: 'Fill the blank in C recursion:
+
+      int fact(int n){ if(n==1)
+      return 1; return n * ____; }'
+    correctAnswer: fact(n-1)
+    wrongAnswers:
+    - fact(n+1)
+    - n-1
+    - fact()
+    difficulty: 2
+  - questionText: Which C# keyword creates anonymous types?
+    correctAnswer: var
+    wrongAnswers:
+    - dynamic
+    - object
+    - auto
+    difficulty: 2
+  - questionText: Which Java keyword is used for streams?
+    correctAnswer: stream()
+    wrongAnswers:
+    - streams
+    - flow
+    - pipeline
+    difficulty: 2
+  - questionText: Which SQL function returns current date?
+    correctAnswer: NOW()
+    wrongAnswers:
+    - DATE()
+    - CURRENT()
+    - TODAY()
+    difficulty: 2
+  - questionText: 'Fill the blank in C# LINQ:
+
+      var res = list.____(x => x
+      > 5);'
+    correctAnswer: Where
+    wrongAnswers:
+    - Filter
+    - Select
+    - Find
+    difficulty: 2
+  - questionText: Which Java feature enables functional programming?
+    correctAnswer: lambda expressions
+    wrongAnswers:
+    - interfaces
+    - classes
+    - methods
+    difficulty: 2
+  - questionText: Which C keyword is used to define an enumeration?
+    correctAnswer: enum
+    wrongAnswers:
+    - enumeration
+    - list
+    - define
+    difficulty: 0
+  - questionText: Which C# keyword is used to define a struct?
+    correctAnswer: struct
+    wrongAnswers:
+    - class
+    - record
+    - object
+    difficulty: 0
+  - questionText: Which Java keyword is used to define constants?
+    correctAnswer: final
+    wrongAnswers:
+    - const
+    - static
+    - fixed
+    difficulty: 0
+  - questionText: Which SQL keyword removes a table?
+    correctAnswer: DROP TABLE
+    wrongAnswers:
+    - DELETE TABLE
+    - REMOVE TABLE
+    - CLEAR TABLE
+    difficulty: 0
+  - questionText: Which operator is used for modulus in C?
+    correctAnswer: '%'
+    wrongAnswers:
+    - /
+    - '*'
+    - +
+    difficulty: 0
+  - questionText: Which C# type stores whole numbers?
+    correctAnswer: int
+    wrongAnswers:
+    - float
+    - double
+    - decimal
+    difficulty: 0
+  - questionText: Which Java keyword is used for loops?
+    correctAnswer: for
+    wrongAnswers:
+    - loop
+    - repeat
+    - iterate
+    difficulty: 0
+  - questionText: Which SQL clause selects distinct values?
+    correctAnswer: DISTINCT
+    wrongAnswers:
+    - UNIQUE
+    - ONLY
+    - FILTER
+    difficulty: 0
+  - questionText: Which C function clears memory allocation?
+    correctAnswer: free()
+    wrongAnswers:
+    - delete()
+    - remove()
+    - clear()
+    difficulty: 0
+  - questionText: 'Fill the blank in C:
+
+      int x = 5;
+
+      int y = 2;
+
+      int
+      z = x ____ y;'
+    correctAnswer: '%'
+    wrongAnswers:
+    - /
+    - '*'
+    - +
+    difficulty: 0
+  - questionText: Which C# keyword defines read-only field?
+    correctAnswer: readonly
+    wrongAnswers:
+    - const
+    - static
+    - fixed
+    difficulty: 0
+  - questionText: Which Java method gets string length?
+    correctAnswer: length()
+    wrongAnswers:
+    - size()
+    - count()
+    - len()
+    difficulty: 0
+  - questionText: Which SQL keyword renames a table?
+    correctAnswer: RENAME
+    wrongAnswers:
+    - ALTER NAME
+    - CHANGE NAME
+    - MODIFY NAME
+    difficulty: 0
+  - questionText: Which operator is logical AND in C?
+    correctAnswer: '&&'
+    wrongAnswers:
+    - '&'
+    - AND
+    - '||'
+    difficulty: 0
+  - questionText: Which C# method converts string to int?
+    correctAnswer: int.Parse()
+    wrongAnswers:
+    - parseInt()
+    - toInt()
+    - convert()
+    difficulty: 0
+  - questionText: Which Java keyword is used for switch cases?
+    correctAnswer: switch
+    wrongAnswers:
+    - case
+    - select
+    - if
+    difficulty: 0
+  - questionText: Which SQL function counts rows?
+    correctAnswer: COUNT()
+    wrongAnswers:
+    - SUM()
+    - TOTAL()
+    - NUMBER()
+    difficulty: 0
+  - questionText: Which C keyword defines union?
+    correctAnswer: union
+    wrongAnswers:
+    - struct
+    - class
+    - combine
+    difficulty: 0
+  - questionText: Which C# keyword defines enumeration?
+    correctAnswer: enum
+    wrongAnswers:
+    - list
+    - array
+    - define
+    difficulty: 0
+  - questionText: 'Fill the blank in Java:
+
+      int a = 5;
+
+      int b = 10;
+
+      System.out.println(a
+      ____ b);'
+    correctAnswer: <
+    wrongAnswers:
+    - '>'
+    - =
+    - ==
+    difficulty: 0
+  - questionText: Which C function allocates memory for array?
+    correctAnswer: calloc
+    wrongAnswers:
+    - malloc
+    - alloc
+    - new
+    difficulty: 1
+  - questionText: Which C# keyword defines static class?
+    correctAnswer: static
+    wrongAnswers:
+    - const
+    - sealed
+    - fixed
+    difficulty: 1
+  - questionText: Which Java keyword is used to call superclass constructor?
+    correctAnswer: super
+    wrongAnswers:
+    - this
+    - base
+    - parent
+    difficulty: 1
+  - questionText: Which SQL clause is used to join tables conditionally?
+    correctAnswer: ON
+    wrongAnswers:
+    - WHERE
+    - USING
+    - LINK
+    difficulty: 1
+  - questionText: 'Fill the blank in C:
+
+      int x = 10;
+
+      if(x ____ 0){
+      }'
+    correctAnswer: '>'
+    wrongAnswers:
+    - <
+    - =
+    - ==
+    difficulty: 1
+  - questionText: Which C# keyword defines partial classes?
+    correctAnswer: partial
+    wrongAnswers:
+    - part
+    - section
+    - split
+    difficulty: 1
+  - questionText: Which Java collection stores unique values?
+    correctAnswer: Set
+    wrongAnswers:
+    - List
+    - Array
+    - Map
+    difficulty: 1
+  - questionText: Which SQL clause orders descending?
+    correctAnswer: ORDER BY DESC
+    wrongAnswers:
+    - DESC ORDER
+    - SORT DESC
+    - ORDER DESC
+    difficulty: 1
+  - questionText: 'Fill the blank in C#:
+
+      int[] arr = new int[5];
+
+      Console.WriteLine(arr.____);'
+    correctAnswer: Length
+    wrongAnswers:
+    - Size
+    - Count
+    - Len
+    difficulty: 1
+  - questionText: Which C keyword prevents modification?
+    correctAnswer: const
+    wrongAnswers:
+    - readonly
+    - fixed
+    - static
+    difficulty: 1
+  - questionText: Which Java keyword defines interface?
+    correctAnswer: interface
+    wrongAnswers:
+    - class
+    - abstract
+    - implements
+    difficulty: 1
+  - questionText: Which SQL clause groups aggregate results?
+    correctAnswer: GROUP BY
+    wrongAnswers:
+    - ORDER BY
+    - WHERE
+    - HAVING
+    difficulty: 1
+  - questionText: 'Fill the blank in Java:
+
+      int x = 5;
+
+      while(x ____
+      0){ x--; }'
+    correctAnswer: '>'
+    wrongAnswers:
+    - <
+    - =
+    - ==
+    difficulty: 1
+  - questionText: Which C# keyword allows multiple constructors?
+    correctAnswer: overloading
+    wrongAnswers:
+    - override
+    - inherit
+    - extend
+    difficulty: 1
+  - questionText: Which Java method compares strings?
+    correctAnswer: equals()
+    wrongAnswers:
+    - ==
+    - compare()
+    - same()
+    difficulty: 1
+  - questionText: Which SQL function returns average?
+    correctAnswer: AVG()
+    wrongAnswers:
+    - MEAN()
+    - AVERAGE()
+    - MID()
+    difficulty: 1
+  - questionText: 'Fill the blank in C pointer:
+
+      int x = 5;
+
+      int *p
+      = &x;
+
+      printf("%d", ____);'
+    correctAnswer: '*p'
+    wrongAnswers:
+    - p
+    - '&p'
+    - x
+    difficulty: 1
+  - questionText: Which C# keyword handles multiple exceptions?
+    correctAnswer: catch
+    wrongAnswers:
+    - try
+    - finally
+    - throw
+    difficulty: 1
+  - questionText: Which Java keyword declares abstract class?
+    correctAnswer: abstract
+    wrongAnswers:
+    - virtual
+    - interface
+    - static
+    difficulty: 1
+  - questionText: Which SQL clause filters rows before grouping?
+    correctAnswer: WHERE
+    wrongAnswers:
+    - HAVING
+    - GROUP BY
+    - ORDER BY
+    difficulty: 1
+  - questionText: Which SQL query finds maximum value?
+    correctAnswer: SELECT MAX(column) FROM table;
+    wrongAnswers:
+    - SELECT TOP column;
+    - SELECT column LIMIT MAX;
+    - MAX(column) SELECT;
+    difficulty: 2
+  - questionText: 'Fill the blank in C recursion:
+
+      int fib(int n){ if(n<=1)
+      return n; return ____; }'
+    correctAnswer: fib(n-1)+fib(n-2)
+    wrongAnswers:
+    - fib(n+1)
+    - n-1+n-2
+    - fib(n)
+    difficulty: 2
+  - questionText: Which C# keyword marks method as virtual?
+    correctAnswer: virtual
+    wrongAnswers:
+    - override
+    - abstract
+    - new
+    difficulty: 2
+  - questionText: Which Java keyword defines default interface method?
+    correctAnswer: default
+    wrongAnswers:
+    - static
+    - public
+    - abstract
+    difficulty: 2
+  - questionText: Which SQL clause performs left join?
+    correctAnswer: LEFT JOIN
+    wrongAnswers:
+    - LEFT OUTER
+    - JOIN LEFT
+    - OUTER LEFT
+    difficulty: 2
+  - questionText: 'Fill the blank in C dynamic memory:
+
+      int *arr = (int*)malloc(5
+      * ____);'
+    correctAnswer: sizeof(int)
+    wrongAnswers:
+    - int
+    - size(int)
+    - 5
+    difficulty: 2
+  - questionText: Which C# keyword defines extension method?
+    correctAnswer: this
+    wrongAnswers:
+    - extend
+    - static
+    - base
+    difficulty: 2
+  - questionText: Which Java keyword defines functional interface?
+    correctAnswer: '@FunctionalInterface'
+    wrongAnswers:
+    - '@Interface'
+    - '@Lambda'
+    - '@Function'
+    difficulty: 2
+  - questionText: Which SQL clause filters after grouping?
+    correctAnswer: HAVING
+    wrongAnswers:
+    - WHERE
+    - GROUP BY
+    - ORDER BY
+    difficulty: 2
+  - questionText: 'Fill the blank in Java stream:
+
+      list.stream().____(x ->
+      x>5).count();'
+    correctAnswer: filter
+    wrongAnswers:
+    - map
+    - reduce
+    - select
+    difficulty: 2
+  - questionText: Which C keyword performs bitwise AND?
+    correctAnswer: '&'
+    wrongAnswers:
+    - '&&'
+    - '|'
+    - ^
+    difficulty: 2
+  - questionText: Which C# keyword enables nullable types?
+    correctAnswer: '?'
+    wrongAnswers:
+    - null
+    - nullable
+    - option
+    difficulty: 2
+  - questionText: Which Java keyword synchronizes method?
+    correctAnswer: synchronized
+    wrongAnswers:
+    - lock
+    - sync
+    - threadsafe
+    difficulty: 2
+  - questionText: Which SQL clause unions results?
+    correctAnswer: UNION
+    wrongAnswers:
+    - JOIN
+    - MERGE
+    - COMBINE
+    difficulty: 2
+  - questionText: 'Fill the blank in C pointer array:
+
+      int arr[3] = {1,2,3};
+
+      int
+      *p = arr;
+
+      printf("%d", ____);'
+    correctAnswer: '*(p+1)'
+    wrongAnswers:
+    - 'p[0]'
+    - '*p'
+    - '&p'
+    difficulty: 2
+  - questionText: Which C# keyword defines record type?
+    correctAnswer: record
+    wrongAnswers:
+    - struct
+    - class
+    - data
+    difficulty: 2
+  - questionText: Which Java feature enables parallel streams?
+    correctAnswer: parallelStream()
+    wrongAnswers:
+    - stream()
+    - multiStream()
+    - threadStream()
+    difficulty: 2
+  - questionText: Which SQL function concatenates strings?
+    correctAnswer: CONCAT()
+    wrongAnswers:
+    - JOIN()
+    - ADD()
+    - MERGE()
+    difficulty: 2
+  - questionText: 'Fill the blank in C# async:
+
+      await Task.____();'
+    correctAnswer: Delay
+    wrongAnswers:
+    - Wait
+    - Sleep
+    - Pause
+    difficulty: 2
+  - questionText: Which Java keyword prevents method overriding?
+    correctAnswer: final
+    wrongAnswers:
+    - static
+    - private
+    - abstract
+    difficulty: 2
